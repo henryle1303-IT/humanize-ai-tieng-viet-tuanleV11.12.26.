@@ -766,6 +766,81 @@
 3|Hướng đến những giá trị vượt thời gian||
 3|Khẳng định bản lĩnh trên hành trình mới||
 3|Đồng lòng hướng tới những giá trị chung||
+@ẩn dụ ánh sáng, ngọn lửa và hạt giống|Chỉ giữ hình ảnh có giá trị nghệ thuật; trong phát biểu công việc nên nói bằng hành động thực tế.
+# ẩn dụ ánh sáng, ngọn lửa và hạt giống
+3|Niềm tin sẽ nở hoa||
+3|Mỗi người là một đốm sáng||
+3|Gieo niềm tin vào ngày mai||
+3|Giữ cho ngọn lửa không tắt||
+3|Những mầm xanh của hy vọng||
+3|Ngọn lửa trong tim vẫn cháy||
+3|Ánh sáng của niềm tin soi lối||
+3|Nơi những ước mơ được ươm trồng||
+3|Giữ lấy ánh sáng bên trong mình||
+3|Hãy để tình yêu công việc bén rễ||
+3|Hãy để tâm huyết tiếp tục đơm hoa||
+3|Thắp lên ánh sáng từ những điều nhỏ||
+3|Để những hạt giống tốt lành nảy mầm||
+3|Đừng để ngọn lửa nhiệt huyết lụi tàn||
+3|Một tia sáng giữa những ngày khó khăn||
+3|Ánh lửa từ những trái tim nhiệt thành||
+3|Những hạt mầm được tưới bằng sự kiên nhẫn||
+3|Những hạt giống hôm nay là bóng mát ngày mai||
+3|Ngọn đuốc được trao từ thế hệ này sang thế hệ khác||
+2|Hãy giữ gìn nguồn sáng của lòng tin||
+2|Hãy trân trọng nguồn sáng của lòng tin||
+2|Hãy trân trọng hạt mầm của niềm hy vọng||
+2|Hãy giữ gìn những mầm xanh của tương lai||
+2|Hãy giữ gìn ánh sáng của những điều tử tế||
+2|Xin hãy tiếp nối hạt mầm của niềm hy vọng||
+2|Hãy giữ gìn ngọn đuốc của lòng nhiệt thành||
+2|Hãy trân trọng ngọn lửa của những ngày đầu||
+2|Hãy giữ gìn đốm lửa nhỏ trong mỗi trái tim||
+2|Hãy giữ gìn những hạt giống của sự dấn thân||
+2|Xin hãy tiếp nối ngọn lửa của những ngày đầu||
+2|Hãy trân trọng ánh sáng của những điều tử tế||
+2|Đừng bao giờ đánh mất nguồn sáng của lòng tin||
+2|Hãy trân trọng ngọn đuốc của lòng nhiệt thành||
+2|Xin hãy tiếp nối những mầm xanh của tương lai||
+2|Hãy trân trọng những hạt giống của sự dấn thân||
+2|Xin hãy tiếp nối ánh sáng của những điều tử tế||
+2|Hãy mang theo bên mình hạt mầm của niềm hy vọng||
+2|Xin hãy tiếp nối ngọn đuốc của lòng nhiệt thành||
+2|Xin hãy tiếp nối những hạt giống của sự dấn thân||
+2|Hãy để thời gian vun đắp nguồn sáng của lòng tin||
+2|Chúng ta có thể khơi dậy nguồn sáng của lòng tin||
+2|Chúng ta có thể khơi dậy hạt mầm của niềm hy vọng||
+2|Chúng ta có thể truyền đi nguồn sáng của lòng tin||
+2|Đừng bao giờ đánh mất ngọn lửa của những ngày đầu||
+2|Hãy để thời gian vun đắp hạt mầm của niềm hy vọng||
+2|Chúng ta có thể truyền đi hạt mầm của niềm hy vọng||
+2|Hãy mang theo bên mình ngọn lửa của những ngày đầu||
+2|Đừng bao giờ đánh mất những mầm xanh của tương lai||
+2|Hãy mang theo bên mình những mầm xanh của tương lai||
+2|Đừng bao giờ đánh mất ngọn đuốc của lòng nhiệt thành||
+2|Đừng bao giờ đánh mất đốm lửa nhỏ trong mỗi trái tim||
+2|Hãy mang theo bên mình ánh sáng của những điều tử tế||
+2|Hãy để thời gian vun đắp ngọn lửa của những ngày đầu||
+2|Hãy để thời gian vun đắp những mầm xanh của tương lai||
+2|Hãy mang theo bên mình ngọn đuốc của lòng nhiệt thành||
+2|Chúng ta có thể khơi dậy những mầm xanh của tương lai||
+2|Đừng bao giờ đánh mất những hạt giống của sự dấn thân||
+2|Hãy mang theo bên mình đốm lửa nhỏ trong mỗi trái tim||
+2|Chúng ta có thể khơi dậy ánh sáng của những điều tử tế||
+2|Chúng ta có thể truyền đi những mầm xanh của tương lai||
+2|Chúng ta có thể truyền đi ánh sáng của những điều tử tế||
+2|Hãy để thời gian vun đắp đốm lửa nhỏ trong mỗi trái tim||
+2|Chúng ta cần tiếp tục vun trồng nguồn sáng của lòng tin||
+2|Chúng ta có thể khơi dậy ngọn đuốc của lòng nhiệt thành||
+2|Chúng ta có thể khơi dậy đốm lửa nhỏ trong mỗi trái tim||
+2|Chúng ta có thể truyền đi ngọn đuốc của lòng nhiệt thành||
+2|Hãy để thời gian vun đắp những hạt giống của sự dấn thân||
+2|Chúng ta có thể truyền đi đốm lửa nhỏ trong mỗi trái tim||
+2|Chúng ta cần tiếp tục vun trồng hạt mầm của niềm hy vọng||
+2|Chúng ta cần tiếp tục vun trồng ngọn lửa của những ngày đầu||
+2|Chúng ta cần tiếp tục vun trồng ánh sáng của những điều tử tế||
+2|Chúng ta cần tiếp tục vun trồng đốm lửa nhỏ trong mỗi trái tim||
+2|Chúng ta cần tiếp tục vun trồng những hạt giống của sự dấn thân||
 @mở bài và đặt bối cảnh|Vào thẳng đối tượng, thời điểm hoặc vấn đề.
 # mở bài và đặt bối cảnh
 3|Giữa vô vàn lựa chọn||
@@ -817,6 +892,88 @@
 3|Khi những ranh giới truyền thống dần bị xóa nhòa||
 3|Xã hội đang bước vào một giai đoạn đầy biến động||
 3|Thế giới đang chứng kiến những biến chuyển sâu sắc||
+@ẩn dụ hành trình và con đường|Thay ẩn dụ dài bằng giai đoạn, việc đã làm hoặc mốc thời gian cụ thể.
+# ẩn dụ hành trình và con đường
+3|Đường dài mới biết sức bền||
+3|Mỗi chặng dừng đều có ý nghĩa||
+3|Đã đến lúc mở một lối đi riêng||
+3|Mỗi bước chân đều để lại dấu ấn||
+3|Tiếp nối hành trình chưa viết hết||
+3|Điều đáng quý là ta vẫn bước tiếp||
+3|Chặng đường phía trước vẫn còn dài||
+3|Con đường ấy được lát bằng niềm tin||
+3|Không ai đi hết con đường thay mình||
+3|Đi qua những khúc quanh của cuộc đời||
+3|Cùng nhau đi qua những mùa thử thách||
+3|Vượt qua những con dốc của cuộc sống||
+3|Hành trình ấy chưa bao giờ bằng phẳng||
+3|Những dấu chân trên con đường đã chọn||
+3|Một hành trình bắt đầu từ sự dấn thân||
+3|Hãy bước tiếp dù phía trước chưa rõ lối||
+3|Đường đến thành công luôn có những ngã rẽ||
+3|Chúng ta đã đi qua một đoạn đường đáng nhớ||
+3|Những bước chân nhỏ làm nên chặng đường lớn||
+3|Đừng để một khúc quanh quyết định cả hành trình||
+2|Đừng ngại bước vào lối đi mà chúng ta tự mở||
+2|Hãy vững bước trên lối đi mà chúng ta tự mở||
+2|Hãy vững bước trên con đường còn nhiều ngã rẽ||
+2|Đừng ngại bước vào con đường còn nhiều ngã rẽ||
+2|Hãy vững bước trên con đường hướng về ngày mai||
+2|Đừng ngại bước vào con đường hướng về ngày mai||
+2|Hãy giữ niềm tin trên con đường còn nhiều ngã rẽ||
+2|Xin cùng nhau viết tiếp lối đi mà chúng ta tự mở||
+2|Đừng ngại bước vào chặng đường của những lựa chọn||
+2|Hãy giữ niềm tin trên con đường hướng về ngày mai||
+2|Hãy vững bước trên chặng đường đầy ắp trải nghiệm||
+2|Hãy vững bước trên hành trình dài hơn một đích đến||
+2|Xin cùng nhau viết tiếp con đường còn nhiều ngã rẽ||
+2|Hãy tìm thấy ý nghĩa trên lối đi mà chúng ta tự mở||
+2|Hãy tiếp tục bước đi trên lối đi mà chúng ta tự mở||
+2|Đừng ngại bước vào hành trình dài hơn một đích đến||
+2|Xin cùng nhau viết tiếp con đường hướng về ngày mai||
+2|Chúng ta đang đứng trước con đường còn nhiều ngã rẽ||
+2|Hãy tiếp tục bước đi trên con đường còn nhiều ngã rẽ||
+2|Hãy giữ niềm tin trên chặng đường của những lựa chọn||
+2|Chúng ta đang đứng trước con đường hướng về ngày mai||
+2|Chúng ta có quyền tự hào về lối đi mà chúng ta tự mở||
+2|Chúng ta đã cùng nhau đi qua lối đi mà chúng ta tự mở||
+2|Hãy giữ niềm tin trên hành trình dài hơn một đích đến||
+2|Hãy vững bước trên hành trình theo đuổi điều mình tin||
+2|Chúng ta có quyền tự hào về con đường còn nhiều ngã rẽ||
+2|Đừng ngại bước vào con đường được xây bằng sự kiên trì||
+2|Xin cùng nhau viết tiếp chặng đường đầy ắp trải nghiệm||
+2|Chúng ta đang đứng trước chặng đường của những lựa chọn||
+2|Chúng ta sẽ còn đồng hành trên lối đi mà chúng ta tự mở||
+2|Chúng ta đang đứng trước chặng đường đầy ắp trải nghiệm||
+2|Chúng ta đang đứng trước hành trình dài hơn một đích đến||
+2|Hãy tìm thấy ý nghĩa trên chặng đường đầy ắp trải nghiệm||
+2|Hãy tiếp tục bước đi trên chặng đường đầy ắp trải nghiệm||
+2|Hãy tìm thấy ý nghĩa trên chặng đường của những lựa chọn||
+2|Hãy tiếp tục bước đi trên chặng đường của những lựa chọn||
+2|Hãy giữ niềm tin trên hành trình theo đuổi điều mình tin||
+2|Hãy giữ niềm tin trên con đường được xây bằng sự kiên trì||
+2|Hãy tìm thấy ý nghĩa trên hành trình dài hơn một đích đến||
+2|Xin cùng nhau viết tiếp hành trình theo đuổi điều mình tin||
+2|Chúng ta có quyền tự hào về chặng đường đầy ắp trải nghiệm||
+2|Chúng ta sẽ còn đồng hành trên con đường hướng về ngày mai||
+2|Chúng ta có quyền tự hào về chặng đường của những lựa chọn||
+2|Chúng ta đã cùng nhau đi qua chặng đường đầy ắp trải nghiệm||
+2|Chúng ta đã cùng nhau đi qua chặng đường của những lựa chọn||
+2|Chúng ta đang đứng trước hành trình theo đuổi điều mình tin||
+2|Xin cùng nhau viết tiếp con đường được xây bằng sự kiên trì||
+2|Hãy tìm thấy ý nghĩa trên hành trình theo đuổi điều mình tin||
+2|Hãy tiếp tục bước đi trên hành trình theo đuổi điều mình tin||
+2|Chúng ta đã cùng nhau đi qua hành trình dài hơn một đích đến||
+2|Chúng ta sẽ còn đồng hành trên chặng đường đầy ắp trải nghiệm||
+2|Chúng ta sẽ còn đồng hành trên chặng đường của những lựa chọn||
+2|Hãy tìm thấy ý nghĩa trên con đường được xây bằng sự kiên trì||
+2|Hãy tiếp tục bước đi trên con đường được xây bằng sự kiên trì||
+2|Chúng ta có quyền tự hào về hành trình theo đuổi điều mình tin||
+2|Chúng ta sẽ còn đồng hành trên hành trình dài hơn một đích đến||
+2|Chúng ta đã cùng nhau đi qua hành trình theo đuổi điều mình tin||
+2|Chúng ta có quyền tự hào về con đường được xây bằng sự kiên trì||
+2|Chúng ta đã cùng nhau đi qua con đường được xây bằng sự kiên trì||
+2|Chúng ta sẽ còn đồng hành trên con đường được xây bằng sự kiên trì||
 # kinh doanh & quản trị
 2|Sứ mệnh cao cả||Thay bằng: Mục đích tồn tại / Đóng góp chính. Bỏ từ 'cao cả'
 2|Chiếm lĩnh thị phần||Thay bằng: Tăng mạnh tỷ lệ khách hàng. Bớt từ 'chiếm lĩnh'
@@ -1015,6 +1172,170 @@
 1|Chuyển giao tri thức và công nghệ hiệu quả||Thay bằng: Đưa kết quả nghiên cứu vào sản xuất thực tế. Rõ nghĩa hơn
 1|Tự chủ đại học gắn với trách nhiệm giải trình||Thay bằng: Trường tự quyết và tự chịu trách nhiệm công khai. Dễ hiểu hơn
 1|Đẩy mạnh hợp tác giữa nhà trường và doanh nghiệp||Thay bằng: Trường phối hợp doanh nghiệp cho sinh viên thực tập. Cụ thể hóa hình thức hợp tác
+@kỷ niệm thành lập và nhìn lại lịch sử|Thay lời ca ngợi lịch sử bằng mốc năm, sự kiện và kết quả đã xác thực.
+# kỷ niệm thành lập và nhìn lại lịch sử
+2|Qua bao mùa mưa nắng||
+2|Bao thế hệ đã đi qua||
+2|Năm tháng có thể qua đi||
+2|Mỗi năm tháng đều ghi dấu||
+2|Từ một khởi đầu khiêm tốn||
+2|Từ những viên gạch đầu tiên||
+2|Những dấu son trong lịch sử||
+2|Đã trải qua nhiều thăng trầm||
+2|Điều còn lại sau bao năm tháng||
+2|Những dấu mốc không thể phai mờ||
+2|Kỷ niệm hôm nay là dịp nhìn lại||
+2|Từng bước xây dựng nên nền móng||
+2|Tự hào về những điều đã vun đắp||
+2|Một phần ký ức của nhiều thế hệ||
+2|Nhìn lại những tháng ngày đã qua||
+2|Những tháng năm không thể nào quên||
+2|Thời gian đã chứng kiến sự đổi thay||
+2|Những ngày đầu còn nhiều thiếu thốn||
+2|Kỷ niệm không chỉ để ôn lại quá khứ||
+2|Những trang sử được viết bằng tâm huyết||
+2|Xin được nhắc nhớ những kỷ niệm của buổi ban đầu||
+2|Xin được nhắc nhớ những dấu ấn của thế hệ đi trước||
+2|Thời gian đã lưu giữ những kỷ niệm của buổi ban đầu||
+2|Chúng ta cùng ôn lại những kỷ niệm của buổi ban đầu||
+2|Chúng ta cùng ôn lại những ngày đầu xây dựng tập thể||
+2|Xin được nhắc nhớ những tháng năm chung sức vượt khó||
+2|Thời gian đã lưu giữ những ngày đầu xây dựng tập thể||
+2|Chúng ta muốn ghi nhận những kỷ niệm của buổi ban đầu||
+2|Chúng ta cùng ôn lại những dấu ấn của thế hệ đi trước||
+2|Thời gian đã lưu giữ những dấu ấn của thế hệ đi trước||
+2|Chúng ta muốn ghi nhận những ngày đầu xây dựng tập thể||
+2|Xin dành ít phút nhớ về những kỷ niệm của buổi ban đầu||
+2|Chúng ta cùng ôn lại những tháng năm chung sức vượt khó||
+2|Chúng ta muốn ghi nhận những dấu ấn của thế hệ đi trước||
+2|Xin dành ít phút nhớ về những dấu ấn của thế hệ đi trước||
+2|Dịp này là lúc trân trọng những kỷ niệm của buổi ban đầu||
+2|Xin được kể lại một phần những ngày đầu xây dựng tập thể||
+2|Xin được kể lại một phần những dấu ấn của thế hệ đi trước||
+2|Dịp này là lúc trân trọng những ngày đầu xây dựng tập thể||
+2|Những năm tháng ấy gợi nhớ những ngày đầu xây dựng tập thể||
+2|Xin dành ít phút nhớ về những tháng năm chung sức vượt khó||
+2|Xin được nhắc nhớ những giá trị được gìn giữ qua thời gian||
+2|Xin được nhắc nhớ những bước chuyển mình qua từng giai đoạn||
+2|Những năm tháng ấy gợi nhớ những dấu ấn của thế hệ đi trước||
+2|Thời gian đã lưu giữ những câu chuyện phía sau từng dấu mốc||
+2|Xin được kể lại một phần những tháng năm chung sức vượt khó||
+2|Dịp này là lúc trân trọng những tháng năm chung sức vượt khó||
+2|Xin được nhắc nhớ những thành quả được vun đắp qua nhiều năm||
+2|Thời gian đã lưu giữ những giá trị được gìn giữ qua thời gian||
+2|Chúng ta muốn ghi nhận những câu chuyện phía sau từng dấu mốc||
+2|Những năm tháng ấy gợi nhớ những tháng năm chung sức vượt khó||
+2|Chúng ta cùng ôn lại những giá trị được gìn giữ qua thời gian||
+2|Hôm nay chúng ta cùng nhìn lại những kỷ niệm của buổi ban đầu||
+2|Hôm nay chúng ta cùng nhìn lại những ngày đầu xây dựng tập thể||
+2|Chúng ta cùng ôn lại những bước chuyển mình qua từng giai đoạn||
+2|Hôm nay chúng ta cùng nhìn lại những dấu ấn của thế hệ đi trước||
+2|Xin được kể lại một phần những câu chuyện phía sau từng dấu mốc||
+2|Thời gian đã lưu giữ những thành quả được vun đắp qua nhiều năm||
+2|Xin dành ít phút nhớ về những giá trị được gìn giữ qua thời gian||
+2|Dịp này là lúc trân trọng những câu chuyện phía sau từng dấu mốc||
+2|Chúng ta muốn ghi nhận những bước chuyển mình qua từng giai đoạn||
+2|Những năm tháng ấy gợi nhớ những câu chuyện phía sau từng dấu mốc||
+2|Chúng ta muốn ghi nhận những thành quả được vun đắp qua nhiều năm||
+2|Xin dành ít phút nhớ về những bước chuyển mình qua từng giai đoạn||
+2|Hôm nay chúng ta cùng nhìn lại những tháng năm chung sức vượt khó||
+2|Dịp này là lúc trân trọng những giá trị được gìn giữ qua thời gian||
+2|Xin được kể lại một phần những bước chuyển mình qua từng giai đoạn||
+2|Xin dành ít phút nhớ về những thành quả được vun đắp qua nhiều năm||
+2|Xin được kể lại một phần những thành quả được vun đắp qua nhiều năm||
+2|Chúng ta có quyền tự hào khi nghĩ về những kỷ niệm của buổi ban đầu||
+2|Những năm tháng ấy gợi nhớ những giá trị được gìn giữ qua thời gian||
+2|Dịp này là lúc trân trọng những thành quả được vun đắp qua nhiều năm||
+2|Những năm tháng ấy gợi nhớ những bước chuyển mình qua từng giai đoạn||
+2|Chúng ta có quyền tự hào khi nghĩ về những tháng năm chung sức vượt khó||
+2|Hôm nay chúng ta cùng nhìn lại những giá trị được gìn giữ qua thời gian||
+2|Hôm nay chúng ta cùng nhìn lại những bước chuyển mình qua từng giai đoạn||
+2|Chúng ta có quyền tự hào khi nghĩ về những câu chuyện phía sau từng dấu mốc||
+2|Chúng ta có quyền tự hào khi nghĩ về những giá trị được gìn giữ qua thời gian||
+2|Chúng ta có quyền tự hào khi nghĩ về những bước chuyển mình qua từng giai đoạn||
+2|Chúng ta có quyền tự hào khi nghĩ về những thành quả được vun đắp qua nhiều năm||
+@cấu trúc nhấn mạnh, đối lập và nhịp ba|Kiểm tra lặp cấu trúc và tính cụ thể; giữ thủ pháp hùng biện khi có chủ ý.
+# cấu trúc nhấn mạnh, đối lập và nhịp ba
+2|Nói điều đúng chưa đủ||
+2|Đừng chỉ nghe mà hãy làm||
+2|Chúng ta cần ít lời hứa hơn||
+2|Đừng chỉ nhìn thấy phần nổi||
+2|Đừng nhầm bận rộn với hiệu quả||
+2|Hãy nói ít hơn và làm nhiều hơn||
+2|Không phải để chứng minh với ai||
+2|Không phải làm nhiều là làm tốt||
+2|Không phải chúng ta thiếu cơ hội||
+2|Điều tôi muốn gửi gắm rất giản dị||
+2|Điều khó nhất không phải là bắt đầu||
+2|Nếu chỉ có quyết tâm thì vẫn chưa đủ||
+2|Chúng ta cần nghĩ xa hơn điều trước mắt||
+2|Chúng ta không cần những lời nói thật hay||
+2|Điều cần thay đổi trước tiên là chính mình||
+2|Điều tôi muốn nhấn mạnh không nằm ở số lượng||
+2|Điều đáng nhớ không nhất thiết là điều lớn lao||
+2|Điều làm tôi trăn trở không phải kết quả hôm nay||
+2|Hãy bắt đầu bằng việc làm chứ không bằng lời nói||
+2|Chúng ta cần sự thay đổi chứ không phải sự lặp lại||
+2|Đừng bao giờ quên rằng niềm tin phải đi cùng trách nhiệm||
+2|Hãy cùng nhắc nhau rằng niềm tin phải đi cùng trách nhiệm||
+2|Hãy nhớ một điều rằng ý tưởng phải được thử bằng hành động||
+2|Điều tôi muốn nhắn gửi là niềm tin phải đi cùng trách nhiệm||
+2|Điều đáng nói ở đây là ý tưởng phải được thử bằng hành động||
+2|Hãy cùng nhắc nhau rằng ý tưởng phải được thử bằng hành động||
+2|Chúng ta cần hiểu một điều niềm tin phải đi cùng trách nhiệm||
+2|Điều tôi muốn nhắn gửi là ý tưởng phải được thử bằng hành động||
+2|Hãy nhớ một điều rằng kết quả cần được chứng minh bằng thực tế||
+2|Hãy nhớ một điều rằng sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Hãy nhớ một điều rằng lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Đừng bao giờ quên rằng kết quả cần được chứng minh bằng thực tế||
+2|Điều đáng nói ở đây là kết quả cần được chứng minh bằng thực tế||
+2|Hãy nhớ một điều rằng tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Chúng ta cần hiểu một điều ý tưởng phải được thử bằng hành động||
+2|Đừng bao giờ quên rằng lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Điều đáng nói ở đây là sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Điều đáng nói ở đây là lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Hãy nhớ một điều rằng giá trị nằm trong những việc làm hằng ngày||
+2|Đừng bao giờ quên rằng tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Xin nhấn mạnh một lần nữa rằng niềm tin phải đi cùng trách nhiệm||
+2|Hãy cùng nhắc nhau rằng kết quả cần được chứng minh bằng thực tế||
+2|Điều đáng nói ở đây là tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Đừng bao giờ quên rằng giá trị nằm trong những việc làm hằng ngày||
+2|Điều tôi muốn quý vị ghi nhớ là niềm tin phải đi cùng trách nhiệm||
+2|Hãy cùng nhắc nhau rằng sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Hãy cùng nhắc nhau rằng lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Điều đáng nói ở đây là giá trị nằm trong những việc làm hằng ngày||
+2|Đừng bao giờ quên rằng trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Hãy cùng nhắc nhau rằng giá trị nằm trong những việc làm hằng ngày||
+2|Điều tôi muốn nhắn gửi là kết quả cần được chứng minh bằng thực tế||
+2|Chúng ta cần hiểu một điều kết quả cần được chứng minh bằng thực tế||
+2|Điều tôi muốn nhắn gửi là sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Điều tôi muốn nhắn gửi là lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Xin nhấn mạnh một lần nữa rằng ý tưởng phải được thử bằng hành động||
+2|Chúng ta cần hiểu một điều tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Điều tôi muốn quý vị ghi nhớ là ý tưởng phải được thử bằng hành động||
+2|Điều tôi muốn nhắn gửi là giá trị nằm trong những việc làm hằng ngày||
+2|Chúng ta cần hiểu một điều giá trị nằm trong những việc làm hằng ngày||
+2|Tôi muốn để lại một thông điệp rằng niềm tin phải đi cùng trách nhiệm||
+2|Điều chúng ta cần thực sự là kết quả cần được chứng minh bằng thực tế||
+2|Chúng ta cần hiểu một điều trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Điều chúng ta cần thực sự là sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Điều chúng ta cần thực sự là lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Điều chúng ta cần thực sự là tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Xin nhấn mạnh một lần nữa rằng kết quả cần được chứng minh bằng thực tế||
+2|Điều chúng ta cần thực sự là giá trị nằm trong những việc làm hằng ngày||
+2|Điều chúng ta cần thực sự là trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Xin nhấn mạnh một lần nữa rằng tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Tôi muốn để lại một thông điệp rằng ý tưởng phải được thử bằng hành động||
+2|Xin nhấn mạnh một lần nữa rằng sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Điều tôi muốn quý vị ghi nhớ là tinh thần đổi mới cần đi cùng sự kiên trì||
+2|Xin nhấn mạnh một lần nữa rằng trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Điều tôi muốn quý vị ghi nhớ là sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Điều tôi muốn quý vị ghi nhớ là lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Điều tôi muốn quý vị ghi nhớ là trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Tôi muốn để lại một thông điệp rằng sự thay đổi bắt đầu từ những lựa chọn nhỏ||
+2|Tôi muốn để lại một thông điệp rằng lời hứa chỉ có ý nghĩa khi được thực hiện||
+2|Tôi muốn để lại một thông điệp rằng trách nhiệm không thể chỉ dừng ở nhận thức||
+2|Tôi muốn để lại một thông điệp rằng giá trị nằm trong những việc làm hằng ngày||
 @đánh giá tích cực mơ hồ|Yêu cầu số liệu, tiêu chí hoặc kết quả quan sát được.
 # đánh giá tích cực mơ hồ
 2|Được ghi nhận rộng rãi||
@@ -1166,6 +1487,81 @@
 2|Một dấu mốc trên con đường phát triển||
 2|Một nền tảng cho những đổi mới tiếp theo||
 2|Một giá trị vượt ra ngoài khuôn khổ thông thường||
+@đoàn kết và tinh thần tập thể|Nêu hoạt động phối hợp thực tế; không dùng đoàn kết thay cho phân công rõ ràng.
+# đoàn kết và tinh thần tập thể
+2|Cùng nhìn về một hướng||
+2|Cùng chung một nhịp đập||
+2|Đi xa phải đi cùng nhau||
+2|Mỗi người góp một phần nhỏ||
+2|Không ai bị bỏ lại phía sau||
+2|Không ai thành công một mình||
+2|Chúng ta là một phần của nhau||
+2|Sự khác biệt làm nên sức mạnh||
+2|Hãy đặt lợi ích chung lên trên||
+2|Đoàn kết từ những việc rất nhỏ||
+2|Mỗi thành viên là một mảnh ghép||
+2|Chúng ta mạnh hơn khi ở bên nhau||
+2|Mỗi bàn tay làm nên một sức mạnh||
+2|Hãy san sẻ cho nhau những nhọc nhằn||
+2|Khi cùng chung sức mọi việc sẽ khác||
+2|Chung một mái nhà chung một niềm tin||
+2|Điều gắn kết chúng ta lớn hơn khác biệt||
+2|Đừng quên sức mạnh của hai chữ chúng ta||
+2|Đồng lòng thì khó khăn nào cũng vượt qua||
+2|Hãy tiếp tục bồi đắp thói quen hỗ trợ lẫn nhau||
+2|Chúng ta cần dựa vào thói quen hỗ trợ lẫn nhau||
+2|Hãy xây dựng mỗi ngày thói quen hỗ trợ lẫn nhau||
+2|Hãy tiếp tục bồi đắp sự khác biệt được tôn trọng||
+2|Chúng ta cần dựa vào sự khác biệt được tôn trọng||
+2|Chúng ta cần trân trọng thói quen hỗ trợ lẫn nhau||
+2|Hãy tiếp tục bồi đắp tình cảm gắn bó trong tập thể||
+2|Hãy xây dựng mỗi ngày tình cảm gắn bó trong tập thể||
+2|Chúng ta cần trân trọng sự khác biệt được tôn trọng||
+2|Hãy tiếp tục bồi đắp trách nhiệm với công việc chung||
+2|Chúng ta cần dựa vào trách nhiệm với công việc chung||
+2|Hãy tiếp tục bồi đắp niềm tin vào những người đi cùng||
+2|Sức mạnh của tập thể đến từ thói quen hỗ trợ lẫn nhau||
+2|Chúng ta cần dựa vào niềm tin vào những người đi cùng||
+2|Điều giúp chúng ta đi xa là thói quen hỗ trợ lẫn nhau||
+2|Hãy xây dựng mỗi ngày trách nhiệm với công việc chung||
+2|Chúng ta cần dựa vào sự đồng lòng trong những việc nhỏ||
+2|Mong chúng ta không đánh mất thói quen hỗ trợ lẫn nhau||
+2|Sức mạnh của tập thể đến từ sự khác biệt được tôn trọng||
+2|Chúng ta cần dựa vào tinh thần chia sẻ khi gặp khó khăn||
+2|Chúng ta cần trân trọng trách nhiệm với công việc chung||
+2|Điều giúp chúng ta đi xa là sự khác biệt được tôn trọng||
+2|Hãy xây dựng mỗi ngày sự đồng lòng trong những việc nhỏ||
+2|Mong chúng ta không đánh mất sự khác biệt được tôn trọng||
+2|Chúng ta cần trân trọng niềm tin vào những người đi cùng||
+2|Hãy xây dựng mỗi ngày tinh thần chia sẻ khi gặp khó khăn||
+2|Chúng ta cần trân trọng sự đồng lòng trong những việc nhỏ||
+2|Sức mạnh của tập thể đến từ tình cảm gắn bó trong tập thể||
+2|Điều giúp chúng ta đi xa là tình cảm gắn bó trong tập thể||
+2|Chúng ta cần trân trọng tinh thần chia sẻ khi gặp khó khăn||
+2|Chúng ta có thể bắt đầu bằng tình cảm gắn bó trong tập thể||
+2|Mong chúng ta không đánh mất tình cảm gắn bó trong tập thể||
+2|Điều giúp chúng ta đi xa là trách nhiệm với công việc chung||
+2|Điều giúp chúng ta đi xa là niềm tin vào những người đi cùng||
+2|Chúng ta có thể bắt đầu bằng trách nhiệm với công việc chung||
+2|Hãy tiếp tục bồi đắp sự tin cậy giữa những người đồng nghiệp||
+2|Điều giúp chúng ta đi xa là sự đồng lòng trong những việc nhỏ||
+2|Mong chúng ta không đánh mất niềm tin vào những người đi cùng||
+2|Hãy xây dựng mỗi ngày sự tin cậy giữa những người đồng nghiệp||
+2|Sức mạnh của tập thể đến từ sự đồng lòng trong những việc nhỏ||
+2|Chúng ta có thể bắt đầu bằng niềm tin vào những người đi cùng||
+2|Điều đáng quý nhất của tập thể là sự khác biệt được tôn trọng||
+2|Chúng ta có thể bắt đầu bằng sự đồng lòng trong những việc nhỏ||
+2|Sức mạnh của tập thể đến từ tinh thần chia sẻ khi gặp khó khăn||
+2|Chúng ta có thể bắt đầu bằng tinh thần chia sẻ khi gặp khó khăn||
+2|Mong chúng ta không đánh mất tinh thần chia sẻ khi gặp khó khăn||
+2|Điều đáng quý nhất của tập thể là trách nhiệm với công việc chung||
+2|Điều đáng quý nhất của tập thể là niềm tin vào những người đi cùng||
+2|Điều đáng quý nhất của tập thể là sự đồng lòng trong những việc nhỏ||
+2|Sức mạnh của tập thể đến từ sự tin cậy giữa những người đồng nghiệp||
+2|Chúng ta có thể bắt đầu bằng sự tin cậy giữa những người đồng nghiệp||
+2|Điều đáng quý nhất của tập thể là tinh thần chia sẻ khi gặp khó khăn||
+2|Mong chúng ta không đánh mất sự tin cậy giữa những người đồng nghiệp||
+2|Điều đáng quý nhất của tập thể là sự tin cậy giữa những người đồng nghiệp||
 # công nghệ & chuyển đổi số
 2|Chuyển đổi số toàn diện||Thay bằng: Đưa công nghệ vào vận hành các khâu. Chỉ rõ chuyển đổi khâu nào
 2|Cá nhân hóa ở quy mô lớn||Thay bằng: Tùy chỉnh cho hàng nghìn người cùng lúc. Dịch từ 'personalization at scale'
@@ -1249,6 +1645,244 @@
 1|Khôi phục dữ liệu nhanh chóng và an toàn||Thay bằng: Lấy lại dữ liệu bị mất nhanh, không lỗi. Gọn hơn
 1|Chuyển đổi mô hình vận hành truyền thống||Thay bằng: Đổi cách làm cũ sang làm trên hệ thống số. Dễ hiểu hơn
 1|Tối ưu hóa quy trình phát triển phần mềm||Thay bằng: Làm phần mềm nhanh và ít lỗi hơn. Đời thường hơn
+@câu hỏi tu từ và tương tác khán giả|Giữ câu hỏi thực sự cần tương tác; tránh tự hỏi tự trả lời liên tục.
+# câu hỏi tu từ và tương tác khán giả
+2|Chúng ta đang đi về đâu||
+2|Đã bao giờ quý vị tự hỏi||
+2|Thử hỏi chúng ta sẽ ra sao||
+2|Liệu chúng ta đã làm đủ chưa||
+2|Chúng ta còn chờ đợi điều gì||
+2|Vậy điều gì làm nên khác biệt||
+2|Quý vị có đồng ý với tôi không||
+2|Liệu có cách nào tốt hơn không||
+2|Chúng ta có thực sự hiểu điều đó||
+2|Câu trả lời nằm ở chính chúng ta||
+2|Ai trong chúng ta cũng từng tự hỏi||
+2|Nếu không phải hôm nay thì khi nào||
+2|Điều gì thực sự đọng lại sau tất cả||
+2|Vậy đâu là điều đáng trân trọng nhất||
+2|Có lẽ không ai trong chúng ta muốn bỏ lỡ||
+2|Quý vị đã từng nghĩ tới khả năng ấy chưa||
+2|Ai sẽ làm điều đó nếu không phải chúng ta||
+2|Chẳng phải đó là điều ai cũng mong muốn sao||
+2|Điều gì sẽ xảy ra nếu chúng ta không thay đổi||
+2|Vì sao điều tưởng chừng đơn giản lại khó đến vậy||
+2|Đã đến lúc tự hỏi mình về những điều chưa làm được||
+2|Quý vị có từng suy nghĩ về những điều chưa làm được||
+2|Đã đến lúc tự hỏi mình về những cơ hội đang trôi qua||
+2|Quý vị có từng suy nghĩ về những cơ hội đang trôi qua||
+2|Liệu chúng ta có đang bỏ qua những điều chưa làm được||
+2|Quý vị sẽ nghĩ gì khi nhắc tới những điều chưa làm được||
+2|Đã khi nào chúng ta nghĩ đến những cơ hội đang trôi qua||
+2|Có bao giờ chúng ta nhìn lại những cơ hội đang trôi qua||
+2|Chúng ta có dám nhìn thẳng vào những điều chưa làm được||
+2|Quý vị có từng suy nghĩ về những lựa chọn của chính mình||
+2|Đã đến lúc tự hỏi mình về ý nghĩa của việc có mặt tại đây||
+2|Chúng ta cần tự đặt câu hỏi về những cơ hội đang trôi qua||
+2|Quý vị sẽ nghĩ gì khi nhắc tới những cơ hội đang trôi qua||
+2|Đã đến lúc tự hỏi mình về giá trị phía sau mỗi quyết định||
+2|Quý vị có từng suy nghĩ về giá trị phía sau mỗi quyết định||
+2|Liệu chúng ta có đang bỏ qua những lựa chọn của chính mình||
+2|Đã khi nào chúng ta nghĩ đến những lựa chọn của chính mình||
+2|Quý vị có từng suy nghĩ về ý nghĩa của việc có mặt tại đây||
+2|Có bao giờ chúng ta nhìn lại những lựa chọn của chính mình||
+2|Liệu chúng ta có đang bỏ qua giá trị phía sau mỗi quyết định||
+2|Chúng ta có dám nhìn thẳng vào những lựa chọn của chính mình||
+2|Đã khi nào chúng ta nghĩ đến giá trị phía sau mỗi quyết định||
+2|Liệu chúng ta có đang bỏ qua ý nghĩa của việc có mặt tại đây||
+2|Có bao giờ chúng ta nhìn lại giá trị phía sau mỗi quyết định||
+2|Chúng ta cần tự đặt câu hỏi về những lựa chọn của chính mình||
+2|Đã khi nào chúng ta nghĩ đến ý nghĩa của việc có mặt tại đây||
+2|Đã đến lúc tự hỏi mình về những kỳ vọng mà người khác gửi gắm||
+2|Đã đến lúc tự hỏi mình về những điều tưởng như rất quen thuộc||
+2|Quý vị có từng suy nghĩ về trách nhiệm với những người đến sau||
+2|Chúng ta có dám nhìn thẳng vào ý nghĩa của việc có mặt tại đây||
+2|Chúng ta cần tự đặt câu hỏi về giá trị phía sau mỗi quyết định||
+2|Quý vị sẽ nghĩ gì khi nhắc tới giá trị phía sau mỗi quyết định||
+2|Chúng ta cần tự đặt câu hỏi về ý nghĩa của việc có mặt tại đây||
+2|Liệu chúng ta có thực sự quan tâm đến những điều chưa làm được||
+2|Đã khi nào chúng ta nghĩ đến những điều tưởng như rất quen thuộc||
+2|Có bao giờ chúng ta nhìn lại những kỳ vọng mà người khác gửi gắm||
+2|Liệu chúng ta có thực sự quan tâm đến những cơ hội đang trôi qua||
+2|Liệu chúng ta có đang bỏ qua trách nhiệm với những người đến sau||
+2|Có bao giờ chúng ta nhìn lại những điều tưởng như rất quen thuộc||
+2|Đã khi nào chúng ta nghĩ đến trách nhiệm với những người đến sau||
+2|Có bao giờ chúng ta nhìn lại trách nhiệm với những người đến sau||
+2|Liệu chúng ta có đang bỏ qua những kỳ vọng mà người khác gửi gắm||
+2|Chúng ta có dám nhìn thẳng vào trách nhiệm với những người đến sau||
+2|Chúng ta cần tự đặt câu hỏi về những điều tưởng như rất quen thuộc||
+2|Quý vị sẽ nghĩ gì khi nhắc tới những kỳ vọng mà người khác gửi gắm||
+2|Quý vị sẽ nghĩ gì khi nhắc tới những điều tưởng như rất quen thuộc||
+2|Chúng ta cần tự đặt câu hỏi về trách nhiệm với những người đến sau||
+2|Chúng ta có dám nhìn thẳng vào những kỳ vọng mà người khác gửi gắm||
+2|Chúng ta có dám nhìn thẳng vào những điều tưởng như rất quen thuộc||
+2|Quý vị sẽ nghĩ gì khi nhắc tới trách nhiệm với những người đến sau||
+2|Liệu chúng ta có thực sự quan tâm đến những lựa chọn của chính mình||
+2|Liệu chúng ta có thực sự quan tâm đến giá trị phía sau mỗi quyết định||
+2|Điều gì khiến chúng ta chưa dám đối diện với những điều chưa làm được||
+2|Liệu chúng ta có thực sự quan tâm đến ý nghĩa của việc có mặt tại đây||
+2|Điều gì khiến chúng ta chưa dám đối diện với những cơ hội đang trôi qua||
+2|Liệu chúng ta có thực sự quan tâm đến trách nhiệm với những người đến sau||
+2|Điều gì khiến chúng ta chưa dám đối diện với những lựa chọn của chính mình||
+2|Điều gì khiến chúng ta chưa dám đối diện với ý nghĩa của việc có mặt tại đây||
+2|Điều gì khiến chúng ta chưa dám đối diện với những kỳ vọng mà người khác gửi gắm||
+2|Điều gì khiến chúng ta chưa dám đối diện với những điều tưởng như rất quen thuộc||
+@thông điệp về thành công và thất bại|Tránh triết lý phổ quát; dùng ví dụ hoặc kinh nghiệm có căn cứ.
+# thông điệp về thành công và thất bại
+2|Ngã ở đâu đứng lên ở đó||
+2|Thất bại là người thầy lớn nhất||
+2|Không có nỗ lực nào là vô nghĩa||
+2|Thất bại không phải dấu chấm hết||
+2|Thành công không đến sau một đêm||
+2|Không phải ai đi nhanh cũng đi xa||
+2|Đừng đo thành công bằng danh vọng||
+2|Đừng xem nhẹ những lần dám sửa sai||
+2|Không có thành công nào đến dễ dàng||
+2|Đằng sau hào quang là những hy sinh||
+2|Những lần sai giúp ta hiểu mình hơn||
+2|Thành công được đánh đổi bằng mồ hôi||
+2|Điều làm nên thành công là sự bền bỉ||
+2|Vấp ngã cũng là cách để trưởng thành||
+2|Không có con đường tắt đến thành công||
+2|Hãy học cách trưởng thành từ thất bại||
+2|Giá trị của thành công nằm ở quá trình||
+2|Thành công đôi khi chỉ là không bỏ cuộc||
+2|Đừng xem nhẹ những lần tự mình đứng dậy||
+2|Đừng để một thất bại phủ nhận mọi cố gắng||
+2|Hãy lấy sức mạnh từ những lần dám sửa sai||
+2|Đừng xem nhẹ những lựa chọn không dễ dàng||
+2|Hãy tự viết định nghĩa thành công của mình||
+2|Đừng quên bài học từ những lần dám sửa sai||
+2|Đừng xem nhẹ những nỗ lực chưa được đền đáp||
+2|Hãy lấy sức mạnh từ những bước tiến rất nhỏ||
+2|Đừng quên bài học từ những bước tiến rất nhỏ||
+2|Hãy học cách trân trọng những lần dám sửa sai||
+2|Điều đáng tự hào nằm ở những bước tiến rất nhỏ||
+2|Hãy lấy sức mạnh từ những lần tự mình đứng dậy||
+2|Chúng ta trưởng thành qua những lần dám sửa sai||
+2|Hãy học cách trân trọng những bước tiến rất nhỏ||
+2|Đừng quên bài học từ những lần tự mình đứng dậy||
+2|Hãy nhìn lại giá trị của những bước tiến rất nhỏ||
+2|Hãy lấy sức mạnh từ những lựa chọn không dễ dàng||
+2|Đừng quên bài học từ những lựa chọn không dễ dàng||
+2|Đừng xem nhẹ những trải nghiệm không thể mua được||
+2|Điều đáng tự hào nằm ở những lần tự mình đứng dậy||
+2|Hãy lấy sức mạnh từ những ngày không ai nhìn thấy||
+2|Chúng ta trưởng thành qua những bước tiến rất nhỏ||
+2|Hãy lấy sức mạnh từ những nỗ lực chưa được đền đáp||
+2|Đừng quên bài học từ những ngày không ai nhìn thấy||
+2|Hãy học cách trân trọng những lần tự mình đứng dậy||
+2|Điều đáng tự hào nằm ở những lựa chọn không dễ dàng||
+2|Hãy nhìn lại giá trị của những lần tự mình đứng dậy||
+2|Điều đáng tự hào nằm ở những ngày không ai nhìn thấy||
+2|Hãy học cách trân trọng những lựa chọn không dễ dàng||
+2|Đừng xem nhẹ những lần tưởng chừng không thể vượt qua||
+2|Hãy học cách trân trọng những ngày không ai nhìn thấy||
+2|Hãy học cách trân trọng những nỗ lực chưa được đền đáp||
+2|Hãy nhìn lại giá trị của những ngày không ai nhìn thấy||
+2|Chúng ta trưởng thành qua những lựa chọn không dễ dàng||
+2|Tôi tin rằng chúng ta cần ghi nhớ những lần dám sửa sai||
+2|Chúng ta trưởng thành qua những ngày không ai nhìn thấy||
+2|Hãy nhìn lại giá trị của những nỗ lực chưa được đền đáp||
+2|Chúng ta có thể học được nhiều từ những lần dám sửa sai||
+2|Chúng ta trưởng thành qua những nỗ lực chưa được đền đáp||
+2|Chúng ta có thể học được nhiều từ những bước tiến rất nhỏ||
+2|Thành công thực sự được xây dựng từ những lần dám sửa sai||
+2|Đừng quên bài học từ những trải nghiệm không thể mua được||
+2|Điều đáng tự hào nằm ở những trải nghiệm không thể mua được||
+2|Thành công thực sự được xây dựng từ những bước tiến rất nhỏ||
+2|Chúng ta có thể học được nhiều từ những lần tự mình đứng dậy||
+2|Hãy nhìn lại giá trị của những trải nghiệm không thể mua được||
+2|Tôi tin rằng chúng ta cần ghi nhớ những lựa chọn không dễ dàng||
+2|Điều đáng tự hào nằm ở những lần tưởng chừng không thể vượt qua||
+2|Tôi tin rằng chúng ta cần ghi nhớ những ngày không ai nhìn thấy||
+2|Tôi tin rằng chúng ta cần ghi nhớ những nỗ lực chưa được đền đáp||
+2|Thành công thực sự được xây dựng từ những lựa chọn không dễ dàng||
+2|Chúng ta có thể học được nhiều từ những nỗ lực chưa được đền đáp||
+2|Hãy nhìn lại giá trị của những lần tưởng chừng không thể vượt qua||
+2|Thành công thực sự được xây dựng từ những ngày không ai nhìn thấy||
+2|Chúng ta trưởng thành qua những lần tưởng chừng không thể vượt qua||
+2|Thành công thực sự được xây dựng từ những nỗ lực chưa được đền đáp||
+2|Tôi tin rằng chúng ta cần ghi nhớ những trải nghiệm không thể mua được||
+2|Chúng ta có thể học được nhiều từ những trải nghiệm không thể mua được||
+2|Tôi tin rằng chúng ta cần ghi nhớ những lần tưởng chừng không thể vượt qua||
+2|Chúng ta có thể học được nhiều từ những lần tưởng chừng không thể vượt qua||
+2|Thành công thực sự được xây dựng từ những lần tưởng chừng không thể vượt qua||
+@động viên và truyền cảm hứng|Nêu việc người nghe có thể làm; tránh lời động viên tuyệt đối hoặc không phù hợp hoàn cảnh.
+# động viên và truyền cảm hứng
+2|Bạn mạnh mẽ hơn bạn nghĩ||
+2|Đừng sợ khi phải bắt đầu lại||
+2|Hãy cho mình thêm một cơ hội||
+2|Đừng để nỗi sợ giữ chân mình||
+2|Hãy cứ bước đi rồi đường sẽ mở||
+2|Hãy dám sống với điều mình tin||
+2|Hãy cho phép bản thân được sai||
+2|Hãy tin rằng bạn có thể làm được||
+2|Chỉ cần tiến lên dù một bước nhỏ||
+2|Mỗi ngày là một cơ hội để bắt đầu||
+2|Hãy biến sự do dự thành hành động||
+2|Đừng để quá khứ cản bước tương lai||
+2|Bạn xứng đáng với những điều tốt đẹp||
+2|Thất bại hôm nay không định nghĩa bạn||
+2|Đừng bao giờ nghi ngờ khả năng của mình||
+2|Không ai có thể lấy đi niềm tin của bạn||
+2|Chỉ cần không bỏ cuộc thì vẫn còn cơ hội||
+2|Hãy mạnh dạn làm điều mình từng ngại làm||
+2|Hãy mạnh dạn bắt đầu lại từ điều nhỏ nhất||
+2|Hãy mạnh dạn đi xa hơn những gì từng nghĩ||
+2|Hãy mạnh dạn thử sức với một lựa chọn mới||
+2|Đừng ngại trở thành phiên bản khác của mình||
+2|Hãy mạnh dạn đứng lên sau những lần vấp ngã||
+2|Hãy tìm cách để làm điều mình từng ngại làm||
+2|Hãy tìm cách để bắt đầu lại từ điều nhỏ nhất||
+2|Hãy tìm cách để đi xa hơn những gì từng nghĩ||
+2|Hãy tìm cách để thử sức với một lựa chọn mới||
+2|Mỗi ngày hãy thử làm điều mình từng ngại làm||
+2|Mỗi ngày hãy thử đi xa hơn những gì từng nghĩ||
+2|Mỗi ngày hãy thử thử sức với một lựa chọn mới||
+2|Chúng ta có quyền bắt đầu lại từ điều nhỏ nhất||
+2|Chúng ta có quyền đi xa hơn những gì từng nghĩ||
+2|Hãy tìm cách để đứng lên sau những lần vấp ngã||
+2|Chúng ta có quyền thử sức với một lựa chọn mới||
+2|Đừng so sánh hành trình của mình với người khác||
+2|Đã đến lúc chúng ta làm điều mình từng ngại làm||
+2|Mỗi ngày hãy thử đứng lên sau những lần vấp ngã||
+2|Hãy mạnh dạn theo đuổi điều có ý nghĩa với mình||
+2|Đã đến lúc chúng ta bắt đầu lại từ điều nhỏ nhất||
+2|Chúng ta có quyền đứng lên sau những lần vấp ngã||
+2|Hãy tin vào khả năng bắt đầu lại từ điều nhỏ nhất||
+2|Hãy tin vào khả năng đi xa hơn những gì từng nghĩ||
+2|Hãy tin vào khả năng thử sức với một lựa chọn mới||
+2|Mỗi ngày hãy thử vượt qua giới hạn do mình đặt ra||
+2|Đã đến lúc chúng ta đứng lên sau những lần vấp ngã||
+2|Chúng ta có quyền vượt qua giới hạn do mình đặt ra||
+2|Chúng ta có quyền tiến thêm một bước về phía trước||
+2|Hãy cho mình cơ hội để làm điều mình từng ngại làm||
+2|Hãy tìm cách để theo đuổi điều có ý nghĩa với mình||
+2|Hãy cho mình cơ hội để thử sức với một lựa chọn mới||
+2|Mỗi ngày hãy thử theo đuổi điều có ý nghĩa với mình||
+2|Đã đến lúc chúng ta vượt qua giới hạn do mình đặt ra||
+2|Đã đến lúc chúng ta tiến thêm một bước về phía trước||
+2|Đừng để nỗi lo ngăn mình làm điều mình từng ngại làm||
+2|Đừng tự giới hạn khi muốn làm điều mình từng ngại làm||
+2|Hãy cho mình cơ hội để đứng lên sau những lần vấp ngã||
+2|Hãy tin vào khả năng vượt qua giới hạn do mình đặt ra||
+2|Đừng để nỗi lo ngăn mình bắt đầu lại từ điều nhỏ nhất||
+2|Hãy tin vào khả năng tiến thêm một bước về phía trước||
+2|Đừng để nỗi lo ngăn mình đi xa hơn những gì từng nghĩ||
+2|Đừng để nỗi lo ngăn mình thử sức với một lựa chọn mới||
+2|Đã đến lúc chúng ta theo đuổi điều có ý nghĩa với mình||
+2|Đừng tự giới hạn khi muốn bắt đầu lại từ điều nhỏ nhất||
+2|Đừng tự giới hạn khi muốn đi xa hơn những gì từng nghĩ||
+2|Hãy tin vào khả năng theo đuổi điều có ý nghĩa với mình||
+2|Hãy cho mình cơ hội để vượt qua giới hạn do mình đặt ra||
+2|Đừng để nỗi lo ngăn mình đứng lên sau những lần vấp ngã||
+2|Hãy cho mình cơ hội để tiến thêm một bước về phía trước||
+2|Đừng để nỗi lo ngăn mình tiến thêm một bước về phía trước||
+2|Hãy cho mình cơ hội để theo đuổi điều có ý nghĩa với mình||
+2|Đừng tự giới hạn khi muốn vượt qua giới hạn do mình đặt ra||
+2|Đừng tự giới hạn khi muốn tiến thêm một bước về phía trước||
+2|Đừng tự giới hạn khi muốn theo đuổi điều có ý nghĩa với mình||
 @nhận xét hạn chế và nguyên nhân|Chỉ rõ hạn chế, phạm vi, bằng chứng và nguyên nhân nếu có.
 # nhận xét hạn chế và nguyên nhân
 2|Còn gặp không ít khó khăn||
@@ -1351,6 +1985,88 @@
 2|Điều có thể rút ra từ toàn bộ phân tích là||
 2|Đây là điểm tựa cho những bước tiến tiếp theo||
 2|Đây là nền tảng để hướng đến những mục tiêu lớn hơn||
+@kể chuyện dẫn vào thông điệp|Dùng câu chuyện có nhân vật, tình huống thật; tránh dựng ký ức hoặc lời kể thay người phát biểu.
+# kể chuyện dẫn vào thông điệp
+2|Tôi nhớ như in ngày hôm ấy||
+2|Có lần một người đã nói với tôi||
+2|Để tôi kể quý vị nghe một chuyện||
+2|Chuyện tưởng nhỏ mà không hề nhỏ||
+2|Có một câu chuyện tôi vẫn nhớ mãi||
+2|Ngày ấy tôi chưa hiểu hết ý nghĩa||
+2|Một kỷ niệm bỗng hiện lên trong tôi||
+2|Từ câu chuyện rất nhỏ ấy tôi nhận ra||
+2|Một lần tình cờ tôi được nghe tâm sự||
+2|Có một hình ảnh tôi không bao giờ quên||
+2|Câu chuyện này không phải để kể cho vui||
+2|Tôi muốn bắt đầu bằng một câu chuyện nhỏ||
+2|Tôi từng gặp một người khiến tôi suy nghĩ||
+2|Tôi muốn đưa quý vị trở lại một thời điểm||
+2|Tôi từng đứng trước một lựa chọn khó khăn||
+2|Chuyện xảy ra vào một ngày rất bình thường||
+2|Đôi khi bài học đến từ một cuộc gặp bất ngờ||
+2|Một câu nói giản dị nhưng theo tôi nhiều năm||
+2|Có những câu chuyện không cần lời giải thích||
+2|Tôi chưa bao giờ quên những ngày đầu đầy bỡ ngỡ||
+2|Tôi chưa bao giờ quên một người âm thầm làm việc||
+2|Tôi chưa bao giờ quên một lời động viên đúng lúc||
+2|Có một kỷ niệm gắn với những ngày đầu đầy bỡ ngỡ||
+2|Có một kỷ niệm gắn với một người âm thầm làm việc||
+2|Có một kỷ niệm gắn với một lời động viên đúng lúc||
+2|Tôi chưa bao giờ quên một quyết định không dễ dàng||
+2|Có một kỷ niệm gắn với một quyết định không dễ dàng||
+2|Tôi từng có dịp chứng kiến những ngày đầu đầy bỡ ngỡ||
+2|Tôi từng có dịp chứng kiến một lần đứng trước ngã rẽ||
+2|Một cuộc trò chuyện tình cờ đã thay đổi cách tôi nhìn||
+2|Tôi chưa bao giờ quên một nỗ lực không được nhìn thấy||
+2|Tôi từng có dịp chứng kiến một người âm thầm làm việc||
+2|Tôi chưa bao giờ quên một cuộc chia tay đầy lưu luyến||
+2|Có một kỷ niệm gắn với một nỗ lực không được nhìn thấy||
+2|Có một kỷ niệm gắn với một cuộc chia tay đầy lưu luyến||
+2|Tôi muốn kể một câu chuyện về những ngày đầu đầy bỡ ngỡ||
+2|Tôi muốn kể một câu chuyện về một lần đứng trước ngã rẽ||
+2|Tôi đã học được nhiều điều từ những ngày đầu đầy bỡ ngỡ||
+2|Tôi đã học được nhiều điều từ một người âm thầm làm việc||
+2|Tôi đã học được nhiều điều từ một lời động viên đúng lúc||
+2|Có một cuộc gặp làm tôi nghĩ về một lần đứng trước ngã rẽ||
+2|Có một cuộc gặp làm tôi nghĩ về những ngày đầu đầy bỡ ngỡ||
+2|Tôi muốn kể một câu chuyện về một quyết định không dễ dàng||
+2|Tôi từng có dịp chứng kiến một nỗ lực không được nhìn thấy||
+2|Tôi từng có dịp chứng kiến một cuộc chia tay đầy lưu luyến||
+2|Có một cuộc gặp làm tôi nghĩ về một người âm thầm làm việc||
+2|Có một cuộc gặp làm tôi nghĩ về một lời động viên đúng lúc||
+2|Tôi đã học được nhiều điều từ một quyết định không dễ dàng||
+2|Tôi từng có dịp chứng kiến một cuộc gặp gỡ không hẹn trước||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một lần đứng trước ngã rẽ||
+2|Tôi muốn bắt đầu bằng hình ảnh của những ngày đầu đầy bỡ ngỡ||
+2|Có một cuộc gặp làm tôi nghĩ về một quyết định không dễ dàng||
+2|Tôi muốn bắt đầu bằng hình ảnh của một lần đứng trước ngã rẽ||
+2|Tôi đã học được nhiều điều từ một cuộc gặp gỡ không hẹn trước||
+2|Tôi muốn bắt đầu bằng hình ảnh của một lời động viên đúng lúc||
+2|Có một câu chuyện khiến tôi nhớ đến những ngày đầu đầy bỡ ngỡ||
+2|Tôi muốn kể một câu chuyện về một nỗ lực không được nhìn thấy||
+2|Tôi muốn kể một câu chuyện về một cuộc chia tay đầy lưu luyến||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một người âm thầm làm việc||
+2|Có một câu chuyện khiến tôi nhớ đến một lần đứng trước ngã rẽ||
+2|Tôi muốn kể một câu chuyện về một cuộc gặp gỡ không hẹn trước||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một lời động viên đúng lúc||
+2|Tôi đã học được nhiều điều từ một nỗ lực không được nhìn thấy||
+2|Có một câu chuyện khiến tôi nhớ đến một lời động viên đúng lúc||
+2|Có một cuộc gặp làm tôi nghĩ về một cuộc gặp gỡ không hẹn trước||
+2|Tôi muốn bắt đầu bằng hình ảnh của một quyết định không dễ dàng||
+2|Có một câu chuyện khiến tôi nhớ đến một quyết định không dễ dàng||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một nỗ lực không được nhìn thấy||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một cuộc chia tay đầy lưu luyến||
+2|Tôi vẫn nhớ cảm giác khi nhìn thấy một cuộc gặp gỡ không hẹn trước||
+2|Tôi muốn bắt đầu bằng hình ảnh của một nỗ lực không được nhìn thấy||
+2|Tôi muốn bắt đầu bằng hình ảnh của một cuộc chia tay đầy lưu luyến||
+2|Có một câu chuyện khiến tôi nhớ đến một nỗ lực không được nhìn thấy||
+2|Có một câu chuyện khiến tôi nhớ đến một cuộc chia tay đầy lưu luyến||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một lần đứng trước ngã rẽ||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một người âm thầm làm việc||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một lời động viên đúng lúc||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một quyết định không dễ dàng||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một cuộc chia tay đầy lưu luyến||
+2|Tôi xin chia sẻ một trải nghiệm liên quan đến một cuộc gặp gỡ không hẹn trước||
 @kiến nghị và giải pháp thiếu đầu ra|Nêu việc cần làm, đơn vị chịu trách nhiệm và sản phẩm.
 # kiến nghị và giải pháp thiếu đầu ra
 2|Cần có sự đổi mới từ gốc rễ||
@@ -1451,6 +2167,163 @@
 2|Ổn định, lâu dài và có khả năng phát triển||
 2|Bài bản, chuyên nghiệp và mang tính dài hạn||
 2|Thực tiễn, khả thi và có khả năng nhân rộng||
+@dẫn nhập cảm xúc và tạo không khí|Thay cảm xúc chung chung bằng chi tiết có thật; không gán cảm xúc cho toàn bộ người nghe.
+# dẫn nhập cảm xúc và tạo không khí
+2|Dường như thời gian chậm lại||
+2|Trái tim tôi như được sưởi ấm||
+2|Giây phút này sẽ còn đọng lại||
+2|Tôi không giấu được niềm tự hào||
+2|Không khí hôm nay thật khó quên||
+2|Tôi cảm nhận được nhịp đập chung||
+2|Từng ánh mắt đều nói lên niềm vui||
+2|Những cảm xúc đan xen khó gọi tên||
+2|Hôm nay niềm vui như được nhân lên||
+2|Nhìn xuống những hàng ghế phía dưới||
+2|Trong tôi dâng lên một niềm xúc động||
+2|Những nụ cười làm sáng cả khán phòng||
+2|Tôi muốn lưu giữ niềm tự hào lặng lẽ||
+2|Khó có thể diễn tả hết cảm xúc lúc này||
+2|Đây là giây phút khiến chúng ta lắng lòng||
+2|Niềm xúc động hiện rõ trên từng gương mặt||
+2|Giây phút này khiến tôi không khỏi bồi hồi||
+2|Bầu không khí như được tiếp thêm năng lượng||
+2|Khoảnh khắc này gợi lên niềm tự hào lặng lẽ||
+2|Tôi muốn lưu giữ sự gắn bó vượt qua lời nói||
+2|Có những điều chỉ trái tim mới cảm nhận được||
+2|Tôi muốn lưu giữ một niềm xúc động rất riêng||
+2|Hội trường hôm nay chứa đựng biết bao cảm xúc||
+2|Buổi lễ khiến tôi nhớ đến niềm tự hào lặng lẽ||
+2|Tôi muốn lưu giữ những ký ức đẹp của một thời||
+2|Buổi gặp mặt này đánh thức niềm tự hào lặng lẽ||
+2|Điều đọng lại trong tôi là niềm tự hào lặng lẽ||
+2|Đứng trước quý vị tôi thấy niềm tự hào lặng lẽ||
+2|Có lẽ chúng ta đang cùng chung một nhịp cảm xúc||
+2|Khoảnh khắc này gợi lên sự ấm áp của tình người||
+2|Tôi muốn lưu giữ niềm vui khó diễn tả thành lời||
+2|Tôi muốn lưu giữ những tình cảm không dễ gọi tên||
+2|Buổi lễ khiến tôi nhớ đến sự ấm áp của tình người||
+2|Buổi gặp mặt này đánh thức sự ấm áp của tình người||
+2|Điều đọng lại trong tôi là sự ấm áp của tình người||
+2|Đứng trước quý vị tôi thấy sự ấm áp của tình người||
+2|Khoảnh khắc này gợi lên một niềm xúc động rất riêng||
+2|Hôm nay tôi chợt cảm thấy sự gắn bó vượt qua lời nói||
+2|Hôm nay tôi chợt cảm thấy một niềm xúc động rất riêng||
+2|Đứng trước quý vị tôi thấy sự gắn bó vượt qua lời nói||
+2|Buổi lễ khiến tôi nhớ đến một niềm xúc động rất riêng||
+2|Buổi gặp mặt này đánh thức sự gắn bó vượt qua lời nói||
+2|Khoảnh khắc này gợi lên niềm vui khó diễn tả thành lời||
+2|Khoảnh khắc này gợi lên một cảm giác thân thuộc đến lạ||
+2|Buổi gặp mặt này đánh thức một niềm xúc động rất riêng||
+2|Hôm nay tôi chợt cảm thấy những ký ức đẹp của một thời||
+2|Điều đọng lại trong tôi là một niềm xúc động rất riêng||
+2|Điều đọng lại trong tôi là những ký ức đẹp của một thời||
+2|Đứng trước quý vị tôi thấy những ký ức đẹp của một thời||
+2|Khoảnh khắc này gợi lên những tình cảm không dễ gọi tên||
+2|Buổi lễ khiến tôi nhớ đến niềm vui khó diễn tả thành lời||
+2|Nhìn những gương mặt ấy tôi cảm nhận niềm tự hào lặng lẽ||
+2|Buổi lễ khiến tôi nhớ đến một cảm giác thân thuộc đến lạ||
+2|Hôm nay tôi chợt cảm thấy niềm vui khó diễn tả thành lời||
+2|Hôm nay tôi chợt cảm thấy một cảm giác thân thuộc đến lạ||
+2|Trong giây phút này tôi nghĩ đến sự ấm áp của tình người||
+2|Buổi gặp mặt này đánh thức một cảm giác thân thuộc đến lạ||
+2|Hôm nay tôi chợt cảm thấy những tình cảm không dễ gọi tên||
+2|Điều đọng lại trong tôi là niềm vui khó diễn tả thành lời||
+2|Đứng trước quý vị tôi thấy niềm vui khó diễn tả thành lời||
+2|Điều đọng lại trong tôi là một cảm giác thân thuộc đến lạ||
+2|Đứng trước quý vị tôi thấy một cảm giác thân thuộc đến lạ||
+2|Buổi lễ khiến tôi nhớ đến những tình cảm không dễ gọi tên||
+2|Buổi gặp mặt này đánh thức những tình cảm không dễ gọi tên||
+2|Trong giây phút này tôi nghĩ đến sự gắn bó vượt qua lời nói||
+2|Tôi tin nhiều người ở đây đang cảm nhận niềm tự hào lặng lẽ||
+2|Nhìn những gương mặt ấy tôi cảm nhận sự ấm áp của tình người||
+2|Trong giây phút này tôi nghĩ đến những ký ức đẹp của một thời||
+2|Tôi tin nhiều người ở đây đang cảm nhận sự ấm áp của tình người||
+2|Trong giây phút này tôi nghĩ đến niềm vui khó diễn tả thành lời||
+2|Nhìn những gương mặt ấy tôi cảm nhận sự gắn bó vượt qua lời nói||
+2|Trong giây phút này tôi nghĩ đến một cảm giác thân thuộc đến lạ||
+2|Trong giây phút này tôi nghĩ đến những tình cảm không dễ gọi tên||
+2|Nhìn những gương mặt ấy tôi cảm nhận một niềm xúc động rất riêng||
+2|Nhìn những gương mặt ấy tôi cảm nhận những ký ức đẹp của một thời||
+2|Tôi tin nhiều người ở đây đang cảm nhận sự gắn bó vượt qua lời nói||
+2|Tôi tin nhiều người ở đây đang cảm nhận một niềm xúc động rất riêng||
+2|Nhìn những gương mặt ấy tôi cảm nhận những tình cảm không dễ gọi tên||
+2|Tôi tin nhiều người ở đây đang cảm nhận một cảm giác thân thuộc đến lạ||
+2|Tôi tin nhiều người ở đây đang cảm nhận những tình cảm không dễ gọi tên||
+@tương lai, tầm nhìn và lời hứa|Thay dự báo và lời hứa mơ hồ bằng mục tiêu, điều kiện và thời hạn có cơ sở.
+# tương lai, tầm nhìn và lời hứa
+2|Phía trước là cả một chân trời||
+2|Tương lai không tự nhiên mà đến||
+2|Ngày mai sẽ được viết từ hôm nay||
+2|Hôm nay là khởi đầu cho ngày mai||
+2|Hãy mở lòng với những khả năng mới||
+2|Có một tương lai rộng mở phía trước||
+2|Hãy làm chủ tương lai của chính mình||
+2|Chúng ta cùng hướng mắt về phía trước||
+2|Không ai biết trước tương lai sẽ ra sao||
+2|Những điều tốt đẹp nhất còn ở phía trước||
+2|Chúng ta có quyền mơ về một ngày mai khác||
+2|Hãy biến ngày mai thành điều đáng chờ đợi||
+2|Đừng để những cơ hội của ngày mai vụt mất||
+2|Chúng ta đang đứng trước những thời cơ mới||
+2|Chúng ta sẽ không ngừng tiến về phía trước||
+2|Mỗi người có thể góp phần tạo nên ngày mai||
+2|Hãy cùng chờ đón những cơ hội chưa từng có||
+2|Niềm tin hôm nay sẽ thành quả ngọt ngày mai||
+2|Hãy tin tưởng vào những cơ hội chưa từng có||
+2|Hãy cùng chờ đón một ngày mai nhiều hy vọng||
+2|Hãy tin tưởng vào một viễn cảnh tốt đẹp hơn||
+2|Ngày mai bắt đầu từ những quyết định hôm nay||
+2|Chúng ta chưa đi hết những khả năng của mình||
+2|Hãy tin tưởng vào một ngày mai nhiều hy vọng||
+2|Hãy cùng chờ đón những bước tiến đáng mong đợi||
+2|Hãy tin tưởng vào những bước tiến đáng mong đợi||
+2|Chúng ta cùng hướng tới những cơ hội chưa từng có||
+2|Hãy cùng chờ đón một chặng đường nhiều triển vọng||
+2|Chúng ta cùng hướng tới một ngày mai nhiều hy vọng||
+2|Chúng ta có thể tạo dựng một viễn cảnh tốt đẹp hơn||
+2|Hãy tin tưởng vào một chặng đường nhiều triển vọng||
+2|Chúng ta có thể tạo dựng những cơ hội chưa từng có||
+2|Những nỗ lực hôm nay mở ra những cơ hội chưa từng có||
+2|Những nỗ lực hôm nay mở ra một viễn cảnh tốt đẹp hơn||
+2|Hãy cùng chờ đón một tương lai do chính mình lựa chọn||
+2|Những nỗ lực hôm nay mở ra một ngày mai nhiều hy vọng||
+2|Chúng ta cùng hướng tới những bước tiến đáng mong đợi||
+2|Hãy cùng chờ đón những khả năng vượt khỏi giới hạn cũ||
+2|Hãy tin tưởng vào những khả năng vượt khỏi giới hạn cũ||
+2|Chúng tôi mong muốn xây dựng một viễn cảnh tốt đẹp hơn||
+2|Chúng tôi mong muốn xây dựng một ngày mai nhiều hy vọng||
+2|Chúng ta sẽ tiếp tục nỗ lực vì những cơ hội chưa từng có||
+2|Những nỗ lực hôm nay mở ra những bước tiến đáng mong đợi||
+2|Chúng ta cùng hướng tới một chặng đường nhiều triển vọng||
+2|Chúng ta có thể tạo dựng một chặng đường nhiều triển vọng||
+2|Điều chúng ta đang theo đuổi là một viễn cảnh tốt đẹp hơn||
+2|Điều chúng ta đang theo đuổi là những cơ hội chưa từng có||
+2|Chúng ta sẽ tiếp tục nỗ lực vì một ngày mai nhiều hy vọng||
+2|Chúng tôi mong muốn xây dựng những bước tiến đáng mong đợi||
+2|Chúng ta có thể tạo dựng những thay đổi có ý nghĩa lâu dài||
+2|Điều chúng ta đang theo đuổi là một ngày mai nhiều hy vọng||
+2|Những nỗ lực hôm nay mở ra một chặng đường nhiều triển vọng||
+2|Chúng ta cùng hướng tới một tương lai do chính mình lựa chọn||
+2|Chúng ta sẽ tiếp tục nỗ lực vì những bước tiến đáng mong đợi||
+2|Chúng ta cùng hướng tới những khả năng vượt khỏi giới hạn cũ||
+2|Chúng ta có thể tạo dựng những khả năng vượt khỏi giới hạn cũ||
+2|Chúng tôi mong muốn xây dựng một chặng đường nhiều triển vọng||
+2|Chúng ta có thể tạo dựng một tương lai do chính mình lựa chọn||
+2|Điều chúng ta đang theo đuổi là những bước tiến đáng mong đợi||
+2|Chúng tôi mong muốn xây dựng những thay đổi có ý nghĩa lâu dài||
+2|Từng việc hôm nay sẽ góp phần tạo nên một viễn cảnh tốt đẹp hơn||
+2|Những nỗ lực hôm nay mở ra những khả năng vượt khỏi giới hạn cũ||
+2|Chúng ta sẽ tiếp tục nỗ lực vì một chặng đường nhiều triển vọng||
+2|Chúng ta sẽ tiếp tục nỗ lực vì những thay đổi có ý nghĩa lâu dài||
+2|Điều chúng ta đang theo đuổi là những thay đổi có ý nghĩa lâu dài||
+2|Chúng tôi mong muốn xây dựng những khả năng vượt khỏi giới hạn cũ||
+2|Từng việc hôm nay sẽ góp phần tạo nên những bước tiến đáng mong đợi||
+2|Chúng ta sẽ tiếp tục nỗ lực vì một tương lai do chính mình lựa chọn||
+2|Điều chúng ta đang theo đuổi là một tương lai do chính mình lựa chọn||
+2|Từng việc hôm nay sẽ góp phần tạo nên một chặng đường nhiều triển vọng||
+2|Từng việc hôm nay sẽ góp phần tạo nên những thay đổi có ý nghĩa lâu dài||
+2|Từng việc hôm nay sẽ góp phần tạo nên những khả năng vượt khỏi giới hạn cũ||
+2|Từng việc hôm nay sẽ góp phần tạo nên một tương lai do chính mình lựa chọn||
 @biến thể câu hướng tới tương lai|Thay bằng mục tiêu, thời hạn và kết quả kỳ vọng.
 # biến thể câu hướng tới tương lai
 2|Tạo đà cho sự bứt phá từ nội lực||
@@ -1589,6 +2462,88 @@
 1|Thúc đẩy nền kinh tế dựa trên tri thức||
 1|Tạo lập trải nghiệm công nghệ khác biệt||
 1|Tạo ra trải nghiệm số giàu tính cá nhân||
+@tri ân thầy cô và nghề giáo|Ghi nhận đóng góp cụ thể; không lạm dụng hình ảnh người lái đò, hy sinh.
+# tri ân thầy cô và nghề giáo
+1|Người gieo chữ cho đời||
+1|Những chuyến đò không tên||
+1|Người nâng bước bao thế hệ||
+1|Bụi phấn vương trên mái tóc||
+1|Tấm lòng người thầy còn mãi||
+1|Những người lái đò thầm lặng||
+1|Thầy cô là những người giữ lửa||
+1|Những bàn tay kiên nhẫn dìu dắt||
+1|Những hy sinh không thể đong đếm||
+1|Tình yêu nghề vượt lên mọi vất vả||
+1|Những năm tháng đứng trên bục giảng||
+1|Người thầy không chỉ trao kiến thức||
+1|Bao thế hệ trưởng thành từ mái trường||
+1|Nghề giáo là nghề vun trồng con người||
+1|Những bài giảng mang theo cả tấm lòng||
+1|Những con người làm việc bằng trái tim||
+1|Từng trang giáo án chứa đựng tâm huyết||
+1|Những điều thầy cô gửi gắm vào học trò||
+1|Những ánh mắt tin tưởng trên bục giảng||
+1|Thầy cô đã dành cả thanh xuân cho học trò||
+1|Chúng ta tự hào về những đồng nghiệp gắn bó với nghề||
+1|Hãy cùng ghi nhận những người kiên trì dìu dắt học trò||
+1|Chúng ta luôn ghi nhớ những đồng nghiệp gắn bó với nghề||
+1|Chúng ta tự hào về những người kiên trì dìu dắt học trò||
+1|Hãy cùng ghi nhận những người bền bỉ truyền đạt tri thức||
+1|Hôm nay xin được tri ân những đồng nghiệp gắn bó với nghề||
+1|Chúng ta không thể quên những đồng nghiệp gắn bó với nghề||
+1|Xin gửi lời biết ơn tới những đồng nghiệp gắn bó với nghề||
+1|Hãy cùng ghi nhận những người gửi niềm tin vào thế hệ trẻ||
+1|Hãy cùng ghi nhận những người dành tâm huyết cho bục giảng||
+1|Chúng ta luôn ghi nhớ những người tận tụy với từng lớp học||
+1|Chúng ta tự hào về những người gửi niềm tin vào thế hệ trẻ||
+1|Chúng ta tự hào về những người dành tâm huyết cho bục giảng||
+1|Hãy cùng ghi nhận những thầy cô lặng lẽ phía sau thành tích||
+1|Xin được gửi tình cảm tới những đồng nghiệp gắn bó với nghề||
+1|Hôm nay xin được tri ân những người kiên trì dìu dắt học trò||
+1|Chúng ta không thể quên những người kiên trì dìu dắt học trò||
+1|Xin dành sự trân trọng cho những đồng nghiệp gắn bó với nghề||
+1|Chúng ta tự hào về những thầy cô lặng lẽ phía sau thành tích||
+1|Xin gửi lời biết ơn tới những người kiên trì dìu dắt học trò||
+1|Hôm nay xin được tri ân những người tận tụy với từng lớp học||
+1|Chúng ta luôn ghi nhớ những người bền bỉ truyền đạt tri thức||
+1|Chúng ta không thể quên những người tận tụy với từng lớp học||
+1|Chúng ta luôn ghi nhớ những người gửi niềm tin vào thế hệ trẻ||
+1|Xin được gửi tình cảm tới những người kiên trì dìu dắt học trò||
+1|Hôm nay xin được tri ân những người bền bỉ truyền đạt tri thức||
+1|Chúng ta luôn ghi nhớ những người dành tâm huyết cho bục giảng||
+1|Xin được gửi tình cảm tới những người tận tụy với từng lớp học||
+1|Hôm nay xin được tri ân những người gửi niềm tin vào thế hệ trẻ||
+1|Xin dành sự trân trọng cho những người tận tụy với từng lớp học||
+1|Chúng ta không thể quên những người gửi niềm tin vào thế hệ trẻ||
+1|Xin gửi lời biết ơn tới những người gửi niềm tin vào thế hệ trẻ||
+1|Xin gửi lời biết ơn tới những người dành tâm huyết cho bục giảng||
+1|Chúng ta không thể quên những thầy cô lặng lẽ phía sau thành tích||
+1|Xin gửi lời biết ơn tới những thầy cô lặng lẽ phía sau thành tích||
+1|Xin dành sự trân trọng cho những người bền bỉ truyền đạt tri thức||
+1|Xin được gửi tình cảm tới những người gửi niềm tin vào thế hệ trẻ||
+1|Hãy cùng ghi nhận những người vẫn miệt mài với từng trang giáo án||
+1|Xin dành sự trân trọng cho những người gửi niềm tin vào thế hệ trẻ||
+1|Chúng ta tự hào về những người vẫn miệt mài với từng trang giáo án||
+1|Xin được gửi tình cảm tới những thầy cô lặng lẽ phía sau thành tích||
+1|Xin dành sự trân trọng cho những người dành tâm huyết cho bục giảng||
+1|Nhân ngày này xin được tôn vinh những người tận tụy với từng lớp học||
+1|Nhân ngày này xin được tôn vinh những người kiên trì dìu dắt học trò||
+1|Xin dành sự trân trọng cho những thầy cô lặng lẽ phía sau thành tích||
+1|Chúng ta luôn ghi nhớ những người vẫn miệt mài với từng trang giáo án||
+1|Nhân ngày này xin được tôn vinh những người bền bỉ truyền đạt tri thức||
+1|Hôm nay xin được tri ân những người vẫn miệt mài với từng trang giáo án||
+1|Chúng ta không thể quên những người vẫn miệt mài với từng trang giáo án||
+1|Xin gửi lời biết ơn tới những người vẫn miệt mài với từng trang giáo án||
+1|Nhân ngày này xin được tôn vinh những người dành tâm huyết cho bục giảng||
+1|Xin được gửi tình cảm tới những người vẫn miệt mài với từng trang giáo án||
+1|Nhân ngày này xin được tôn vinh những thầy cô lặng lẽ phía sau thành tích||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những đồng nghiệp gắn bó với nghề||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những người tận tụy với từng lớp học||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những người kiên trì dìu dắt học trò||
+1|Nhân ngày này xin được tôn vinh những người vẫn miệt mài với từng trang giáo án||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những người bền bỉ truyền đạt tri thức||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những người dành tâm huyết cho bục giảng||
+1|Tôi muốn nhắc đến với tất cả lòng biết ơn những thầy cô lặng lẽ phía sau thành tích||
 @ngôn ngữ quản trị và chiến lược|Xác định mục tiêu, nguồn lực, cơ chế và cách đo.
 # ngôn ngữ quản trị và chiến lược
 1|Tạo lập văn hóa đổi mới||
@@ -1636,6 +2591,169 @@
 1|Gia tăng khả năng thích ứng của tổ chức||
 1|Xây dựng một tổ chức có khả năng thích ứng||
 1|Xây dựng môi trường làm việc truyền cảm hứng||
+@cảm ơn và ghi nhận|Nêu tên người, đóng góp và lý do cảm ơn; giữ lời cảm ơn nghi thức cần thiết.
+# cảm ơn và ghi nhận
+1|Xin được cúi đầu tri ân||
+1|Lời cảm ơn từ tận đáy lòng||
+1|Xin trân quý từng sự đồng hành||
+1|Xin cảm ơn vì đã luôn sát cánh||
+1|Xin gửi lời tri ân sâu sắc nhất||
+1|Xin dành sự trân trọng đặc biệt||
+1|Không thể kể hết những đóng góp ấy||
+1|Xin cảm ơn những bàn tay đã góp sức||
+1|Xin ghi lòng những tình cảm tốt đẹp||
+1|Xin được nói lời biết ơn chân thành||
+1|Lòng biết ơn khó diễn đạt thành lời||
+1|Xin gửi một lời cảm ơn thật đặc biệt||
+1|Xin ghi nhận những đóng góp thầm lặng||
+1|Không lời nào diễn tả hết lòng biết ơn||
+1|Xin cảm ơn vì đã tin tưởng và lựa chọn||
+1|Đằng sau thành công là biết bao công sức||
+1|Mọi sự đóng góp đều đáng được trân trọng||
+1|Mỗi sự hỗ trợ đều là nguồn động viên lớn||
+1|Xin được ghi nhận bằng tất cả sự trân trọng||
+1|Những tình cảm quý báu mà quý vị đã dành cho||
+1|Chúng tôi không quên sự hiện diện đầy ý nghĩa||
+1|Cho phép tôi ghi nhận sự hiện diện đầy ý nghĩa||
+1|Cho phép tôi ghi nhận những đóng góp không ồn ào||
+1|Xin dành lời cảm ơn cho sự hiện diện đầy ý nghĩa||
+1|Chúng tôi luôn trân quý sự hiện diện đầy ý nghĩa||
+1|Xin trân trọng ghi nhận sự hiện diện đầy ý nghĩa||
+1|Xin chân thành cảm ơn vì sự hiện diện đầy ý nghĩa||
+1|Xin dành lời cảm ơn cho những đóng góp không ồn ào||
+1|Chúng tôi luôn trân quý những đóng góp không ồn ào||
+1|Xin trân trọng ghi nhận những đóng góp không ồn ào||
+1|Xin chân thành cảm ơn vì những đóng góp không ồn ào||
+1|Tôi muốn gửi lời tri ân tới sự hiện diện đầy ý nghĩa||
+1|Chúng tôi không quên sự tận tâm phía sau mỗi kết quả||
+1|Xin dành lời cảm ơn cho niềm tin mà quý vị đã gửi gắm||
+1|Chúng tôi không quên những tình cảm luôn được vun đắp||
+1|Chúng tôi luôn trân quý niềm tin mà quý vị đã gửi gắm||
+1|Xin trân trọng ghi nhận niềm tin mà quý vị đã gửi gắm||
+1|Tôi muốn gửi lời tri ân tới những đóng góp không ồn ào||
+1|Cho phép tôi ghi nhận những tình cảm luôn được vun đắp||
+1|Xin chân thành cảm ơn vì niềm tin mà quý vị đã gửi gắm||
+1|Xin dành lời cảm ơn cho sự tận tâm phía sau mỗi kết quả||
+1|Chúng tôi luôn trân quý sự tận tâm phía sau mỗi kết quả||
+1|Xin trân trọng ghi nhận sự tận tâm phía sau mỗi kết quả||
+1|Xin chân thành cảm ơn vì sự tận tâm phía sau mỗi kết quả||
+1|Xin dành lời cảm ơn cho những tình cảm luôn được vun đắp||
+1|Chúng tôi không quên những nỗ lực không quản ngại vất vả||
+1|Chúng tôi luôn trân quý những tình cảm luôn được vun đắp||
+1|Tôi muốn gửi lời tri ân tới niềm tin mà quý vị đã gửi gắm||
+1|Cho phép tôi ghi nhận những nỗ lực không quản ngại vất vả||
+1|Chúng tôi thực sự cảm kích trước sự hiện diện đầy ý nghĩa||
+1|Xin chân thành cảm ơn vì những tình cảm luôn được vun đắp||
+1|Chúng tôi luôn trân quý những nỗ lực không quản ngại vất vả||
+1|Xin trân trọng ghi nhận những nỗ lực không quản ngại vất vả||
+1|Chúng tôi không quên sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Chúng tôi thực sự cảm kích trước những đóng góp không ồn ào||
+1|Xin chân thành cảm ơn vì những nỗ lực không quản ngại vất vả||
+1|Tôi muốn gửi lời tri ân tới những tình cảm luôn được vun đắp||
+1|Cho phép tôi ghi nhận sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Tôi muốn bày tỏ sự cảm kích trước những đóng góp không ồn ào||
+1|Chúng tôi không quên sự sẻ chia trong những thời điểm khó khăn||
+1|Chúng tôi thực sự cảm kích trước niềm tin mà quý vị đã gửi gắm||
+1|Xin dành lời cảm ơn cho sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Cho phép tôi ghi nhận sự sẻ chia trong những thời điểm khó khăn||
+1|Tôi muốn bày tỏ sự cảm kích trước niềm tin mà quý vị đã gửi gắm||
+1|Chúng tôi thực sự cảm kích trước sự tận tâm phía sau mỗi kết quả||
+1|Xin được nhắc tới với lòng biết ơn niềm tin mà quý vị đã gửi gắm||
+1|Xin trân trọng ghi nhận sự sẻ chia trong những thời điểm khó khăn||
+1|Tôi muốn bày tỏ sự cảm kích trước sự tận tâm phía sau mỗi kết quả||
+1|Tôi muốn gửi lời tri ân tới sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Xin được nhắc tới với lòng biết ơn sự tận tâm phía sau mỗi kết quả||
+1|Xin được nhắc tới với lòng biết ơn những tình cảm luôn được vun đắp||
+1|Chúng tôi thực sự cảm kích trước những nỗ lực không quản ngại vất vả||
+1|Tôi muốn bày tỏ sự cảm kích trước những nỗ lực không quản ngại vất vả||
+1|Tôi muốn gửi lời tri ân tới sự sẻ chia trong những thời điểm khó khăn||
+1|Xin được nhắc tới với lòng biết ơn những nỗ lực không quản ngại vất vả||
+1|Tôi muốn bày tỏ sự cảm kích trước sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Xin được nhắc tới với lòng biết ơn sự hỗ trợ đầy trách nhiệm và tâm huyết||
+1|Chúng tôi thực sự cảm kích trước sự sẻ chia trong những thời điểm khó khăn||
+1|Tôi muốn bày tỏ sự cảm kích trước sự sẻ chia trong những thời điểm khó khăn||
+1|Xin được nhắc tới với lòng biết ơn sự sẻ chia trong những thời điểm khó khăn||
+@chỉ đạo, giao nhiệm vụ bằng văn nói|Thay yêu cầu chung bằng người chịu trách nhiệm, việc phải làm, thời hạn và kết quả.
+# chỉ đạo, giao nhiệm vụ bằng văn nói
+1|Nói phải đi đôi với làm||
+1|Hãy bắt tay vào việc ngay||
+1|Cần khắc phục tâm lý chờ đợi||
+1|Không thể nói mãi về khó khăn||
+1|Không thể tiếp tục cách làm cũ||
+1|Đừng để trách nhiệm bị hòa tan||
+1|Đừng chỉ dừng ở việc triển khai||
+1|Không ai có thể đứng ngoài cuộc||
+1|Đã đến lúc phải có kết quả cụ thể||
+1|Đừng để kế hoạch chỉ nằm trên giấy||
+1|Chúng ta phải làm đến nơi đến chốn||
+1|Đừng để mọi chuyện rơi vào im lặng||
+1|Mỗi người phải có ý thức về phần việc||
+1|Tôi mong các đồng chí thực sự vào cuộc||
+1|Tôi muốn nhìn thấy sự thay đổi thực sự||
+1|Mỗi đơn vị cần thể hiện vai trò của mình||
+1|Việc gì thuộc trách nhiệm thì phải chủ động||
+1|Từng người cần tự nhìn lại phần việc của mình||
+1|Tôi muốn chúng ta cùng đưa kế hoạch vào thực tế||
+1|Chúng ta cần nghiêm túc đưa kế hoạch vào thực tế||
+1|Xin nhấn mạnh yêu cầu khắc phục tâm lý trông chờ||
+1|Tôi đề nghị các đơn vị khắc phục tâm lý trông chờ||
+1|Chúng ta cần nghiêm túc khắc phục tâm lý trông chờ||
+1|Đề nghị mỗi người tự giác đưa kế hoạch vào thực tế||
+1|Xin nhấn mạnh yêu cầu theo đuổi công việc đến cùng||
+1|Điều chúng ta cần là kết quả chứ không phải lời hứa||
+1|Tôi muốn chúng ta cùng đổi mới cách phối hợp nội bộ||
+1|Đã đến lúc các đơn vị phải đưa kế hoạch vào thực tế||
+1|Xin nhấn mạnh yêu cầu rà soát lại cách làm của mình||
+1|Tôi đề nghị các đơn vị theo đuổi công việc đến cùng||
+1|Tôi đề nghị các đơn vị rà soát lại cách làm của mình||
+1|Đề nghị mỗi người tự giác khắc phục tâm lý trông chờ||
+1|Chúng ta cần nghiêm túc theo đuổi công việc đến cùng||
+1|Mong các đồng chí tập trung đưa kế hoạch vào thực tế||
+1|Tôi muốn chúng ta cùng rà soát lại cách làm của mình||
+1|Chúng ta cần nghiêm túc đổi mới cách phối hợp nội bộ||
+1|Điều tôi yêu cầu lúc này là đưa kế hoạch vào thực tế||
+1|Mong từng bộ phận chủ động khắc phục tâm lý trông chờ||
+1|Chúng ta cần nghiêm túc rà soát lại cách làm của mình||
+1|Đã đến lúc các đơn vị phải khắc phục tâm lý trông chờ||
+1|Đề nghị mỗi người tự giác theo đuổi công việc đến cùng||
+1|Điều tôi yêu cầu lúc này là khắc phục tâm lý trông chờ||
+1|Đề nghị mỗi người tự giác đổi mới cách phối hợp nội bộ||
+1|Xin nhấn mạnh yêu cầu làm rõ trách nhiệm của từng người||
+1|Mong từng bộ phận chủ động theo đuổi công việc đến cùng||
+1|Đề nghị mỗi người tự giác rà soát lại cách làm của mình||
+1|Mong từng bộ phận chủ động đổi mới cách phối hợp nội bộ||
+1|Mong các đồng chí tập trung theo đuổi công việc đến cùng||
+1|Mong các đồng chí tập trung đổi mới cách phối hợp nội bộ||
+1|Đã đến lúc các đơn vị phải rà soát lại cách làm của mình||
+1|Xin nhấn mạnh yêu cầu chuyển những cam kết thành kết quả||
+1|Tôi đề nghị các đơn vị làm rõ trách nhiệm của từng người||
+1|Điều tôi yêu cầu lúc này là theo đuổi công việc đến cùng||
+1|Xin nhấn mạnh yêu cầu giải quyết những việc còn tồn đọng||
+1|Điều tôi yêu cầu lúc này là đổi mới cách phối hợp nội bộ||
+1|Tôi muốn chúng ta cùng làm rõ trách nhiệm của từng người||
+1|Tôi đề nghị các đơn vị chuyển những cam kết thành kết quả||
+1|Tôi đề nghị các đơn vị giải quyết những việc còn tồn đọng||
+1|Mong các đồng chí tập trung rà soát lại cách làm của mình||
+1|Tôi muốn chúng ta cùng chuyển những cam kết thành kết quả||
+1|Tôi muốn chúng ta cùng giải quyết những việc còn tồn đọng||
+1|Chúng ta cần nghiêm túc giải quyết những việc còn tồn đọng||
+1|Chúng ta không thể trì hoãn việc khắc phục tâm lý trông chờ||
+1|Mong từng bộ phận chủ động làm rõ trách nhiệm của từng người||
+1|Đã đến lúc các đơn vị phải làm rõ trách nhiệm của từng người||
+1|Đề nghị mỗi người tự giác chuyển những cam kết thành kết quả||
+1|Mong từng bộ phận chủ động chuyển những cam kết thành kết quả||
+1|Điều tôi yêu cầu lúc này là làm rõ trách nhiệm của từng người||
+1|Mong từng bộ phận chủ động giải quyết những việc còn tồn đọng||
+1|Đã đến lúc các đơn vị phải chuyển những cam kết thành kết quả||
+1|Đã đến lúc các đơn vị phải giải quyết những việc còn tồn đọng||
+1|Chúng ta không thể trì hoãn việc theo đuổi công việc đến cùng||
+1|Mong các đồng chí tập trung làm rõ trách nhiệm của từng người||
+1|Chúng ta không thể trì hoãn việc đổi mới cách phối hợp nội bộ||
+1|Điều tôi yêu cầu lúc này là giải quyết những việc còn tồn đọng||
+1|Mong các đồng chí tập trung chuyển những cam kết thành kết quả||
+1|Chúng ta không thể trì hoãn việc làm rõ trách nhiệm của từng người||
+1|Chúng ta không thể trì hoãn việc chuyển những cam kết thành kết quả||
+1|Chúng ta không thể trì hoãn việc giải quyết những việc còn tồn đọng||
 @giáo dục và phát triển người học|Đối chiếu với chuẩn đầu ra, hoạt động dạy học và dữ liệu.
 # giáo dục và phát triển người học
 1|Mở rộng cánh cửa học tập||
@@ -1687,6 +2805,88 @@
 1|Kiến tạo những trải nghiệm giáo dục khác biệt||
 1|Thúc đẩy sự kết nối giữa tri thức và cuộc sống||
 1|Đồng hành cùng người học trên con đường trưởng thành||
+@bế mạc, lời chúc và kết thúc|Giữ lời chúc theo đối tượng và nghi thức; bỏ nhiều lớp kết luận trùng ý.
+# bế mạc, lời chúc và kết thúc
+1|Giờ phút chia tay đã đến||
+1|Xin được dừng lời tại đây||
+1|Buổi lễ hôm nay rồi sẽ khép lại||
+1|Hẹn gặp lại vào một dịp không xa||
+1|Mong chúng ta sẽ còn gặp lại nhau||
+1|Những gì hôm nay không dừng ở đây||
+1|Mong chúng ta tiếp tục giữ liên lạc||
+1|Xin chúc quý vị luôn giữ vững niềm tin||
+1|Xin được kết thúc bằng một lời nhắn gửi||
+1|Xin cảm ơn và kính chào toàn thể quý vị||
+1|Trước khi khép lại xin được gửi lời chúc||
+1|Xin khép lại chương trình trong niềm vui||
+1|Chúc quý vị luôn vững vàng trên đường đời||
+1|Xin gửi lời chúc tốt đẹp tới từng gia đình||
+1|Mong những điều vừa chia sẻ sẽ còn đọng lại||
+1|Xin mang theo những điều tốt đẹp từ buổi gặp||
+1|Xin cảm ơn quý vị đã dành thời gian lắng nghe||
+1|Hãy để cuộc gặp hôm nay trở thành một kỷ niệm||
+1|Chúc tất cả chúng ta có một ngày thật ý nghĩa||
+1|Xin được khép lại đôi lời bằng tất cả tình cảm||
+1|Xin chúc tất cả chúng ta mang theo những niềm vui mới||
+1|Xin khép lại với lời chúc mang theo những niềm vui mới||
+1|Mong chúng ta sẽ tiếp tục mang theo những niềm vui mới||
+1|Xin khép lại với lời chúc tiếp tục nuôi dưỡng niềm tin||
+1|Mong chúng ta sẽ tiếp tục tiếp tục nuôi dưỡng niềm tin||
+1|Xin chúc tất cả chúng ta giữ được tình cảm dành cho nhau||
+1|Xin khép lại với lời chúc giữ được tình cảm dành cho nhau||
+1|Mong chúng ta sẽ tiếp tục giữ được tình cảm dành cho nhau||
+1|Xin khép lại với lời chúc đi qua những ngày tháng bình an||
+1|Mong chúng ta sẽ tiếp tục đi qua những ngày tháng bình an||
+1|Xin chúc tất cả chúng ta giữ mãi tinh thần của ngày hôm nay||
+1|Xin chúc tất cả chúng ta có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin khép lại với lời chúc có thêm nhiều trải nghiệm đáng nhớ||
+1|Mong chúng ta sẽ tiếp tục có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin được kết thúc bằng mong muốn tiếp tục nuôi dưỡng niềm tin||
+1|Xin chúc tất cả chúng ta gặp nhau trong những dịp tốt đẹp hơn||
+1|Xin được kết thúc bằng mong muốn mang theo những niềm vui mới||
+1|Xin chúc tất cả chúng ta biến những điều đã nói thành việc làm||
+1|Xin khép lại với lời chúc gặp nhau trong những dịp tốt đẹp hơn||
+1|Trước khi chia tay xin chúc quý vị mang theo những niềm vui mới||
+1|Mong chúng ta sẽ tiếp tục biến những điều đã nói thành việc làm||
+1|Mong rằng sau hôm nay mỗi người sẽ tiếp tục nuôi dưỡng niềm tin||
+1|Trước khi chia tay xin chúc quý vị tiếp tục nuôi dưỡng niềm tin||
+1|Xin được kết thúc bằng mong muốn đi qua những ngày tháng bình an||
+1|Trước khi chia tay xin chúc quý vị giữ được tình cảm dành cho nhau||
+1|Xin gửi tới tất cả mọi người lời chúc tiếp tục nuôi dưỡng niềm tin||
+1|Mong rằng sau hôm nay mỗi người sẽ đi qua những ngày tháng bình an||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ tiếp tục nuôi dưỡng niềm tin||
+1|Trước khi chia tay xin chúc quý vị đi qua những ngày tháng bình an||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy mang theo những niềm vui mới||
+1|Xin được kết thúc bằng mong muốn giữ mãi tinh thần của ngày hôm nay||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy tiếp tục nuôi dưỡng niềm tin||
+1|Xin gửi tới tất cả mọi người lời chúc giữ được tình cảm dành cho nhau||
+1|Mong rằng sau hôm nay mỗi người sẽ có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ giữ được tình cảm dành cho nhau||
+1|Trước khi chia tay xin chúc quý vị có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin được kết thúc bằng mong muốn gặp nhau trong những dịp tốt đẹp hơn||
+1|Xin gửi tới tất cả mọi người lời chúc đi qua những ngày tháng bình an||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ đi qua những ngày tháng bình an||
+1|Mong rằng sau hôm nay mỗi người sẽ giữ mãi tinh thần của ngày hôm nay||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy giữ được tình cảm dành cho nhau||
+1|Xin được kết thúc bằng mong muốn biến những điều đã nói thành việc làm||
+1|Mong rằng sau hôm nay mỗi người sẽ gặp nhau trong những dịp tốt đẹp hơn||
+1|Trước khi rời hội trường tôi mong chúng ta mang theo những niềm vui mới||
+1|Trước khi chia tay xin chúc quý vị gặp nhau trong những dịp tốt đẹp hơn||
+1|Xin gửi tới tất cả mọi người lời chúc có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ có thêm nhiều trải nghiệm đáng nhớ||
+1|Xin gửi tới tất cả mọi người lời chúc giữ mãi tinh thần của ngày hôm nay||
+1|Mong rằng sau hôm nay mỗi người sẽ biến những điều đã nói thành việc làm||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ giữ mãi tinh thần của ngày hôm nay||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy giữ mãi tinh thần của ngày hôm nay||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy có thêm nhiều trải nghiệm đáng nhớ||
+1|Trước khi rời hội trường tôi mong chúng ta đi qua những ngày tháng bình an||
+1|Xin gửi tới tất cả mọi người lời chúc gặp nhau trong những dịp tốt đẹp hơn||
+1|Xin hẹn gặp lại quý vị với hy vọng sẽ gặp nhau trong những dịp tốt đẹp hơn||
+1|Trước khi rời hội trường tôi mong chúng ta giữ được tình cảm dành cho nhau||
+1|Điều cuối cùng tôi muốn gửi gắm là hãy biến những điều đã nói thành việc làm||
+1|Trước khi rời hội trường tôi mong chúng ta giữ mãi tinh thần của ngày hôm nay||
+1|Trước khi rời hội trường tôi mong chúng ta gặp nhau trong những dịp tốt đẹp hơn||
+1|Trước khi rời hội trường tôi mong chúng ta biến những điều đã nói thành việc làm||
 @báo cáo khoa học và lập luận|Kiểm tra luận cứ, phương pháp và giới hạn suy luận.
 # báo cáo khoa học và lập luận
 1|Mở rộng phạm vi nhận thức||
@@ -1739,6 +2939,400 @@
 1|Cung cấp cơ sở cho những phân tích tiếp theo||
 1|Đặt vấn đề trong một khung phân tích rộng hơn||
 1|Khẳng định giá trị của cách tiếp cận nghiên cứu||
+@podcast, video và lời thoại hướng dẫn|Vào thẳng nội dung, hạn chế câu giữ chân khán giả không cần thiết.
+# podcast, video và lời thoại hướng dẫn
+1|Nào chúng ta bắt đầu thôi||
+1|Hãy dành vài phút cùng tôi||
+1|Nếu bạn đã theo dõi tới đây||
+1|Hãy cùng tôi đi tìm lời giải||
+1|Hãy chuẩn bị một tách cà phê||
+1|Ở tập tiếp theo tôi sẽ bật mí||
+1|Đừng bỏ qua phần cuối của video||
+1|Hãy ở lại cùng tôi đến cuối tập||
+1|Nếu đây là lần đầu bạn ghé kênh||
+1|Hãy cho tôi biết suy nghĩ của bạn||
+1|Có thể bạn sẽ bất ngờ với điều này||
+1|Đừng quên chia sẻ nếu thấy hữu ích||
+1|Chào mừng bạn quay trở lại với kênh||
+1|Đây là điều không phải ai cũng biết||
+1|Trong tập hôm nay chúng ta sẽ nói về||
+1|Chúng ta sẽ đi từ cơ bản đến nâng cao||
+1|Video này dành riêng cho những ai đang||
+1|Chúng ta sẽ bóc tách từng lớp của vấn đề||
+1|Hãy cùng tôi khám phá một cách nhìn khác||
+1|Hãy cùng tôi nhìn lại những điều vừa nghe||
+1|Hãy cùng tôi tìm hiểu điều ít người chú ý||
+1|Chúng ta cùng thử thử áp dụng vào cuộc sống||
+1|Hãy cùng tôi kiểm tra những gì mình đã hiểu||
+1|Chúng ta cùng thử tìm lời giải cho câu hỏi này||
+1|Hãy dành vài phút để thử áp dụng vào cuộc sống||
+1|Chúng ta cùng thử nhìn lại những điều vừa nghe||
+1|Chúng ta cùng thử tìm hiểu điều ít người chú ý||
+1|Điều sắp tới có thể khiến bạn thay đổi suy nghĩ||
+1|Hãy dành vài phút để khám phá một cách nhìn khác||
+1|Chúng ta cùng thử kiểm tra những gì mình đã hiểu||
+1|Hãy cùng tôi nhìn vấn đề dưới một lăng kính khác||
+1|Trước khi kết thúc hãy thử áp dụng vào cuộc sống||
+1|Ngay bây giờ bạn có thể thử áp dụng vào cuộc sống||
+1|Hãy dành vài phút để tìm lời giải cho câu hỏi này||
+1|Trước khi kết thúc hãy khám phá một cách nhìn khác||
+1|Ở video hôm nay tôi muốn thử áp dụng vào cuộc sống||
+1|Trước khi kết thúc hãy tìm hiểu điều ít người chú ý||
+1|Hãy dành vài phút để kiểm tra những gì mình đã hiểu||
+1|Ngay bây giờ bạn có thể khám phá một cách nhìn khác||
+1|Trước khi kết thúc hãy tìm lời giải cho câu hỏi này||
+1|Ở video hôm nay tôi muốn khám phá một cách nhìn khác||
+1|Ngay bây giờ bạn có thể tìm lời giải cho câu hỏi này||
+1|Ngay bây giờ bạn có thể nhìn lại những điều vừa nghe||
+1|Ngay bây giờ bạn có thể tìm hiểu điều ít người chú ý||
+1|Trong phần này chúng ta sẽ thử áp dụng vào cuộc sống||
+1|Tập này là dịp để chúng ta thử áp dụng vào cuộc sống||
+1|Ở video hôm nay tôi muốn tìm hiểu điều ít người chú ý||
+1|Đừng vội lướt qua trước khi thử áp dụng vào cuộc sống||
+1|Chúng ta cùng thử nhìn vấn đề dưới một lăng kính khác||
+1|Trước khi kết thúc hãy kiểm tra những gì mình đã hiểu||
+1|Ở video hôm nay tôi muốn tìm lời giải cho câu hỏi này||
+1|Trong phần này chúng ta sẽ khám phá một cách nhìn khác||
+1|Tập này là dịp để chúng ta khám phá một cách nhìn khác||
+1|Trong phần này chúng ta sẽ nhìn lại những điều vừa nghe||
+1|Tập này là dịp để chúng ta nhìn lại những điều vừa nghe||
+1|Trong phần này chúng ta sẽ tìm hiểu điều ít người chú ý||
+1|Tập này là dịp để chúng ta tìm hiểu điều ít người chú ý||
+1|Ở video hôm nay tôi muốn kiểm tra những gì mình đã hiểu||
+1|Trong phần này chúng ta sẽ tìm lời giải cho câu hỏi này||
+1|Đừng vội lướt qua trước khi tìm lời giải cho câu hỏi này||
+1|Tôi sẽ đồng hành cùng bạn để khám phá một cách nhìn khác||
+1|Hãy dành vài phút để nhìn vấn đề dưới một lăng kính khác||
+1|Đừng vội lướt qua trước khi nhìn lại những điều vừa nghe||
+1|Tôi sẽ đồng hành cùng bạn để tìm lời giải cho câu hỏi này||
+1|Tôi sẽ đồng hành cùng bạn để nhìn lại những điều vừa nghe||
+1|Tôi sẽ đồng hành cùng bạn để tìm hiểu điều ít người chú ý||
+1|Trong phần này chúng ta sẽ kiểm tra những gì mình đã hiểu||
+1|Tập này là dịp để chúng ta kiểm tra những gì mình đã hiểu||
+1|Đừng vội lướt qua trước khi kiểm tra những gì mình đã hiểu||
+1|Ngay bây giờ bạn có thể nhìn vấn đề dưới một lăng kính khác||
+1|Đừng vội lướt qua trước khi nhìn vấn đề dưới một lăng kính khác||
+1|Tôi sẽ đồng hành cùng bạn để nhìn vấn đề dưới một lăng kính khác||
+@tốt nghiệp và nhắn gửi sinh viên|Nêu lời khuyên gắn với ngành nghề, việc làm và trải nghiệm thật của sinh viên.
+# tốt nghiệp và nhắn gửi sinh viên
+1|Hãy tự tin bước ra cuộc đời||
+1|Thế giới đang chờ đón các em||
+1|Cánh cửa giảng đường khép lại||
+1|Hãy làm cho tấm bằng có giá trị||
+1|Hãy tự viết câu chuyện đời mình||
+1|Đừng quên nơi đã nuôi dưỡng ước mơ||
+1|Hãy sống xứng đáng với niềm tin ấy||
+1|Giảng đường sẽ mãi là một phần ký ức||
+1|Hãy để tuổi trẻ được sống đúng nghĩa||
+1|Đừng đánh mất sự tử tế trên đường đời||
+1|Đừng quên những người đã nâng đỡ mình||
+1|Hãy gìn giữ trách nhiệm với cộng đồng||
+1|Đừng ngừng học hỏi sau ngày tốt nghiệp||
+1|Tấm bằng hôm nay ghi dấu một chặng đường||
+1|Hãy gìn giữ sự tử tế trong từng việc làm||
+1|Các em sắp bước vào một thế giới rộng lớn||
+1|Nhà trường luôn dõi theo bước chân các em||
+1|Mang theo nhiệt huyết của tuổi thanh xuân||
+1|Hãy gìn giữ sự can đảm trước những ngã rẽ||
+1|Hãy luôn trân trọng khát khao sống có ích||
+1|Từ hôm nay các em mang một trách nhiệm mới||
+1|Những năm tháng sinh viên sẽ không trở lại||
+1|Hãy bước vào đời với khát khao sống có ích||
+1|Những bài học không chỉ nằm trong giáo trình||
+1|Hãy mang theo những năm tháng dưới mái trường||
+1|Hãy bước vào đời với trách nhiệm với cộng đồng||
+1|Hãy gìn giữ lòng biết ơn với người đã giúp mình||
+1|Thầy mong các em giữ được khát khao sống có ích||
+1|Hãy gìn giữ tinh thần học hỏi từ những ngày đầu||
+1|Hãy luôn trân trọng sự tử tế trong từng việc làm||
+1|Tôi mong các em không quên khát khao sống có ích||
+1|Hãy gìn giữ niềm tin vào những lựa chọn của mình||
+1|Chúng tôi đặt niềm tin vào khát khao sống có ích||
+1|Thầy tin các em sẽ phát huy khát khao sống có ích||
+1|Tôi hy vọng các em mang theo khát khao sống có ích||
+1|Hãy bước vào đời với sự can đảm trước những ngã rẽ||
+1|Nhà trường gửi gắm vào các em khát khao sống có ích||
+1|Hãy luôn trân trọng những bài học từ thời sinh viên||
+1|Hãy bước vào đời với những bài học từ thời sinh viên||
+1|Tôi mong các em không quên trách nhiệm với cộng đồng||
+1|Thầy tin các em sẽ phát huy trách nhiệm với cộng đồng||
+1|Thầy mong các em giữ được sự tử tế trong từng việc làm||
+1|Tôi hy vọng các em mang theo trách nhiệm với cộng đồng||
+1|Hãy luôn trân trọng tinh thần học hỏi từ những ngày đầu||
+1|Tôi mong các em không quên sự tử tế trong từng việc làm||
+1|Chúng tôi đặt niềm tin vào sự tử tế trong từng việc làm||
+1|Nhà trường gửi gắm vào các em trách nhiệm với cộng đồng||
+1|Hãy luôn trân trọng lòng biết ơn với người đã giúp mình||
+1|Chúng tôi đặt niềm tin vào sự can đảm trước những ngã rẽ||
+1|Hãy luôn trân trọng niềm tin vào những lựa chọn của mình||
+1|Hãy bước vào đời với lòng biết ơn với người đã giúp mình||
+1|Thầy tin các em sẽ phát huy sự tử tế trong từng việc làm||
+1|Hãy bước vào đời với tinh thần học hỏi từ những ngày đầu||
+1|Tôi hy vọng các em mang theo sự tử tế trong từng việc làm||
+1|Thầy tin các em sẽ phát huy sự can đảm trước những ngã rẽ||
+1|Đừng để công việc làm phai nhạt trách nhiệm với cộng đồng||
+1|Thầy mong các em giữ được những bài học từ thời sinh viên||
+1|Nhà trường gửi gắm vào các em sự tử tế trong từng việc làm||
+1|Tôi mong các em không quên những bài học từ thời sinh viên||
+1|Chúng tôi đặt niềm tin vào những bài học từ thời sinh viên||
+1|Nhà trường gửi gắm vào các em sự can đảm trước những ngã rẽ||
+1|Tôi hy vọng các em mang theo những bài học từ thời sinh viên||
+1|Thầy mong các em giữ được tinh thần học hỏi từ những ngày đầu||
+1|Nhà trường gửi gắm vào các em những bài học từ thời sinh viên||
+1|Đừng để công việc làm phai nhạt sự can đảm trước những ngã rẽ||
+1|Thầy mong các em giữ được lòng biết ơn với người đã giúp mình||
+1|Thầy mong các em giữ được niềm tin vào những lựa chọn của mình||
+1|Chúng tôi đặt niềm tin vào tinh thần học hỏi từ những ngày đầu||
+1|Tôi mong các em không quên lòng biết ơn với người đã giúp mình||
+1|Đừng để công việc làm phai nhạt những bài học từ thời sinh viên||
+1|Tôi mong các em không quên niềm tin vào những lựa chọn của mình||
+1|Thầy tin các em sẽ phát huy tinh thần học hỏi từ những ngày đầu||
+1|Chúng tôi đặt niềm tin vào niềm tin vào những lựa chọn của mình||
+1|Thầy tin các em sẽ phát huy niềm tin vào những lựa chọn của mình||
+1|Tôi hy vọng các em mang theo lòng biết ơn với người đã giúp mình||
+1|Tôi hy vọng các em mang theo niềm tin vào những lựa chọn của mình||
+1|Nhà trường gửi gắm vào các em lòng biết ơn với người đã giúp mình||
+1|Đừng để công việc làm phai nhạt lòng biết ơn với người đã giúp mình||
+1|Đừng để công việc làm phai nhạt tinh thần học hỏi từ những ngày đầu||
+1|Đừng để công việc làm phai nhạt niềm tin vào những lựa chọn của mình||
+@khai giảng và định hướng năm học|Đưa mục tiêu học kỳ, chỉ tiêu, yêu cầu cụ thể; tránh chúc chung dài dòng.
+# khai giảng và định hướng năm học
+1|Một năm học mới lại bắt đầu||
+1|Những ngày đầu luôn đầy bỡ ngỡ||
+1|Hãy làm chủ hành trình học tập||
+1|Đừng ngại đặt câu hỏi trong lớp||
+1|Trang sách mới đang chờ chúng ta||
+1|Nhà trường luôn sẵn sàng đồng hành||
+1|Mỗi giảng viên là người truyền lửa||
+1|Hãy tạo cho mình thói quen học hỏi||
+1|Đừng bỏ phí những năm tháng tuổi trẻ||
+1|Tiếng trống trường mở đầu bao hy vọng||
+1|Hãy bắt đầu năm học với tinh thần mới||
+1|Năm học này hứa hẹn nhiều điều mới mẻ||
+1|Hãy biến những dự định thành việc làm||
+1|Chúng ta bắt đầu với những kỳ vọng mới||
+1|Hãy tận dụng từng ngày trên giảng đường||
+1|Giảng đường là nơi khởi đầu nhiều ước mơ||
+1|Mỗi ngày đến trường hãy học thêm một điều||
+1|Năm học này hãy chủ động hơn trong học tập||
+1|Chúng ta cùng viết nên một năm học đáng nhớ||
+1|Hãy để mỗi giờ học trở thành một trải nghiệm||
+1|Thầy mong các em sẽ giữ tinh thần ham học hỏi||
+1|Năm học này hãy biến kế hoạch thành hành động||
+1|Năm học này hãy dành thời gian cho điều có ích||
+1|Năm học này hãy xây dựng thói quen tốt mỗi ngày||
+1|Năm học này hãy tôn trọng những cơ hội được học||
+1|Hôm nay các em chính thức trở thành một phần của||
+1|Tôi kỳ vọng mỗi lớp sẽ giữ tinh thần ham học hỏi||
+1|Thầy mong các em sẽ dám thử những điều chưa biết||
+1|Thầy mong các em sẽ biến kế hoạch thành hành động||
+1|Năm học này hãy tạo cho mình một mục tiêu rõ ràng||
+1|Tôi kỳ vọng mỗi lớp sẽ dám thử những điều chưa biết||
+1|Thầy mong các em sẽ xây dựng thói quen tốt mỗi ngày||
+1|Thầy mong các em sẽ tôn trọng những cơ hội được học||
+1|Tôi kỳ vọng mỗi lớp sẽ biến kế hoạch thành hành động||
+1|Thầy mong các em sẽ tạo cho mình một mục tiêu rõ ràng||
+1|Chúng tôi kỳ vọng các em sẽ giữ tinh thần ham học hỏi||
+1|Tôi kỳ vọng mỗi lớp sẽ dành thời gian cho điều có ích||
+1|Nhà trường mong muốn các em giữ tinh thần ham học hỏi||
+1|Chúng tôi kỳ vọng các em sẽ chủ động hơn trong học tập||
+1|Tôi kỳ vọng mỗi lớp sẽ xây dựng thói quen tốt mỗi ngày||
+1|Hãy bắt đầu học kỳ bằng việc giữ tinh thần ham học hỏi||
+1|Nhà trường mong muốn các em chủ động hơn trong học tập||
+1|Tôi kỳ vọng mỗi lớp sẽ tôn trọng những cơ hội được học||
+1|Hãy bắt đầu học kỳ bằng việc chủ động hơn trong học tập||
+1|Điều tôi mong ở các em là hãy giữ tinh thần ham học hỏi||
+1|Trong năm học mới chúng ta cần giữ tinh thần ham học hỏi||
+1|Chúng tôi kỳ vọng các em sẽ dám thử những điều chưa biết||
+1|Nhà trường mong muốn các em biến kế hoạch thành hành động||
+1|Hãy bắt đầu học kỳ bằng việc dám thử những điều chưa biết||
+1|Chúng tôi kỳ vọng các em sẽ dành thời gian cho điều có ích||
+1|Nhà trường mong muốn các em dành thời gian cho điều có ích||
+1|Điều tôi mong ở các em là hãy dám thử những điều chưa biết||
+1|Xin gửi gắm tới các em mong muốn giữ tinh thần ham học hỏi||
+1|Hãy bắt đầu học kỳ bằng việc biến kế hoạch thành hành động||
+1|Nhà trường mong muốn các em tôn trọng những cơ hội được học||
+1|Xin gửi gắm tới các em mong muốn chủ động hơn trong học tập||
+1|Trong năm học mới chúng ta cần dám thử những điều chưa biết||
+1|Điều tôi mong ở các em là hãy biến kế hoạch thành hành động||
+1|Chúng tôi kỳ vọng các em sẽ xây dựng thói quen tốt mỗi ngày||
+1|Hãy bắt đầu học kỳ bằng việc xây dựng thói quen tốt mỗi ngày||
+1|Trong năm học mới chúng ta cần biến kế hoạch thành hành động||
+1|Chúng tôi kỳ vọng các em sẽ tạo cho mình một mục tiêu rõ ràng||
+1|Điều tôi mong ở các em là hãy xây dựng thói quen tốt mỗi ngày||
+1|Nhà trường mong muốn các em tạo cho mình một mục tiêu rõ ràng||
+1|Xin gửi gắm tới các em mong muốn dám thử những điều chưa biết||
+1|Điều tôi mong ở các em là hãy tôn trọng những cơ hội được học||
+1|Hãy bắt đầu học kỳ bằng việc tạo cho mình một mục tiêu rõ ràng||
+1|Trong năm học mới chúng ta cần xây dựng thói quen tốt mỗi ngày||
+1|Điều tôi mong ở các em là hãy tạo cho mình một mục tiêu rõ ràng||
+1|Xin gửi gắm tới các em mong muốn dành thời gian cho điều có ích||
+1|Xin gửi gắm tới các em mong muốn tôn trọng những cơ hội được học||
+1|Trong năm học mới chúng ta cần tạo cho mình một mục tiêu rõ ràng||
+1|Xin gửi gắm tới các em mong muốn tạo cho mình một mục tiêu rõ ràng||
+@hội thảo, hội nghị và tọa đàm|Nêu vấn đề thảo luận, câu hỏi cần giải quyết và đầu ra của sự kiện.
+# hội thảo, hội nghị và tọa đàm
+1|Xin quý vị mạnh dạn chia sẻ||
+1|Đây là cơ hội quý báu để trao đổi||
+1|Hội thảo hôm nay là một diễn đàn mở||
+1|Tôi mong có nhiều ý kiến thẳng thắn||
+1|Đây là nơi gặp gỡ của những ý tưởng||
+1|Xin cùng nhau chia sẻ những trăn trở||
+1|Hội thảo sẽ mở ra những hướng đi mới||
+1|Chúng ta cùng tháo gỡ những nút thắt||
+1|Những vấn đề hôm nay cần nhiều góc nhìn||
+1|Xin được tiếp thu với tinh thần cầu thị||
+1|Hy vọng sẽ có thêm nhiều gợi ý thực tiễn||
+1|Mong rằng các ý kiến sẽ gợi nhiều suy nghĩ||
+1|Điều đáng quý là có cơ hội học hỏi lẫn nhau||
+1|Mong rằng những trao đổi sẽ đi vào chiều sâu||
+1|Các tham luận sẽ làm phong phú thêm nhận thức||
+1|Chúng ta cùng đối thoại về những vấn đề chung||
+1|Chúng ta có dịp gặp gỡ những góc nhìn khác nhau||
+1|Chúng ta cần lắng nghe nhau với tinh thần cởi mở||
+1|Những trao đổi hôm nay sẽ không dừng ở hội trường||
+1|Chúng tôi mong các đại biểu gợi mở những ý tưởng mới||
+1|Xin mời các chuyên gia cùng gợi mở những ý tưởng mới||
+1|Điều ban tổ chức mong muốn là gợi mở những ý tưởng mới||
+1|Xin mời quý vị đóng góp bằng những trải nghiệm của mình||
+1|Hội thảo hôm nay tạo cơ hội để gợi mở những ý tưởng mới||
+1|Xin cùng nhau tập trung vào việc gợi mở những ý tưởng mới||
+1|Chúng tôi mong các đại biểu tiếp tục kết nối sau hội thảo||
+1|Chúng tôi mong các đại biểu nhìn nhận vấn đề từ nhiều chiều||
+1|Xin mời các chuyên gia cùng nhìn nhận vấn đề từ nhiều chiều||
+1|Điều ban tổ chức mong muốn là nhìn nhận vấn đề từ nhiều chiều||
+1|Chúng tôi mong các đại biểu đối thoại trên tinh thần xây dựng||
+1|Chúng tôi mong các đại biểu đưa ra những kiến nghị có giá trị||
+1|Chúng tôi mong các đại biểu làm rõ những vấn đề còn vướng mắc||
+1|Xin mời các chuyên gia cùng đối thoại trên tinh thần xây dựng||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp gợi mở những ý tưởng mới||
+1|Xin mời các chuyên gia cùng đưa ra những kiến nghị có giá trị||
+1|Hội thảo hôm nay tạo cơ hội để nhìn nhận vấn đề từ nhiều chiều||
+1|Xin cùng nhau tập trung vào việc tiếp tục kết nối sau hội thảo||
+1|Xin mời các chuyên gia cùng tìm ra những hướng tiếp cận phù hợp||
+1|Điều ban tổ chức mong muốn là đối thoại trên tinh thần xây dựng||
+1|Tôi mong những trao đổi hôm nay có thể gợi mở những ý tưởng mới||
+1|Điều ban tổ chức mong muốn là đưa ra những kiến nghị có giá trị||
+1|Điều ban tổ chức mong muốn là làm rõ những vấn đề còn vướng mắc||
+1|Qua buổi trao đổi này tôi mong chúng ta gợi mở những ý tưởng mới||
+1|Hội thảo hôm nay tạo cơ hội để đối thoại trên tinh thần xây dựng||
+1|Hội thảo hôm nay tạo cơ hội để đưa ra những kiến nghị có giá trị||
+1|Hội thảo hôm nay tạo cơ hội để làm rõ những vấn đề còn vướng mắc||
+1|Điều ban tổ chức mong muốn là tìm ra những hướng tiếp cận phù hợp||
+1|Hội thảo hôm nay tạo cơ hội để tìm ra những hướng tiếp cận phù hợp||
+1|Xin mời các chuyên gia cùng chia sẻ những kinh nghiệm từ thực tiễn||
+1|Xin cùng nhau tập trung vào việc đối thoại trên tinh thần xây dựng||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp tiếp tục kết nối sau hội thảo||
+1|Xin cùng nhau tập trung vào việc đưa ra những kiến nghị có giá trị||
+1|Xin cùng nhau tập trung vào việc làm rõ những vấn đề còn vướng mắc||
+1|Tôi mong những trao đổi hôm nay có thể tiếp tục kết nối sau hội thảo||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp nhìn nhận vấn đề từ nhiều chiều||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp làm rõ những vấn đề còn vướng mắc||
+1|Mong rằng diễn đàn này sẽ giúp mọi người tiếp tục kết nối sau hội thảo||
+1|Tôi mong những trao đổi hôm nay có thể nhìn nhận vấn đề từ nhiều chiều||
+1|Qua buổi trao đổi này tôi mong chúng ta nhìn nhận vấn đề từ nhiều chiều||
+1|Xin cùng nhau tập trung vào việc chia sẻ những kinh nghiệm từ thực tiễn||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta tiếp tục kết nối sau hội thảo||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp tìm ra những hướng tiếp cận phù hợp||
+1|Mong rằng diễn đàn này sẽ giúp mọi người nhìn nhận vấn đề từ nhiều chiều||
+1|Tôi mong những trao đổi hôm nay có thể đối thoại trên tinh thần xây dựng||
+1|Qua buổi trao đổi này tôi mong chúng ta đối thoại trên tinh thần xây dựng||
+1|Qua buổi trao đổi này tôi mong chúng ta đưa ra những kiến nghị có giá trị||
+1|Mong rằng diễn đàn này sẽ giúp mọi người đưa ra những kiến nghị có giá trị||
+1|Mong rằng diễn đàn này sẽ giúp mọi người làm rõ những vấn đề còn vướng mắc||
+1|Tôi mong những trao đổi hôm nay có thể tìm ra những hướng tiếp cận phù hợp||
+1|Qua buổi trao đổi này tôi mong chúng ta tìm ra những hướng tiếp cận phù hợp||
+1|Chúng tôi hy vọng các ý kiến sẽ giúp chia sẻ những kinh nghiệm từ thực tiễn||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta đối thoại trên tinh thần xây dựng||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta đưa ra những kiến nghị có giá trị||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta làm rõ những vấn đề còn vướng mắc||
+1|Mong rằng diễn đàn này sẽ giúp mọi người tìm ra những hướng tiếp cận phù hợp||
+1|Tôi mong những trao đổi hôm nay có thể chia sẻ những kinh nghiệm từ thực tiễn||
+1|Qua buổi trao đổi này tôi mong chúng ta chia sẻ những kinh nghiệm từ thực tiễn||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta tìm ra những hướng tiếp cận phù hợp||
+1|Mong rằng diễn đàn này sẽ giúp mọi người chia sẻ những kinh nghiệm từ thực tiễn||
+1|Tôi kỳ vọng các tham luận sẽ giúp chúng ta chia sẻ những kinh nghiệm từ thực tiễn||
+@lời khuyên và giao tiếp đồng cảm|Không suy đoán cảm xúc của người nghe; phản hồi vào hoàn cảnh họ thực sự nêu.
+# lời khuyên và giao tiếp đồng cảm
+1|Hãy cho mình thêm thời gian||
+1|Bạn có quyền cảm thấy như vậy||
+1|Hãy dành không gian cho cảm xúc||
+1|Đừng quá khắt khe với chính mình||
+1|Đừng buộc mình phải luôn mạnh mẽ||
+1|Mỗi người có một nhịp sống riêng||
+1|Hãy lắng nghe tiếng nói bên trong||
+1|Có lẽ bạn đã phải cố gắng rất nhiều||
+1|Cảm xúc của bạn đáng được tôn trọng||
+1|Hãy đối xử với mình bằng sự dịu dàng||
+1|Đôi lúc chậm lại cũng là một lựa chọn||
+1|Tôi hiểu rằng điều đó không hề dễ dàng||
+1|Hãy nhìn nhận mọi chuyện nhẹ nhàng hơn||
+1|Đôi khi chúng ta chỉ cần được lắng nghe||
+1|Không sao nếu hôm nay bạn chưa làm được||
+1|Ai cũng có những ngày không như mong muốn||
+1|Không cần phải giải quyết tất cả cùng lúc||
+1|Bạn không nhất thiết phải có mọi câu trả lời||
+1|Đôi khi điều cần nhất là một người chịu nghe||
+1|Đừng tự trách vì những điều ngoài tầm kiểm soát||
+1|Tôi mong bạn có thể thừa nhận rằng mình đang mệt||
+1|Tôi mong bạn có thể nghĩ về điều có thể thay đổi||
+1|Hãy cho phép bản thân thừa nhận rằng mình đang mệt||
+1|Hãy cho phép bản thân nghĩ về điều có thể thay đổi||
+1|Tôi mong bạn có thể nhìn lại điều mình thực sự cần||
+1|Tôi mong bạn có thể đặt xuống những kỳ vọng quá lớn||
+1|Bạn không cần vội vàng thừa nhận rằng mình đang mệt||
+1|Bạn không cần vội vàng nghĩ về điều có thể thay đổi||
+1|Hãy cho phép bản thân nhìn lại điều mình thực sự cần||
+1|Bạn không cần vội vàng chia sẻ điều mình đang lo lắng||
+1|Đôi khi việc tốt nhất là thừa nhận rằng mình đang mệt||
+1|Đôi khi việc tốt nhất là nghĩ về điều có thể thay đổi||
+1|Bạn không cần vội vàng đặt xuống những kỳ vọng quá lớn||
+1|Tôi mong bạn có thể dành chút thời gian cho riêng mình||
+1|Đôi khi việc tốt nhất là chia sẻ điều mình đang lo lắng||
+1|Tôi mong bạn có thể tìm lại sự cân bằng trong cuộc sống||
+1|Hãy cho phép bản thân dành chút thời gian cho riêng mình||
+1|Đôi khi việc tốt nhất là đặt xuống những kỳ vọng quá lớn||
+1|Hãy cho phép bản thân chấp nhận những ngày chưa trọn vẹn||
+1|Đừng ngại dành thời gian để thừa nhận rằng mình đang mệt||
+1|Bạn có thể bắt đầu bằng cách nghĩ về điều có thể thay đổi||
+1|Hãy cho phép bản thân tìm lại sự cân bằng trong cuộc sống||
+1|Bạn không cần vội vàng dành chút thời gian cho riêng mình||
+1|Đừng ngại dành thời gian để nhìn lại điều mình thực sự cần||
+1|Đôi khi chúng ta cần học cách thừa nhận rằng mình đang mệt||
+1|Đừng ngại dành thời gian để chia sẻ điều mình đang lo lắng||
+1|Đôi khi chúng ta cần học cách nghĩ về điều có thể thay đổi||
+1|Bạn không cần vội vàng tìm lại sự cân bằng trong cuộc sống||
+1|Đôi khi việc tốt nhất là chấp nhận những ngày chưa trọn vẹn||
+1|Bạn có thể bắt đầu bằng cách nhìn lại điều mình thực sự cần||
+1|Đừng ngại dành thời gian để đặt xuống những kỳ vọng quá lớn||
+1|Bạn có thể bắt đầu bằng cách chia sẻ điều mình đang lo lắng||
+1|Đôi khi việc tốt nhất là dành chút thời gian cho riêng mình||
+1|Đôi khi chúng ta cần học cách chia sẻ điều mình đang lo lắng||
+1|Hãy dành cho bản thân cơ hội để thừa nhận rằng mình đang mệt||
+1|Hãy dành cho bản thân cơ hội để nghĩ về điều có thể thay đổi||
+1|Hãy nhẹ nhàng với mình khi phải nghĩ về điều có thể thay đổi||
+1|Đôi khi chúng ta cần học cách đặt xuống những kỳ vọng quá lớn||
+1|Điều bạn có thể thử lúc này là nhìn lại điều mình thực sự cần||
+1|Điều bạn có thể thử lúc này là chia sẻ điều mình đang lo lắng||
+1|Hãy dành cho bản thân cơ hội để nhìn lại điều mình thực sự cần||
+1|Hãy nhẹ nhàng với mình khi phải nhìn lại điều mình thực sự cần||
+1|Hãy dành cho bản thân cơ hội để chia sẻ điều mình đang lo lắng||
+1|Đừng ngại dành thời gian để chấp nhận những ngày chưa trọn vẹn||
+1|Hãy nhẹ nhàng với mình khi phải chia sẻ điều mình đang lo lắng||
+1|Điều bạn có thể thử lúc này là đặt xuống những kỳ vọng quá lớn||
+1|Đừng ngại dành thời gian để tìm lại sự cân bằng trong cuộc sống||
+1|Bạn có thể bắt đầu bằng cách dành chút thời gian cho riêng mình||
+1|Hãy dành cho bản thân cơ hội để đặt xuống những kỳ vọng quá lớn||
+1|Hãy nhẹ nhàng với mình khi phải đặt xuống những kỳ vọng quá lớn||
+1|Bạn có thể bắt đầu bằng cách chấp nhận những ngày chưa trọn vẹn||
+1|Đôi khi chúng ta cần học cách chấp nhận những ngày chưa trọn vẹn||
+1|Bạn có thể bắt đầu bằng cách tìm lại sự cân bằng trong cuộc sống||
+1|Đôi khi chúng ta cần học cách dành chút thời gian cho riêng mình||
+1|Điều bạn có thể thử lúc này là dành chút thời gian cho riêng mình||
+1|Điều bạn có thể thử lúc này là chấp nhận những ngày chưa trọn vẹn||
+1|Hãy dành cho bản thân cơ hội để chấp nhận những ngày chưa trọn vẹn||
+1|Điều bạn có thể thử lúc này là tìm lại sự cân bằng trong cuộc sống||
+1|Hãy nhẹ nhàng với mình khi phải chấp nhận những ngày chưa trọn vẹn||
 @kiểm định và cải tiến chất lượng|Nêu tiêu chí, mã minh chứng, mức đáp ứng và kết quả cải tiến.
 # kiểm định và cải tiến chất lượng
 1|Củng cố năng lực tự đánh giá||
@@ -1790,6 +3384,84 @@
 1|Thúc đẩy tinh thần trách nhiệm với chất lượng||
 1|Tạo dựng sự chuyển biến trong văn hóa chất lượng||
 1|Thể hiện sự nhất quán trong định hướng chất lượng||
+@khai mạc và chào mừng|Giữ lời chào đúng nghi thức; bỏ phần xã giao dài, nêu ngay lý do tổ chức.
+# khai mạc và chào mừng
+1|Niềm vui của ngày hội hôm nay||
+1|Hôm nay chúng ta tề tựu về đây||
+1|Trước thềm một dấu mốc đáng nhớ||
+1|Xin gửi lời chào nồng nhiệt nhất||
+1|Hôm nay là một ngày thật đặc biệt||
+1|Thật vinh dự khi được đứng tại đây||
+1|Xin phép được bày tỏ niềm hân hạnh||
+1|Ngày hôm nay mang một ý nghĩa riêng||
+1|Xin gửi tới quý vị lời chào thân ái||
+1|Trong không khí hân hoan của buổi lễ||
+1|Xin được mở đầu bằng đôi lời chia sẻ||
+1|Xin nhiệt liệt chào đón sự hiện diện||
+1|Thật xúc động khi có mặt cùng quý vị||
+1|Với tất cả niềm vui và sự trân trọng||
+1|Xin được gửi tới toàn thể hội trường||
+1|Trước khi bắt đầu tôi xin có đôi lời||
+1|Buổi gặp gỡ hôm nay thật nhiều cảm xúc||
+1|Chúng ta có mặt tại đây với niềm vui chung||
+1|Hân hoan chào đón những gương mặt thân quen||
+1|Xin được bày tỏ lời chào mừng thân tình nhất||
+1|Xin được bày tỏ niềm vui được hội ngộ hôm nay||
+1|Cho phép tôi bày tỏ lời chào mừng đầy tình cảm||
+1|Không khí trang trọng và ấm áp của buổi gặp mặt||
+1|Xin được bày tỏ niềm hân hoan trong ngày hội này||
+1|Cho phép tôi bày tỏ lời chào mừng thân tình nhất||
+1|Cho phép tôi bày tỏ niềm hân hoan trong ngày hội này||
+1|Tôi thực sự cảm nhận được lời chào mừng đầy tình cảm||
+1|Xin được bày tỏ niềm vinh dự khi cùng có mặt tại đây||
+1|Tôi muốn gửi đến quý vị lời chào mừng thân tình nhất||
+1|Tôi xin chia sẻ với quý vị lời chào mừng đầy tình cảm||
+1|Tôi muốn gửi đến quý vị niềm vui được hội ngộ hôm nay||
+1|Trước tiên tôi muốn bày tỏ lời chào mừng đầy tình cảm||
+1|Nhân dịp này tôi xin bày tỏ lời chào mừng đầy tình cảm||
+1|Xin được bày tỏ sự trân trọng dành cho buổi gặp gỡ này||
+1|Tôi thực sự cảm nhận được lời chào mừng thân tình nhất||
+1|Trước tiên tôi muốn bày tỏ lời chào mừng thân tình nhất||
+1|Tôi thực sự cảm nhận được niềm vui được hội ngộ hôm nay||
+1|Tôi xin trân trọng gửi tới lời chào mừng thân tình nhất||
+1|Xin được bày tỏ niềm vui khi được đồng hành cùng quý vị||
+1|Tôi xin chia sẻ với quý vị lời chào mừng thân tình nhất||
+1|Tôi xin trân trọng gửi tới niềm vui được hội ngộ hôm nay||
+1|Cho phép tôi bày tỏ niềm vinh dự khi cùng có mặt tại đây||
+1|Tôi muốn gửi đến quý vị niềm hân hoan trong ngày hội này||
+1|Tôi xin chia sẻ với quý vị niềm vui được hội ngộ hôm nay||
+1|Nhân dịp này tôi xin bày tỏ niềm vui được hội ngộ hôm nay||
+1|Cho phép tôi bày tỏ sự trân trọng dành cho buổi gặp gỡ này||
+1|Tôi thực sự cảm nhận được niềm hân hoan trong ngày hội này||
+1|Tôi xin trân trọng gửi tới niềm hân hoan trong ngày hội này||
+1|Cho phép tôi bày tỏ niềm vui khi được đồng hành cùng quý vị||
+1|Tôi xin chia sẻ với quý vị niềm hân hoan trong ngày hội này||
+1|Tôi muốn gửi đến quý vị niềm vinh dự khi cùng có mặt tại đây||
+1|Thay mặt ban tổ chức tôi xin bày tỏ lời chào mừng đầy tình cảm||
+1|Tôi thực sự cảm nhận được niềm vinh dự khi cùng có mặt tại đây||
+1|Tôi muốn gửi đến quý vị sự trân trọng dành cho buổi gặp gỡ này||
+1|Từ đáy lòng tôi muốn gửi đến quý vị lời chào mừng đầy tình cảm||
+1|Tôi muốn gửi đến quý vị niềm xúc động trước khoảnh khắc hội ngộ||
+1|Trước tiên tôi muốn bày tỏ niềm vinh dự khi cùng có mặt tại đây||
+1|Tôi xin trân trọng gửi tới niềm vinh dự khi cùng có mặt tại đây||
+1|Nhân dịp này tôi xin bày tỏ niềm vinh dự khi cùng có mặt tại đây||
+1|Tôi thực sự cảm nhận được niềm xúc động trước khoảnh khắc hội ngộ||
+1|Trước tiên tôi muốn bày tỏ sự trân trọng dành cho buổi gặp gỡ này||
+1|Thay mặt ban tổ chức tôi xin bày tỏ niềm vui được hội ngộ hôm nay||
+1|Tôi xin trân trọng gửi tới sự trân trọng dành cho buổi gặp gỡ này||
+1|Tôi xin chia sẻ với quý vị niềm vui khi được đồng hành cùng quý vị||
+1|Nhân dịp này tôi xin bày tỏ sự trân trọng dành cho buổi gặp gỡ này||
+1|Tôi xin chia sẻ với quý vị niềm xúc động trước khoảnh khắc hội ngộ||
+1|Trước tiên tôi muốn bày tỏ niềm vui khi được đồng hành cùng quý vị||
+1|Trước tiên tôi muốn bày tỏ niềm xúc động trước khoảnh khắc hội ngộ||
+1|Tôi xin trân trọng gửi tới niềm vui khi được đồng hành cùng quý vị||
+1|Nhân dịp này tôi xin bày tỏ niềm vui khi được đồng hành cùng quý vị||
+1|Nhân dịp này tôi xin bày tỏ niềm xúc động trước khoảnh khắc hội ngộ||
+1|Thay mặt ban tổ chức tôi xin bày tỏ niềm hân hoan trong ngày hội này||
+1|Thay mặt ban tổ chức tôi xin bày tỏ sự trân trọng dành cho buổi gặp gỡ này||
+1|Thay mặt ban tổ chức tôi xin bày tỏ niềm vui khi được đồng hành cùng quý vị||
+1|Thay mặt ban tổ chức tôi xin bày tỏ niềm xúc động trước khoảnh khắc hội ngộ||
+1|Từ đáy lòng tôi muốn gửi đến quý vị niềm vui khi được đồng hành cùng quý vị||
 @biến thể cụm từ hành chính trừu tượng|Kiểm tra nội dung thực hiện cụ thể.
 # biến thể cụm từ hành chính trừu tượng
 1|Nâng cao mức độ gắn kết nội bộ||
@@ -1841,6 +3513,81 @@
 1|Hoàn thiện phương thức phối hợp giữa các bên||
 1|Tạo dựng môi trường khuyến khích sự tham gia||
 1|Củng cố nền tảng cho những cải tiến tiếp theo||
+@hợp tác, ký kết và đối tác|Nêu nội dung hợp tác, đầu mối và hoạt động dự kiến; tránh cam kết vượt thỏa thuận.
+# hợp tác, ký kết và đối tác
+1|Sự hợp tác bắt đầu từ niềm tin||
+1|Mong muốn đi cùng nhau lâu dài||
+1|Niềm tin là nền móng của hợp tác||
+1|Hai bên có nhiều tiềm năng bổ trợ||
+1|Hãy biến sự kết nối thành kết quả||
+1|Những cơ hội sẽ mở ra từ sự kết nối||
+1|Cái bắt tay hôm nay mở ra nhiều kỳ vọng||
+1|Chúng ta gặp nhau ở những giá trị chung||
+1|Đây là dịp để hai bên xích lại gần nhau||
+1|Chúng ta cùng tìm kiếm những điểm chung||
+1|Hai bên cùng hướng tới những điều tốt đẹp||
+1|Lễ ký kết là khởi đầu của một mối quan hệ||
+1|Mong rằng sự hợp tác sẽ ngày càng sâu sắc||
+1|Sự hợp tác sẽ vượt ra ngoài phạm vi lễ ký||
+1|Mong rằng những cam kết sẽ được hiện thực hóa||
+1|Hai bên cùng nhau viết tiếp câu chuyện hợp tác||
+1|Hai bên có thể cùng mở rộng không gian hợp tác||
+1|Từ hôm nay chúng ta có thêm người bạn đồng hành||
+1|Chúng tôi đánh giá cao thiện chí của quý đơn vị||
+1|Chúng ta có nhiều không gian để cùng phát triển||
+1|Hai bên có cơ hội để mở rộng không gian hợp tác||
+1|Hai bên có thể cùng tạo thêm cơ hội cho thế hệ trẻ||
+1|Hai bên có cơ hội để tạo thêm cơ hội cho thế hệ trẻ||
+1|Hai bên có thể cùng đưa những dự định vào thực tiễn||
+1|Hai bên có cơ hội để đưa những dự định vào thực tiễn||
+1|Hai bên có thể cùng phát huy những thế mạnh của mỗi bên||
+1|Xin cùng nhau hướng tới việc mở rộng không gian hợp tác||
+1|Hai bên có thể cùng vun đắp niềm tin qua từng hoạt động||
+1|Hai bên có cơ hội để phát huy những thế mạnh của mỗi bên||
+1|Hai bên có thể cùng chia sẻ những giá trị cùng theo đuổi||
+1|Hai bên có cơ hội để vun đắp niềm tin qua từng hoạt động||
+1|Chúng tôi tin có thể cùng nhau mở rộng không gian hợp tác||
+1|Hai bên có cơ hội để xây dựng mối quan hệ ngày càng gắn bó||
+1|Điều chúng tôi mong mỏi là cùng mở rộng không gian hợp tác||
+1|Chúng tôi hy vọng từ hôm nay sẽ mở rộng không gian hợp tác||
+1|Xin cùng nhau hướng tới việc tạo thêm cơ hội cho thế hệ trẻ||
+1|Nhà trường sẵn sàng cùng đối tác mở rộng không gian hợp tác||
+1|Mong rằng chúng ta sẽ có dịp đưa những dự định vào thực tiễn||
+1|Chúng tôi tin có thể cùng nhau tạo thêm cơ hội cho thế hệ trẻ||
+1|Chúng tôi kỳ vọng sự hợp tác sẽ tạo thêm cơ hội cho thế hệ trẻ||
+1|Chúng tôi mong muốn cùng quý đơn vị mở rộng không gian hợp tác||
+1|Điều chúng tôi mong mỏi là cùng tạo thêm cơ hội cho thế hệ trẻ||
+1|Chúng tôi tin có thể cùng nhau đưa những dự định vào thực tiễn||
+1|Chúng tôi hy vọng từ hôm nay sẽ tạo thêm cơ hội cho thế hệ trẻ||
+1|Chúng tôi kỳ vọng sự hợp tác sẽ đưa những dự định vào thực tiễn||
+1|Điều chúng tôi mong mỏi là cùng đưa những dự định vào thực tiễn||
+1|Mong rằng chúng ta sẽ có dịp phát huy những thế mạnh của mỗi bên||
+1|Nhà trường sẵn sàng cùng đối tác đưa những dự định vào thực tiễn||
+1|Mong rằng chúng ta sẽ có dịp vun đắp niềm tin qua từng hoạt động||
+1|Xin cùng nhau hướng tới việc phát huy những thế mạnh của mỗi bên||
+1|Xin cùng nhau hướng tới việc chia sẻ những giá trị cùng theo đuổi||
+1|Mong rằng chúng ta sẽ có dịp chia sẻ những giá trị cùng theo đuổi||
+1|Chúng tôi mong muốn cùng quý đơn vị tạo thêm cơ hội cho thế hệ trẻ||
+1|Xin cùng nhau hướng tới việc xây dựng mối quan hệ ngày càng gắn bó||
+1|Chúng tôi tin có thể cùng nhau phát huy những thế mạnh của mỗi bên||
+1|Chúng tôi tin có thể cùng nhau vun đắp niềm tin qua từng hoạt động||
+1|Mong rằng chúng ta sẽ có dịp xây dựng mối quan hệ ngày càng gắn bó||
+1|Chúng tôi hy vọng từ hôm nay sẽ vun đắp niềm tin qua từng hoạt động||
+1|Chúng tôi kỳ vọng sự hợp tác sẽ phát huy những thế mạnh của mỗi bên||
+1|Chúng tôi kỳ vọng sự hợp tác sẽ vun đắp niềm tin qua từng hoạt động||
+1|Chúng tôi mong muốn cùng quý đơn vị đưa những dự định vào thực tiễn||
+1|Điều chúng tôi mong mỏi là cùng phát huy những thế mạnh của mỗi bên||
+1|Chúng tôi tin có thể cùng nhau chia sẻ những giá trị cùng theo đuổi||
+1|Nhà trường sẵn sàng cùng đối tác vun đắp niềm tin qua từng hoạt động||
+1|Chúng tôi hy vọng từ hôm nay sẽ chia sẻ những giá trị cùng theo đuổi||
+1|Chúng tôi kỳ vọng sự hợp tác sẽ chia sẻ những giá trị cùng theo đuổi||
+1|Điều chúng tôi mong mỏi là cùng xây dựng mối quan hệ ngày càng gắn bó||
+1|Nhà trường sẵn sàng cùng đối tác chia sẻ những giá trị cùng theo đuổi||
+1|Chúng tôi hy vọng từ hôm nay sẽ xây dựng mối quan hệ ngày càng gắn bó||
+1|Nhà trường sẵn sàng cùng đối tác xây dựng mối quan hệ ngày càng gắn bó||
+1|Chúng tôi mong muốn cùng quý đơn vị phát huy những thế mạnh của mỗi bên||
+1|Chúng tôi mong muốn cùng quý đơn vị vun đắp niềm tin qua từng hoạt động||
+1|Chúng tôi mong muốn cùng quý đơn vị xây dựng mối quan hệ ngày càng gắn bó||
 # từ đơn theo dõi tần suất
 ~|bao trùm
 ~|bền bỉ
