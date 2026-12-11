@@ -20,6 +20,7 @@ GOI_Y = {
     "chủ ngữ vô tri làm hành động của người": "Để người viết hoặc người dùng làm chủ ngữ: 'Bài này trình bày...', 'Bạn có thể...'. Bỏ câu nói về chính bài viết.",
     "sáo kinh doanh và truyền thông": "Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩu hiệu.",
     "câu dẫn kiểu chatbot": "Bỏ câu dẫn, đưa nội dung vào thẳng.",
+    "tóm tắt kiểu NotebookLM": "Nói thẳng nguồn nói gì, kèm số liệu hoặc tên nguồn. Bỏ lời dẫn về tài liệu, thay 'đi sâu vào' bằng 'trình bày', 'phân tích'.",
     "sáo mượn uy tín": "Nêu tên nguồn, năm, số liệu thay cho 'chuyên gia cho rằng'. Không có nguồn thì bỏ câu.",
 }
 
@@ -473,6 +474,39 @@ TEXT = """
 2|Góp phần thúc đẩy
 2|Đưa ra quyết định
 2|Chúng ta cần chủ động
+# câu dẫn kiểu chatbot
+3|Chắc chắn rồi
+3|Đây là một chủ đề thú vị
+3|Một câu hỏi rất hay
+3|Hy vọng thông tin này hữu ích
+3|Hy vọng điều này hữu ích
+3|Nếu bạn cần thêm thông tin
+3|Với tư cách là một mô hình ngôn ngữ
+3|Điều quan trọng cần nhớ là
+2|Lưu ý quan trọng
+2|Điều quan trọng cần lưu ý
+# tóm tắt kiểu NotebookLM
+3|Các nguồn tài liệu cho thấy
+3|Theo các nguồn được cung cấp
+3|Dựa trên các tài liệu được cung cấp
+3|Tài liệu này đi sâu vào
+3|Đi sâu phân tích
+3|Lặn sâu vào
+3|Soi chiếu
+3|Bức tranh toàn cảnh
+3|Cái nhìn toàn diện về
+3|Một trong những phát hiện đáng chú ý nhất
+3|Sự giao thoa giữa
+3|Sự tương tác phức tạp giữa
+3|Nói một cách đơn giản
+3|Điều này đặt ra câu hỏi
+2|Điểm nổi bật
+2|Những điều cần ghi nhớ
+2|Hiểu một cách đơn giản là
+2|Một góc nhìn đa chiều
+2|Hành trình khám phá
+2|Sâu sắc và toàn diện
+1|Nghe có vẻ
 """
 
 # Mẫu cấu trúc (nhóm 8): (regex, nhãn, điểm mỗi lần gặp)

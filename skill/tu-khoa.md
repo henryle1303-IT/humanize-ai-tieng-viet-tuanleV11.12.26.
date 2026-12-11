@@ -52,7 +52,7 @@ Gợi ý: Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩ
 == câu dẫn kiểu chatbot ==
 Gợi ý: Bỏ câu dẫn, đưa nội dung vào thẳng.
   Mức 4: Với tư cách là một mô hình AI
-  Mức 3: Dưới đây là; Sau đây là; Hãy cùng nhau; Tôi rất vui được hỗ trợ; Rất vui được giúp; Tất nhiên rồi; Đây là một câu hỏi hay; Đừng ngần ngại; Hãy cùng tìm hiểu; Hãy cho tôi biết nếu; Chúc bạn một ngày tốt lành; Bạn có cần tôi hỗ trợ gì thêm không; Đúng như bạn nói; Hỏi hay quá; Xin lỗi vì sự nhầm lẫn; Tôi xin lỗi nếu; Hãy nghĩ mà xem; Hãy đọc lại câu này; Bạn đã bao giờ tự hỏi; Bạn đã đến đúng nơi; Hãy bắt đầu ngay hôm nay; Hãy luôn ghi nhớ rằng; Hãy luôn nhớ rằng; Hãy thử nghĩ xem; Cảm ơn bạn đã góp ý; Bạn có muốn tôi; Hãy đọc lại câu đó một lần nữa; Hãy cùng khám phá; Giới hạn kiến thức; Trong bài này mình sẽ; Bài viết này được chia thành ba phần
+  Mức 3: Dưới đây là; Sau đây là; Hãy cùng nhau; Tôi rất vui được hỗ trợ; Rất vui được giúp; Tất nhiên rồi; Đây là một câu hỏi hay; Đừng ngần ngại; Hãy cùng tìm hiểu; Hãy cho tôi biết nếu; Chúc bạn một ngày tốt lành; Bạn có cần tôi hỗ trợ gì thêm không; Đúng như bạn nói; Hỏi hay quá; Xin lỗi vì sự nhầm lẫn; Tôi xin lỗi nếu; Hãy nghĩ mà xem; Hãy đọc lại câu này; Bạn đã bao giờ tự hỏi; Bạn đã đến đúng nơi; Hãy bắt đầu ngay hôm nay; Hãy luôn ghi nhớ rằng; Hãy luôn nhớ rằng; Hãy thử nghĩ xem; Cảm ơn bạn đã góp ý; Bạn có muốn tôi; Hãy đọc lại câu đó một lần nữa; Hãy cùng khám phá; Giới hạn kiến thức; Trong bài này mình sẽ; Bài viết này được chia thành ba phần; Chắc chắn rồi; Đây là một chủ đề thú vị; Một câu hỏi rất hay; Hy vọng thông tin này hữu ích; Hy vọng điều này hữu ích; Nếu bạn cần thêm thông tin; Với tư cách là một mô hình ngôn ngữ; Điều quan trọng cần nhớ là
 
 == sáo mượn uy tín ==
 Gợi ý: Nêu tên nguồn, năm, số liệu thay cho 'chuyên gia cho rằng'. Không có nguồn thì bỏ câu.
@@ -61,6 +61,10 @@ Gợi ý: Nêu tên nguồn, năm, số liệu thay cho 'chuyên gia cho rằng'
 == hành chính chung chung ==
 Gợi ý: Nêu việc cụ thể: ai làm, làm gì, trước hạn nào, đo bằng gì.
   Mức 3: Gia tăng tính hữu hiệu
+
+== tóm tắt kiểu NotebookLM ==
+Gợi ý: Nói thẳng nguồn nói gì, kèm số liệu hoặc tên nguồn. Bỏ lời dẫn về tài liệu, thay 'đi sâu vào' bằng 'trình bày', 'phân tích'.
+  Mức 3: Các nguồn tài liệu cho thấy; Theo các nguồn được cung cấp; Dựa trên các tài liệu được cung cấp; Tài liệu này đi sâu vào; Đi sâu phân tích; Lặn sâu vào; Soi chiếu; Bức tranh toàn cảnh; Cái nhìn toàn diện về; Một trong những phát hiện đáng chú ý nhất; Sự giao thoa giữa; Sự tương tác phức tạp giữa; Nói một cách đơn giản; Điều này đặt ra câu hỏi
 
 == ẩn dụ & dịch sát tiếng anh ==
 Gợi ý: 

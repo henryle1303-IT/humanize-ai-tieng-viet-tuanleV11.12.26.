@@ -33,6 +33,8 @@ DELETE_SENTENCE = [
     r"nếu bạn (có|còn) (bất kỳ )?(câu hỏi|thắc mắc)[^.!?\n]*[.!?]",
     r"hãy (để lại bình luận|liên hệ với chúng tôi)[^.!?\n]*[.!?]",
     r"cảm ơn bạn đã (đọc|theo dõi)[^.!?\n]*[.!?]",
+    r"(chắc chắn rồi|tất nhiên rồi)!",
+    r"bạn có muốn tôi[^.!?\n]*\?",
     r"tôi là (một )?(mô hình|trợ lý) (ngôn ngữ|ai)[^.!?\n]*[.!?]",
 ]
 
