@@ -174,3 +174,18 @@ def test_lookup():
     from humanize_viet.lexicon import lookup
     assert lookup("Trong bối cảnh hiện nay")
     assert not lookup("xin chào các bạn nhỏ")
+
+
+def test_vary_rhythm_splits_long_uniform_sentences():
+    from humanize_viet.core import humanize, analyze
+    t = " ".join(["Phòng đào tạo tổng hợp điểm của từng lớp sau mỗi kỳ thi cuối học kỳ, nhưng các khoa vẫn cần đối chiếu lại với kế hoạch giảng dạy đã duyệt từ đầu năm."] * 6)
+    out = humanize(t)
+    assert analyze(out)["cv"] > analyze(t)["cv"]
+    assert "Nhưng các khoa" in out
+    assert out.count("đã duyệt từ đầu năm") == 6  # không mất chữ
+
+
+def test_vary_rhythm_keeps_varied_text():
+    from humanize_viet.core import _vary_rhythm
+    t = "Ngắn thôi. Câu này dài hơn một chút và có thêm vài từ nữa để làm nền, nhưng vẫn ổn. Ừ. Thế là xong việc hôm nay. Mai tính tiếp."
+    assert _vary_rhythm(t) == t

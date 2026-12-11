@@ -92,6 +92,55 @@ def _tidy(text: str) -> str:
     return text.strip()
 
 
+_SPLIT = re.compile(r",\s+(nhưng|tuy nhiên|do đó|vì vậy)\s+", F)
+
+
+def _cv(lens):
+    m = sum(lens) / len(lens)
+    return (sum((x - m) ** 2 for x in lens) / len(lens)) ** 0.5 / m if m else 0.0
+
+
+def _vary_rhythm(text: str, min_len: int = 20, target: float = 0.45) -> str:
+    """Khi các câu dài đều nhau: tách câu dài ở chỗ chuyển ý (nhưng, tuy nhiên, do đó, vì vậy) để có câu ngắn xen câu dài.
+    Chỉ tách, không gộp và không đổi chữ nào ngoài việc viết hoa từ nối, nên nghĩa giữ nguyên."""
+    parts = []  # (đoạn, là_câu)
+    for ln in text.split("\n"):
+        parts.append([s for s in re.split(r"(?<=[.!?])\s+", ln) if s])
+    flat = [s for ln in parts for s in ln]
+    if len(flat) < 5:
+        return text
+    lens = [len(s.split()) for s in flat]
+    if _cv(lens) >= target:
+        return text
+    for _ in range(len(flat)):
+        best = None
+        for li, ln in enumerate(parts):
+            for si, s in enumerate(ln):
+                n = len(s.split())
+                if n < min_len:
+                    continue
+                for m in _SPLIT.finditer(s):
+                    a, b = s[:m.start()], s[m.end():]
+                    na, nb = len(a.split()), len(b.split())
+                    if min(na, nb) < 5:
+                        continue
+                    # ưu tiên chỗ tách cho ra câu ngắn nhất rõ rệt (lệch xa giữa câu)
+                    score = abs(na - nb)
+                    if best is None or score > best[0]:
+                        best = (score, li, si, m, a, b)
+        if best is None:
+            break
+        _, li, si, m, a, b = best
+        w = m.group(1)
+        first = a.rstrip(" ,;") + "."
+        second = w[:1].upper() + w[1:] + " " + b
+        parts[li][si:si + 1] = [first, second]
+        lens = [len(s.split()) for ln in parts for s in ln]
+        if _cv(lens) >= target:
+            break
+    return "\n".join(" ".join(ln) for ln in parts)
+
+
 def humanize(text: str, register: str = "chung") -> str:
     if register == "hoc-thuat":
         text = re.sub(r'"([^"\n]+)"', "“\\1”", text)
@@ -107,6 +156,7 @@ def humanize(text: str, register: str = "chung") -> str:
     if register == "hoc-thuat":
         text = re.sub(r"\s*;\s*", ", ", text)
         text = re.sub(r"\bbạn\b", "người đọc", text, flags=F)
+    text = _vary_rhythm(_tidy(text))
     return restore(_tidy(text), store)
 
 
@@ -205,7 +255,8 @@ def analyze(text: str) -> dict:
         if rhythm >= 2:
             hits.append({"loai": "nhịp", "muc": 2, "nhom": "nhịp câu đều",
                          "noi_dung": f"độ dài câu ít biến thiên (hệ số {cv:.2f}; văn người thường từ 0,45 trở lên)",
-                         "so_lan": 1, "goi_y": "Xen câu rất ngắn với câu dài, gộp hoặc tách câu cho nhịp lệch đi."})
+                         "so_lan": 1, "goi_y": "Xen câu rất ngắn (dưới 7 từ) với câu dài (trên 25 từ). Tách câu dài ở chỗ chuyển ý (nhưng, tuy nhiên, do đó), gộp hai câu cụt. Câu dài nhất: "
+                         + str(sorted(lens, reverse=True)[:3]) + " từ; ngắn nhất: " + str(sorted(lens)[:3]) + " từ."})
         starts = Counter(" ".join(s.lower().split()[:2]) for s in sents)
         top_start, top_n = starts.most_common(1)[0]
         if top_n >= 3:

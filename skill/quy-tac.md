@@ -48,5 +48,8 @@ Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
 
 ## I. Nhịp câu và tín hiệu người
 - Đo độ biến thiên độ dài câu (độ lệch chuẩn chia trung bình). Trên kho mẫu đã thử, văn AI trung vị 0,13 đến 0,34, văn người 0,44 đến 0,59. Dưới 0,3 là nhịp quá đều.
-- Cách sửa: xen câu ngắn (dưới 7 từ) với câu dài, gộp hai câu cụt, tách câu chồng ý, đổi cách mở câu.
+- Văn AI hay viết mọi câu cùng một cỡ (khoảng 18 đến 25 từ). Văn người xen câu rất ngắn (3 đến 8 từ) với câu dài (25 đến 40 từ).
+- Cách sửa: xen câu ngắn (dưới 7 từ) với câu dài, gộp hai câu cụt, tách câu chồng ý, đổi cách mở câu. Ví dụ: "Hệ thống giúp theo dõi điểm thuận tiện hơn, nhưng cần quy trình rõ để dữ liệu cập nhật đúng hạn." thành "Hệ thống giúp theo dõi điểm thuận tiện hơn. Nhưng phải có quy trình rõ, để dữ liệu cập nhật đúng hạn."
+- Đặt một câu ngắn sau câu dài chứa nhiều ý để chốt ý chính. Không tách ở chỗ làm câu sau mất chủ ngữ.
+- Công cụ tự tách câu dài (từ 20 từ) ở "nhưng, tuy nhiên, do đó, vì vậy" khi hệ số biến thiên dưới 0,45. Chỉ tách, không gộp. Việc gộp câu cụt và đặt câu ngắn chốt ý do người sửa quyết định.
 - Tín hiệu người được trừ điểm nhẹ: trợ từ cuối câu (nhé, đấy, cơ, nhỉ), từ nối khẩu ngữ (thật ra, cơ mà, thế là). Chỉ giữ nếu bản gốc có, không thêm vào văn trang trọng.
