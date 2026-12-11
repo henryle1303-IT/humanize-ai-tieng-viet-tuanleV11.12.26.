@@ -20,6 +20,7 @@ GOI_Y = {
     "chủ ngữ vô tri làm hành động của người": "Để người viết hoặc người dùng làm chủ ngữ: 'Bài này trình bày...', 'Bạn có thể...'. Bỏ câu nói về chính bài viết.",
     "sáo kinh doanh và truyền thông": "Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩu hiệu.",
     "câu dẫn kiểu chatbot": "Bỏ câu dẫn, đưa nội dung vào thẳng.",
+    "sáo mượn uy tín": "Nêu tên nguồn, năm, số liệu thay cho 'chuyên gia cho rằng'. Không có nguồn thì bỏ câu.",
 }
 
 TEXT = """
@@ -252,6 +253,80 @@ TEXT = """
 3|Dưới đây là
 3|Sau đây là
 3|Hãy cùng nhau
+# câu dẫn kiểu chatbot
+3|Tôi rất vui được hỗ trợ
+3|Rất vui được giúp
+3|Tất nhiên rồi
+3|Đây là một câu hỏi hay
+3|Đừng ngần ngại
+3|Hãy cùng tìm hiểu
+3|Hãy cho tôi biết nếu
+3|Chúc bạn một ngày tốt lành
+3|Bạn có cần tôi hỗ trợ gì thêm không
+3|Đúng như bạn nói
+3|Hỏi hay quá
+3|Xin lỗi vì sự nhầm lẫn
+3|Tôi xin lỗi nếu
+3|Hãy nghĩ mà xem
+3|Hãy đọc lại câu này
+# mở đầu sáo
+3|Không thể bàn cãi
+3|Không thể chối cãi
+3|Ai cũng biết rằng|d
+2|Hiển nhiên là
+3|Kỷ nguyên số
+3|Thời đại 4.0
+2|Cuộc cách mạng công nghiệp
+2|Với sự ra đời của
+3|Bao gồm nhưng không giới hạn
+# cường điệu
+3|Bức tranh tổng thể
+3|Hành trình chuyển đổi
+4|Chìa khóa vàng
+3|Chìa khóa thành công
+3|Giải pháp đột phá
+3|Mở ra kỷ nguyên
+3|Trải nghiệm vượt trội
+3|Trải nghiệm liền mạch
+3|Mang lại giá trị
+3|Mang đến giá trị
+3|Mang lại lợi ích
+3|Mang đến trải nghiệm
+3|Mang lại trải nghiệm
+2|Mang lại hiệu quả
+3|Di sản lâu đời
+3|Tầm nhìn chiến lược
+3|Tọa lạc tại
+3|Giàu bản sắc văn hóa
+3|Sở hữu đội ngũ
+3|Là yếu tố then chốt
+3|Thách thức và cơ hội
+3|Bên cạnh những thành tựu
+3|Tuy nhiên, với nỗ lực
+3|Mặc dù ... vẫn đối mặt với thách thức
+2|Thực sự rất
+# hành chính chung chung
+2|Tiến hành việc
+2|Thực hiện công tác
+2|Tiến hành công tác
+2|Thực hiện hoạt động
+2|Được triển khai thực hiện
+2|Giúp bạn dễ dàng
+2|Giúp người dùng dễ dàng
+2|Cho phép người dùng
+# từ nối máy móc
+1|Thêm vào đó
+1|Do vậy
+1|Bởi vậy
+1|Chung quy lại
+1|Về cơ bản
+# sáo mượn uy tín
+3|Chuyên gia cho rằng
+3|Các nhà nghiên cứu chỉ ra
+3|Báo cáo ngành chỉ ra
+2|Được coi là
+3|Hiện diện như một
+2|Một cách nào đó
 """
 
 # Mẫu cấu trúc (nhóm 8): (regex, nhãn, điểm mỗi lần gặp)
@@ -270,6 +345,12 @@ STRUCT = [
     (r"không còn là lựa chọn mà là", "... không còn là lựa chọn mà là yêu cầu tất yếu", 3),
     (r"một\s+[^.!?\n]{2,40}?\s+toàn diện,\s*đồng bộ", "Một ... toàn diện, đồng bộ và bền vững", 3),
     (r"(?m)^\s*[-*•]\s*\*\*[^*\n]+\*\*\s*:", "Gạch đầu dòng [in đậm]: [giải thích]", 3),
+    (r"(?:^|(?<=[.!?]\s))việc\b[^.!?\n]{1,60}?\blà (?:rất |vô cùng |hết sức )?(?:cần thiết|quan trọng|thiết yếu)\b", "Việc ... là (rất) cần thiết/quan trọng", 3),
+    (r"(?:dù|cho dù|bất kể) (?:bạn|anh|chị|anh chị|quý khách) là [^.!?\n]{1,60}?\bhay\b", "Dù bạn là ... hay ...", 3),
+    (r"một trong những [^.;!?\n]{1,60}? nhất\b", "Một trong những ... nhất", 2),
+    (r"(?:qua đó|nhằm mục đích)[^\n.]{0,40}(?:khẳng định|nhấn mạnh|đề cao|góp phần)", "Qua đó ... khẳng định/nhấn mạnh/góp phần", 3),
+    (r"(?:dù|mặc dù) (?:đối mặt|gặp) (?:một số |nhiều )?thách thức[^.!?]{0,100}?(?:vẫn|tiếp tục)", "Dù đối mặt thách thức ... vẫn ...", 3),
+    (r"\bcủa [^\W\d_]+(?: [^\W\d_]+)? của\b", "chuỗi 'của ... của' (lặp sở hữu)", 1),
     (r"cuối cùng nhưng không kém phần quan trọng", "Last but not least (dịch sát)", 3),
     (r"vừa mang tính\b[^.!?\n]{1,60}?,?\s*vừa đảm bảo", "Vừa mang tính ... vừa đảm bảo ...", 3),
 ]
@@ -280,11 +361,11 @@ ADJ = {
     "đánh giá chung": ["thiết thực", "đáng kể", "tích cực", "nổi bật", "khả quan", "vượt trội"],
     "bao quát": ["toàn diện", "đồng bộ", "tổng thể", "đa chiều", "xuyên suốt"],
     "chuyên nghiệp": ["bài bản", "chuyên sâu", "chuyên nghiệp", "hệ thống"],
-    "đổi mới": ["đột phá", "tiên phong", "sáng tạo", "linh hoạt", "tối ưu"],
+    "đổi mới": ["đột phá", "tiên phong", "sáng tạo", "linh hoạt", "tối ưu", "tối đa hóa", "tối đa hoá"],
     "dài hạn": ["bền vững", "lâu dài", "chiến lược", "vững chắc"],
     "động từ sáo": ["khám phá", "định hình", "thúc đẩy", "tối ưu hóa", "nâng tầm", "khai phóng", "kiến tạo", "điều hướng"],
     "sắc thái trang trọng": ["then chốt", "cốt lõi", "tinh tế"],
-    "danh từ trừu tượng": ["hành trình", "sứ mệnh", "khát vọng", "giá trị", "hệ sinh thái", "dấu ấn", "động lực"],
+    "danh từ trừu tượng": ["đòn bẩy", "hành trình", "sứ mệnh", "khát vọng", "giá trị", "hệ sinh thái", "dấu ấn", "động lực"],
 }
 
 POINTS = {4: 10, 3: 7, 2: 4, 1: 1}

@@ -1,3 +1,4 @@
+import math
 import re
 from collections import Counter
 from .rules import DELETE, DELETE_SENTENCE, REPLACE, DETECT
@@ -223,6 +224,7 @@ def analyze(text: str) -> dict:
                      "noi_dung": f"{len(ung)} câu đánh giá không kèm số liệu/nguồn", "so_lan": len(ung),
                      "goi_y": "Thêm số liệu, nguồn hoặc bỏ lời đánh giá."})
 
-    score = min(100, round(points / words * 100 * 1.5))
+    density = points / words * 100  # điểm trọng số trên 100 từ
+    score = round(100 * (1 - math.exp(-density / 40)))  # bão hoà dần, không chạm trần 100 quá sớm
     hits.sort(key=lambda h: (-h["muc"], -h["so_lan"]))
     return {"words": words, "score": score, "points": points, "hits": hits}

@@ -6,21 +6,24 @@ Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đ�
 == mở đầu sáo ==
 Gợi ý: Bỏ câu dẫn, vào thẳng ý chính hoặc nêu mốc cụ thể (năm, số liệu, sự kiện).
   Mức 4: Trong bối cảnh hiện nay; Trong thời đại công nghệ số [tự xoá đầu câu]; Trong thời đại ngày nay [tự xoá đầu câu]; Trong kỷ nguyên số hóa [tự xoá đầu câu]; Không thể phủ nhận rằng; Như chúng ta đã biết [tự xoá đầu câu]; Hơn bao giờ hết [tự xoá đầu câu]; Trong thế giới hiện đại không ngừng biến đổi [tự xoá đầu câu]
-  Mức 3: Trong bối cảnh ngày càng phát triển [tự xoá đầu câu]; Trước những biến động không ngừng; Với sự phát triển mạnh mẽ của; Với tốc độ phát triển chóng mặt; Cùng với sự phát triển của; Không thể không nhắc đến; Có một thực tế rằng [tự xoá đầu câu]; Một điều dễ nhận thấy là [tự xoá đầu câu]; Chưa bao giờ ... lại ... như hiện nay; Từ lâu đã được xem là; Trong xu thế hội nhập và phát triển [tự xoá đầu câu]; Trong thế giới ngày càng [tự xoá đầu câu]; Có một thực tế là [tự xoá đầu câu]; Tuy nhiên, điều quan trọng cần lưu ý là
+  Mức 3: Trong bối cảnh ngày càng phát triển [tự xoá đầu câu]; Trước những biến động không ngừng; Với sự phát triển mạnh mẽ của; Với tốc độ phát triển chóng mặt; Cùng với sự phát triển của; Không thể không nhắc đến; Có một thực tế rằng [tự xoá đầu câu]; Một điều dễ nhận thấy là [tự xoá đầu câu]; Chưa bao giờ ... lại ... như hiện nay; Từ lâu đã được xem là; Trong xu thế hội nhập và phát triển [tự xoá đầu câu]; Trong thế giới ngày càng [tự xoá đầu câu]; Có một thực tế là [tự xoá đầu câu]; Tuy nhiên, điều quan trọng cần lưu ý là; Không thể bàn cãi; Không thể chối cãi; Ai cũng biết rằng [tự xoá đầu câu]; Kỷ nguyên số; Thời đại 4.0; Bao gồm nhưng không giới hạn
+  Mức 2: Hiển nhiên là; Cuộc cách mạng công nghiệp; Với sự ra đời của
 
 == từ nối máy móc ==
 Gợi ý: Giữ khi thật sự chuyển ý. Nối ý bằng quan hệ nhân quả hoặc đổi từ nối, đừng mở nhiều câu liên tiếp bằng cùng một từ.
   Mức 3: Tiếp nối những nội dung trên; Từ những phân tích nêu trên
   Mức 2: Song song với đó; Cùng với đó; Không [chỉ] dừng lại ở đó; Không chỉ vậy; Đáng chú ý là; Đáng nói hơn; Một điểm đáng lưu ý là; Cần phải nhấn mạnh rằng; Điều đáng quan tâm là; Xét trên phương diện; Dưới góc độ; Trên một phương diện khác
-  Mức 1: Bên cạnh đó; Ngoài ra; Hơn nữa; Đồng thời; Mặt khác; Tuy nhiên; Đặc biệt là; Hơn thế nữa
+  Mức 1: Bên cạnh đó; Ngoài ra; Hơn nữa; Đồng thời; Mặt khác; Tuy nhiên; Đặc biệt là; Hơn thế nữa; Thêm vào đó; Do vậy; Bởi vậy; Chung quy lại; Về cơ bản
 
 == cường điệu ==
 Gợi ý: Thay tính từ bằng việc cụ thể: số liệu, tên đơn vị, kết quả đo được.
-  Mức 3: Đóng vai trò vô cùng quan trọng; Đóng vai trò then chốt; Giữ vai trò thiết yếu; Có ý nghĩa hết sức quan trọng; Mang ý nghĩa sâu sắc; Có giá trị to lớn; Mang tính đột phá; Tạo bước đột phá mạnh mẽ; Tạo bước ngoặt quan trọng; Tạo dấu ấn sâu đậm; Mở ra một chương mới; Mở ra nhiều cơ hội mới; Đặt nền móng vững chắc; Tạo tiền đề vững chắc; Khẳng định vị thế tiên phong; Nâng cao vị thế trên trường quốc tế; Kiến tạo giá trị bền vững; Thúc đẩy sự phát triển vượt bậc; Mang lại những giá trị thiết thực; Tạo động lực mạnh mẽ; Đáp ứng một cách tối ưu; Đạt được những thành tựu đáng kể
+  Mức 4: Chìa khóa vàng
+  Mức 3: Đóng vai trò vô cùng quan trọng; Đóng vai trò then chốt; Giữ vai trò thiết yếu; Có ý nghĩa hết sức quan trọng; Mang ý nghĩa sâu sắc; Có giá trị to lớn; Mang tính đột phá; Tạo bước đột phá mạnh mẽ; Tạo bước ngoặt quan trọng; Tạo dấu ấn sâu đậm; Mở ra một chương mới; Mở ra nhiều cơ hội mới; Đặt nền móng vững chắc; Tạo tiền đề vững chắc; Khẳng định vị thế tiên phong; Nâng cao vị thế trên trường quốc tế; Kiến tạo giá trị bền vững; Thúc đẩy sự phát triển vượt bậc; Mang lại những giá trị thiết thực; Tạo động lực mạnh mẽ; Đáp ứng một cách tối ưu; Đạt được những thành tựu đáng kể; Bức tranh tổng thể; Hành trình chuyển đổi; Chìa khóa thành công; Giải pháp đột phá; Mở ra kỷ nguyên; Trải nghiệm vượt trội; Trải nghiệm liền mạch; Mang lại giá trị; Mang đến giá trị; Mang lại lợi ích; Mang đến trải nghiệm; Mang lại trải nghiệm; Di sản lâu đời; Tầm nhìn chiến lược; Tọa lạc tại; Giàu bản sắc văn hóa; Sở hữu đội ngũ; Là yếu tố then chốt; Thách thức và cơ hội; Bên cạnh những thành tựu; Tuy nhiên, với nỗ lực; Mặc dù ... vẫn đối mặt với thách thức
+  Mức 2: Mang lại hiệu quả; Thực sự rất
 
 == hành chính chung chung ==
 Gợi ý: Nêu việc cụ thể: ai làm, làm gì, trước hạn nào, đo bằng gì.
-  Mức 2: Nâng cao chất lượng toàn diện; Nâng cao hiệu quả hoạt động; Tăng cường công tác quản lý; Đẩy mạnh công tác triển khai; Tăng cường sự phối hợp; Phát huy tối đa tiềm năng; Phát huy những kết quả đạt được; Khắc phục những tồn tại, hạn chế; Hoàn thiện cơ chế, chính sách; Đổi mới một cách toàn diện; Triển khai đồng bộ các giải pháp; Thực hiện một cách hiệu quả; Đảm bảo tính đồng bộ và nhất quán; Đảm bảo tính khả thi và bền vững; Đáp ứng yêu cầu thực tiễn; Đáp ứng nhu cầu ngày càng cao; Phù hợp với xu thế phát triển; Hướng tới sự phát triển bền vững; Từng bước hoàn thiện; Không ngừng cải thiện; Góp phần nâng cao chất lượng; Tạo điều kiện thuận lợi; Huy động tối đa các nguồn lực; Tối ưu hóa nguồn lực hiện có
+  Mức 2: Nâng cao chất lượng toàn diện; Nâng cao hiệu quả hoạt động; Tăng cường công tác quản lý; Đẩy mạnh công tác triển khai; Tăng cường sự phối hợp; Phát huy tối đa tiềm năng; Phát huy những kết quả đạt được; Khắc phục những tồn tại, hạn chế; Hoàn thiện cơ chế, chính sách; Đổi mới một cách toàn diện; Triển khai đồng bộ các giải pháp; Thực hiện một cách hiệu quả; Đảm bảo tính đồng bộ và nhất quán; Đảm bảo tính khả thi và bền vững; Đáp ứng yêu cầu thực tiễn; Đáp ứng nhu cầu ngày càng cao; Phù hợp với xu thế phát triển; Hướng tới sự phát triển bền vững; Từng bước hoàn thiện; Không ngừng cải thiện; Góp phần nâng cao chất lượng; Tạo điều kiện thuận lợi; Huy động tối đa các nguồn lực; Tối ưu hóa nguồn lực hiện có; Tiến hành việc; Thực hiện công tác; Tiến hành công tác; Thực hiện hoạt động; Được triển khai thực hiện; Giúp bạn dễ dàng; Giúp người dùng dễ dàng; Cho phép người dùng
 
 == báo cáo khoa học ==
 Gợi ý: Nêu thẳng phát hiện kèm số liệu và nguồn. Đừng mở bằng 'cho thấy rằng', 'có thể nhận định rằng'.
@@ -62,7 +65,12 @@ Gợi ý: Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩ
 
 == câu dẫn kiểu chatbot ==
 Gợi ý: Bỏ câu dẫn, đưa nội dung vào thẳng.
-  Mức 3: Dưới đây là; Sau đây là; Hãy cùng nhau
+  Mức 3: Dưới đây là; Sau đây là; Hãy cùng nhau; Tôi rất vui được hỗ trợ; Rất vui được giúp; Tất nhiên rồi; Đây là một câu hỏi hay; Đừng ngần ngại; Hãy cùng tìm hiểu; Hãy cho tôi biết nếu; Chúc bạn một ngày tốt lành; Bạn có cần tôi hỗ trợ gì thêm không; Đúng như bạn nói; Hỏi hay quá; Xin lỗi vì sự nhầm lẫn; Tôi xin lỗi nếu; Hãy nghĩ mà xem; Hãy đọc lại câu này
+
+== sáo mượn uy tín ==
+Gợi ý: Nêu tên nguồn, năm, số liệu thay cho 'chuyên gia cho rằng'. Không có nguồn thì bỏ câu.
+  Mức 3: Chuyên gia cho rằng; Các nhà nghiên cứu chỉ ra; Báo cáo ngành chỉ ra; Hiện diện như một
+  Mức 2: Được coi là; Một cách nào đó
 
 == mẫu cấu trúc câu (nhận bằng regex) ==
   Không chỉ ... mà còn ...
@@ -79,6 +87,12 @@ Gợi ý: Bỏ câu dẫn, đưa nội dung vào thẳng.
   ... không còn là lựa chọn mà là yêu cầu tất yếu
   Một ... toàn diện, đồng bộ và bền vững
   Gạch đầu dòng [in đậm]: [giải thích]
+  Việc ... là (rất) cần thiết/quan trọng
+  Dù bạn là ... hay ...
+  Một trong những ... nhất
+  Qua đó ... khẳng định/nhấn mạnh/góp phần
+  Dù đối mặt thách thức ... vẫn ...
+  chuỗi 'của ... của' (lặp sở hữu)
   Last but not least (dịch sát)
   Vừa mang tính ... vừa đảm bảo ...
 
@@ -87,8 +101,8 @@ Gợi ý: Bỏ câu dẫn, đưa nội dung vào thẳng.
   đánh giá chung: thiết thực, đáng kể, tích cực, nổi bật, khả quan, vượt trội
   bao quát: toàn diện, đồng bộ, tổng thể, đa chiều, xuyên suốt
   chuyên nghiệp: bài bản, chuyên sâu, chuyên nghiệp, hệ thống
-  đổi mới: đột phá, tiên phong, sáng tạo, linh hoạt, tối ưu
+  đổi mới: đột phá, tiên phong, sáng tạo, linh hoạt, tối ưu, tối đa hóa, tối đa hoá
   dài hạn: bền vững, lâu dài, chiến lược, vững chắc
   động từ sáo: khám phá, định hình, thúc đẩy, tối ưu hóa, nâng tầm, khai phóng, kiến tạo, điều hướng
   sắc thái trang trọng: then chốt, cốt lõi, tinh tế
-  danh từ trừu tượng: hành trình, sứ mệnh, khát vọng, giá trị, hệ sinh thái, dấu ấn, động lực
+  danh từ trừu tượng: đòn bẩy, hành trình, sứ mệnh, khát vọng, giá trị, hệ sinh thái, dấu ấn, động lực
