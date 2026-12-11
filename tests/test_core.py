@@ -17,3 +17,13 @@ def test_keeps_numbers():
 
 def test_score_drops():
     assert analyze(humanize(SAMPLE))["score"] < analyze(SAMPLE)["score"]
+
+def test_chatbot_and_academic():
+    t = 'Chắc chắn rồi! Mô hình đạt 94,7%; thời gian giảm 30%. Phương pháp "học sâu" giúp bạn.'
+    out = humanize(t, "hoc-thuat")
+    assert "Chắc chắn" not in out and ";" not in out
+    assert "“học sâu”" in out and "94,7%" in out and "bạn" not in out
+
+def test_no_change_when_clean():
+    t = "Mai mình họp lúc 9 giờ, nhớ mang laptop."
+    assert humanize(t) == t

@@ -1,0 +1,42 @@
+# Quy tắc viết lại
+
+Nguyên tắc gốc: nối các vế phụ thuộc nhau, tách câu nào chứa hơn hai ý. Câu nào giữ lại phải cho người đọc điều họ chưa có.
+
+## A. Cụm sáo mở và kết (xoá)
+Trong bối cảnh hiện nay, Trong thời đại ngày nay, Không thể phủ nhận, Có thể nói, Điều quan trọng là, Đáng chú ý là, Hãy cùng khám phá, Thành thật mà nói, Xét cho cùng, Về bản chất, Vấn đề cốt lõi nằm ở chỗ.
+Câu chatbot: Chắc chắn rồi!, Câu hỏi rất hay, Dưới đây là, Hy vọng bài viết hữu ích, Nếu có thắc mắc hãy liên hệ.
+
+## B. Từ trịnh trọng (đổi sang từ thường)
+sử dụng → dùng; nhằm mục đích / với mục đích → để; vô cùng, hết sức → rất; đã và đang → đang; đóng vai trò là, được xem là → là; có khả năng → có thể; tiến hành thực hiện → bỏ; thông qua việc → bằng cách.
+
+## C. Từ sáo và ẩn dụ (thay bằng điều cụ thể)
+bức tranh toàn cảnh, đi sâu vào, kiến tạo, nâng tầm, chuyển mình, bứt phá, chìa khóa, nền tảng vững chắc, đòn bẩy, cột mốc, lăng kính, hành trình, toàn diện, đột phá, tối ưu vượt trội.
+Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
+
+## D. Văn dịch
+- "một cách + tính từ" → bỏ "một cách".
+- Lạm dụng "việc", "sự" (danh hoá): đổi lại thành động từ.
+- Bị động "được ... bởi": đổi sang chủ động.
+- "nó", "chúng" chỉ vật: nhắc lại danh từ cụ thể.
+- Ngoặc đơn chứa cả mệnh đề: đưa vào câu.
+
+## E. Khuôn câu AI
+- "Không chỉ... mà còn", "không phải... mà là": giữ tối đa một lần trong cả văn bản.
+- Bộ ba vế song song lặp lại: bỏ bớt, giữ ý có thật.
+- Tự hỏi tự đáp, dựng đà trước khi nói ý.
+- Mở bằng câu chủ đề, đóng bằng câu tổng kết ở mọi đoạn.
+- Vế phủ định giả ("Điều này không có nghĩa là..."): bỏ nếu không ai phản bác.
+- Phương án rơm (nêu một cách rồi bác ngay): nêu thẳng cách đang dùng.
+- Từ nối lặp "bên cạnh đó / ngoài ra / hơn nữa" đầu câu liên tiếp: nối ý bằng từ khác hoặc bỏ.
+
+## F. Nhịp và hình thức
+- Câu dài ngắn xen kẽ. Chuỗi câu cụt: gộp bằng từ nối.
+- Gạch dài, chấm phẩy, emoji, in đậm rải rác, gạch đầu dòng có tiêu đề đậm: bỏ trong văn xuôi.
+- Tiêu đề viết hoa mỗi chữ: chỉ viết hoa chữ đầu và tên riêng.
+- Kết bằng lời chúc chung chung hoặc khẩu hiệu: thay bằng ý chốt cụ thể hoặc bỏ.
+
+## G. Không được làm
+- Không thêm số liệu, nguồn, ví dụ, trải nghiệm cá nhân.
+- Không đổi lời phủ định, mức chắc chắn (có thể, chắc chắn), xưng hô.
+- Không đụng vào trích dẫn, công thức, mã, tên riêng, ngày tháng.
+- Thiếu nguồn hoặc dữ kiện thì ghi chú rồi hỏi, không tự điền.

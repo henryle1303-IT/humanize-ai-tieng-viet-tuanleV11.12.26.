@@ -20,13 +20,17 @@ def _tidy(text: str) -> str:
     return text.strip()
 
 
-def humanize(text: str) -> str:
+def humanize(text: str, register: str = "chung") -> str:
     for p in DELETE_SENTENCE:
         text = re.sub(r"\s*" + p, "", text, flags=F)
     for p in DELETE:
         text = re.sub(p + r"\s*", "", text, flags=F)
     for p, r in REPLACE:
         text = re.sub(p, r, text, flags=F)
+    if register == "hoc-thuat":
+        text = re.sub(r"\s*;\s*", ", ", text)
+        text = re.sub(r'"([^"\n]+)"', "\u201c\\1\u201d", text)
+        text = re.sub(r"\bbạn\b", "người đọc", text, flags=F)
     return _tidy(text)
 
 

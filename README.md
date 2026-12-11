@@ -11,3 +11,12 @@ Dùng:
 Cách hoạt động: luật regex ở humanize_viet/rules.py (xoá cụm sáo, đổi từ trịnh trọng sang từ thường, bỏ câu kết kiểu chatbot) rồi chấm điểm mật độ dấu hiệu AI. Luật chỉ xử lý lỗi chắc chắn; phần nhịp câu, ví dụ cụ thể cần LLM, dùng PROMPT.md.
 
 Thêm luật: sửa rules.py. Test: pytest
+
+Skill (thư mục skill/):
+  SKILL.md   quy trình và chế độ đầu ra
+  goi-y.md   gợi ý đọc trước: thể loại, mức sửa, câu hỏi nhanh, đừng sửa nhầm
+  quy-tac.md quy tắc viết lại
+  vi-du.md   ví dụ trước và sau
+  scripts/   bản sao công cụ chấm điểm (đồng bộ với humanize_viet khi sửa luật)
+
+Chế độ học thuật: python -m humanize_viet bai.txt --register hoc-thuat

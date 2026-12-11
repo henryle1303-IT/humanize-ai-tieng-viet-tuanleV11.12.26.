@@ -1,0 +1,27 @@
+---
+name: humanize-ai-tieng-viet
+description: Viết lại đoạn văn tiếng Việt cho tự nhiên, bớt giọng AI và văn dịch. Dùng khi người dùng đưa một đoạn văn và nhờ "humanize", "viết lại tự nhiên", "bỏ giọng AI", "soi giọng AI", "sửa văn dịch". Giữ nguyên ý, số liệu, tên riêng, trích dẫn.
+---
+
+# Humanize AI tiếng Việt
+
+Đầu vào: một đoạn văn. Đầu ra: bản viết lại tự nhiên. Đọc goi-y.md trước, rồi quy-tac.md khi sửa.
+
+## Quy trình
+1. Đọc goi-y.md để đoán thể loại (chung, email/tin nhắn, báo cáo, học thuật) và chọn mức sửa. Chỉ hỏi lại khi đoạn văn quá mơ hồ hoặc thiếu dữ kiện mà bản sửa cần.
+2. Chấm điểm ban đầu: `python3 -I scripts/check.py --check <file>` (hoặc `python -m humanize_viet`).
+3. Đọc quy-tac.md, sửa theo thứ tự: đi thẳng vào ý, bỏ cụm sáo, đổi từ trịnh trọng, sửa văn dịch, chỉnh nhịp câu.
+4. Kiểm tra: số liệu, ngày, tên riêng, trích dẫn `[1]`, lời phủ định và mức chắc chắn không đổi. Không thêm ví dụ, số liệu hay trải nghiệm cá nhân mà nguồn không có.
+5. Chấm lại điểm. Nếu còn lỗi nặng, sửa thêm tối đa 2 vòng.
+
+## Chế độ đầu ra
+- clean_rewrite (mặc định): trả bản đã sửa khi nghĩa rõ ràng.
+- review_comment: câu thiếu nguồn, ngày hay số liệu thì nêu chỗ thiếu, không bịa.
+- needs_author_decision: câu mơ hồ có nhiều cách hiểu cho ý khác nhau thì đưa các phương án.
+- no_change: văn đã tự nhiên thì trả nguyên văn, kể cả tin nhắn thân mật.
+
+## Cách trả lời
+Chỉ văn bản thường, không Markdown nếu người dùng không yêu cầu. Gồm: bản đã viết lại, một dòng điểm trước và sau, tối đa 3 dòng nêu thay đổi chính. Khi người dùng cần "chỉ bản cuối" thì chỉ trả bản cuối, không kèm lời mời làm thêm.
+
+## Giới hạn
+Điểm chỉ đo dấu hiệu bề mặt. Không cam kết qua được máy dò AI và không kết luận ai viết bài. Người học nhờ viết hộ bài nộp thì hỏi họ kể ý của mình trước.
