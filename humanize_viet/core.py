@@ -1,8 +1,54 @@
 import re
 from collections import Counter
 from .rules import DELETE, DELETE_SENTENCE, REPLACE, DETECT
+from . import lexicon as L
 
 F = re.IGNORECASE
+
+# ---------- bảo vệ nguyên văn ----------
+_PROTECT = [
+    r"“[^”\n]*”",
+    r'"[^"\n]*"',
+    r"`[^`\n]*`",
+    r"\[\d+(?:\s*[,–-]\s*\d+)*\]",
+    r"\((?:[^()\n]{0,60}?\b(?:19|20)\d{2}[a-z]?)\)",
+    r"(?:Nghị định|Thông tư|Quyết định|Nghị quyết|Chỉ thị|Pháp lệnh)(?:\s+số)?\s+\d+[\w/\-ĐđÂâÔôƯư]*",
+    r"(?:Bộ luật|Luật)\s+[A-ZÀ-Ỹ][^\W\d_]*(?:\s+[^\W\d_]+){0,3}",
+]
+_PROTECT_RE = re.compile("|".join(f"(?:{p})" for p in _PROTECT))
+_PH = re.compile("⟦(\\d+)⟧")
+
+
+def protect(text):
+    store = []
+
+    def sub(m):
+        store.append(m.group(0))
+        return f"⟦{len(store) - 1}⟧"
+    return _PROTECT_RE.sub(sub, text), store
+
+
+def restore(text, store):
+    return _PH.sub(lambda m: store[int(m.group(1))], text)
+
+
+# ---------- từ điển đã biên dịch ----------
+def _phrase_re(phrase):
+    parts = [re.escape(p.strip()) for p in phrase.split("...")]
+    body = r".{1,40}?".join(p.replace(r"\ ", r"\s+") for p in parts)
+    return re.compile(r"(?<!\w)" + body + r"(?!\w)", F)
+
+
+_ENTRIES = []
+for e in L.entries():
+    e["re"] = _phrase_re(e["phrase"])
+    _ENTRIES.append(e)
+_BY_LEN = sorted(_ENTRIES, key=lambda e: -len(e["phrase"]))
+_STRUCT = [(re.compile(p, F), label, w) for p, label, w in L.STRUCT]
+_LEAD = [
+    re.compile(r"(^|[.!?]\s+|\n)" + _phrase_re(e["phrase"]).pattern + r"\s*,?\s*", F)
+    for e in _ENTRIES if e["delete"] and "..." not in e["phrase"]
+]
 
 
 def _tidy(text: str) -> str:
@@ -13,7 +59,7 @@ def _tidy(text: str) -> str:
     text = re.sub(r"(?<=[.!?])\s*,", "", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     text = re.sub(r"[ \t]+\n", "\n", text)
-    # viết hoa đầu câu / đầu dòng
+
     def cap(m):
         return m.group(1) + m.group(2).upper()
     text = re.sub(r"(^|[.!?]\s+|\n)([^\W\d_])", cap, text, flags=re.U)
@@ -21,40 +67,131 @@ def _tidy(text: str) -> str:
 
 
 def humanize(text: str, register: str = "chung") -> str:
+    if register == "hoc-thuat":
+        text = re.sub(r'"([^"\n]+)"', "“\\1”", text)
+    text, store = protect(text)
     for p in DELETE_SENTENCE:
         text = re.sub(r"\s*" + p, "", text, flags=F)
+    for rx in _LEAD:
+        text = rx.sub(lambda m: m.group(1), text)
     for p in DELETE:
         text = re.sub(p + r"\s*", "", text, flags=F)
     for p, r in REPLACE:
         text = re.sub(p, r, text, flags=F)
     if register == "hoc-thuat":
         text = re.sub(r"\s*;\s*", ", ", text)
-        text = re.sub(r'"([^"\n]+)"', "\u201c\\1\u201d", text)
         text = re.sub(r"\bbạn\b", "người đọc", text, flags=F)
-    return _tidy(text)
+    return restore(_tidy(text), store)
+
+
+# ---------- chấm điểm ----------
+def _sentences(text):
+    return [s.strip() for s in re.split(r"[.!?\n]+", text) if s.strip()]
 
 
 def analyze(text: str) -> dict:
-    words = max(len(text.split()), 1)
-    hits = Counter()
+    prot, store = protect(text)
+    words = max(len(prot.split()), 1)
+    hits, points = [], 0
+
+    # 1) cụm từ điển: dài trước, che đoạn đã khớp để không tính trùng
+    masked = prot
+    found = {}
+    for e in _BY_LEN:
+        ms = list(e["re"].finditer(masked))
+        if not ms:
+            continue
+        masked = e["re"].sub(lambda m: " " * len(m.group(0)), masked)
+        found[e["phrase"]] = (e, len(ms))
+    for phrase, (e, n) in found.items():
+        lv = e["level"]
+        if lv == 1:
+            if n < 2:
+                continue
+            pts = n * L.POINTS[1]
+        else:
+            pts = n * L.POINTS[lv]
+        points += pts
+        hits.append({"loai": "cụm", "muc": lv, "nhom": e["cat"], "noi_dung": phrase, "so_lan": n,
+                     "goi_y": L.GOI_Y.get(e["cat"], "")})
+    # cụm mức >=2 lặp lại nhiều lần
+    for phrase, (e, n) in found.items():
+        if e["level"] >= 2 and n >= 2:
+            points += 3
+            hits.append({"loai": "lặp", "muc": e["level"], "nhom": "lặp cụm",
+                         "noi_dung": f"cụm '{phrase}' xuất hiện {n} lần", "so_lan": n,
+                         "goi_y": "Chỉ giữ một lần, các lần sau nói bằng ý cụ thể."})
+
+    # 2) mẫu cấu trúc (nhóm 8)
+    for rx, label, w in _STRUCT:
+        n = len(rx.findall(prot))
+        if n:
+            points += n * w
+            hits.append({"loai": "cấu trúc", "muc": 3, "nhom": "cấu trúc câu", "noi_dung": label,
+                         "so_lan": n, "goi_y": "Giữ tối đa một lần, nói thẳng ý chính."})
+
+    # 3) lỗi định dạng và văn dịch
     for p, label in DETECT:
-        n = len(re.findall(p, text, flags=F))
+        n = len(re.findall(p, prot, flags=F))
         if n:
-            hits[label] += n
-    for p in DELETE + DELETE_SENTENCE:
-        n = len(re.findall(p, text, flags=F))
-        if n:
-            hits["cụm sáo/câu đệm: " + p[:30]] += n
-    sents = [s for s in re.split(r"[.!?\n]+", text) if s.strip()]
+            points += n
+            hits.append({"loai": "hình thức", "muc": 1, "nhom": "văn dịch/định dạng",
+                         "noi_dung": label, "so_lan": n, "goi_y": ""})
+
+    # 4) nhóm 9: mật độ tính từ, danh từ trừu tượng
+    low = prot.lower()
+    adj_counts = Counter()
+    for grp, ws in L.ADJ.items():
+        for w in ws:
+            n = len(re.findall(r"(?<!\w)" + re.escape(w) + r"(?!\w)", low))
+            if n:
+                adj_counts[w] = n
+    dens = sum(adj_counts.values()) / words * 100
+    if dens > 3 and sum(adj_counts.values()) >= 3:
+        points += 4
+        top = ", ".join(f"{w} x{n}" for w, n in adj_counts.most_common(5))
+        hits.append({"loai": "mật độ", "muc": 2, "nhom": "tính từ/danh từ trừu tượng",
+                     "noi_dung": f"{dens:.1f} từ/100 từ ({top})", "so_lan": sum(adj_counts.values()),
+                     "goi_y": "Thay bằng số liệu hoặc việc cụ thể."})
+
+    # 5) heuristic nhóm 12
+    sents = _sentences(prot)
     lens = [len(s.split()) for s in sents]
-    uniform = False
-    if len(lens) >= 5:
+    longs = [s for s in sents if len(s.split()) > 35 and not re.search(r"\d|⟦", s)]
+    if longs:
+        points += 2 * len(longs)
+        hits.append({"loai": "heuristic", "muc": 2, "nhom": "câu dài ít thông tin",
+                     "noi_dung": f"{len(longs)} câu >35 từ không có số liệu/nguồn", "so_lan": len(longs),
+                     "goi_y": "Tách câu hoặc bổ sung dữ kiện cụ thể."})
+    if len(lens) >= 4:
         mean = sum(lens) / len(lens)
-        var = sum((l - mean) ** 2 for l in lens) / len(lens)
-        uniform = var ** 0.5 < 4  # câu dài đều đều → nhịp máy
-        if uniform:
-            hits["nhịp câu đều (độ lệch < 4 từ)"] += 1
-    total = sum(hits.values())
-    density = total / words * 100
-    score = min(100, round(density * 3))
-    return {"words": words, "score": score, "hits": dict(hits.most_common())}
+        sd = (sum((x - mean) ** 2 for x in lens) / len(lens)) ** 0.5
+        starts = Counter(" ".join(s.lower().split()[:2]) for s in sents)
+        top_start, top_n = starts.most_common(1)[0]
+        if sd < 3 or top_n >= 3:
+            points += 3
+            why = "độ dài câu đều nhau" if sd < 3 else f"{top_n} câu cùng mở bằng '{top_start}'"
+            hits.append({"loai": "heuristic", "muc": 2, "nhom": "cấu trúc quá cân xứng",
+                         "noi_dung": why, "so_lan": 1, "goi_y": "Xen câu ngắn, đổi cách mở câu."})
+        last = set(w for w in re.findall(r"\w+", sents[-1].lower()) if len(w) > 3)
+        if last:
+            best = max((len(last & set(w for w in re.findall(r"\w+", s.lower()) if len(w) > 3))
+                        / len(last | set(w for w in re.findall(r"\w+", s.lower()) if len(w) > 3))
+                        for s in sents[:-1]), default=0)
+            if best >= 0.5:
+                points += 3
+                hits.append({"loai": "heuristic", "muc": 2, "nhom": "kết luận lặp lại",
+                             "noi_dung": "câu cuối trùng ý với câu phía trên", "so_lan": 1,
+                             "goi_y": "Bỏ câu kết hoặc thay bằng ý mới/việc cần làm."})
+    ung = [s for s in sents if re.search(
+        r"(?<!\w)(đáng kể|khả quan|tích cực|nổi bật|vượt trội|thiết thực|thành công|hiệu quả)(?!\w)", s, F)
+        and not re.search(r"\d|⟦", s)]
+    if len(ung) >= 2:
+        points += 2 * len(ung)
+        hits.append({"loai": "heuristic", "muc": 2, "nhom": "nhận xét thiếu căn cứ",
+                     "noi_dung": f"{len(ung)} câu đánh giá không kèm số liệu/nguồn", "so_lan": len(ung),
+                     "goi_y": "Thêm số liệu, nguồn hoặc bỏ lời đánh giá."})
+
+    score = min(100, round(points / words * 100 * 1.5))
+    hits.sort(key=lambda h: (-h["muc"], -h["so_lan"]))
+    return {"words": words, "score": score, "points": points, "hits": hits}

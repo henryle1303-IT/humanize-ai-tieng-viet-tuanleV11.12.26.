@@ -1,0 +1,68 @@
+Từ khoá và cụm AI (sinh từ humanize_viet/lexicon.py, đừng sửa tay file này)
+
+Trọng số: mức 4 = ưu tiên loại bỏ (10 điểm). Mức 3 = ưu tiên viết lại (7). Mức 2 = kiểm tra ngữ cảnh (4). Mức 1 = kiểm tra tần suất (chỉ tính khi lặp từ 2 lần).
+Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đúng trong văn bản chuyên môn. Bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật, nguyên văn.
+
+== mở đầu sáo ==
+Gợi ý: Bỏ câu dẫn, vào thẳng ý chính hoặc nêu mốc cụ thể (năm, số liệu, sự kiện).
+  Mức 4: Trong bối cảnh hiện nay [tự xoá đầu câu]; Trong thời đại công nghệ số [tự xoá đầu câu]; Trong thời đại ngày nay [tự xoá đầu câu]; Trong kỷ nguyên số hóa [tự xoá đầu câu]; Không thể phủ nhận rằng [tự xoá đầu câu]; Như chúng ta đã biết [tự xoá đầu câu]; Hơn bao giờ hết [tự xoá đầu câu]
+  Mức 3: Trong bối cảnh ngày càng phát triển [tự xoá đầu câu]; Trước những biến động không ngừng; Với sự phát triển mạnh mẽ của; Với tốc độ phát triển chóng mặt; Cùng với sự phát triển của; Không thể không nhắc đến; Có một thực tế rằng [tự xoá đầu câu]; Một điều dễ nhận thấy là [tự xoá đầu câu]; Chưa bao giờ ... lại ... như hiện nay; Từ lâu đã được xem là; Trong xu thế hội nhập và phát triển [tự xoá đầu câu]
+
+== từ nối máy móc ==
+Gợi ý: Giữ khi thật sự chuyển ý. Nối ý bằng quan hệ nhân quả hoặc đổi từ nối, đừng mở nhiều câu liên tiếp bằng cùng một từ.
+  Mức 3: Tiếp nối những nội dung trên; Từ những phân tích nêu trên
+  Mức 2: Song song với đó; Cùng với đó; Không dừng lại ở đó; Không chỉ vậy; Đáng chú ý là; Đáng nói hơn; Một điểm đáng lưu ý là; Cần phải nhấn mạnh rằng; Điều đáng quan tâm là; Xét trên phương diện; Dưới góc độ; Trên một phương diện khác
+  Mức 1: Bên cạnh đó; Ngoài ra; Hơn nữa; Đồng thời; Mặt khác; Tuy nhiên; Đặc biệt là
+
+== cường điệu ==
+Gợi ý: Thay tính từ bằng việc cụ thể: số liệu, tên đơn vị, kết quả đo được.
+  Mức 3: Đóng vai trò vô cùng quan trọng; Đóng vai trò then chốt; Giữ vai trò thiết yếu; Có ý nghĩa hết sức quan trọng; Mang ý nghĩa sâu sắc; Có giá trị to lớn; Mang tính đột phá; Tạo bước đột phá mạnh mẽ; Tạo bước ngoặt quan trọng; Tạo dấu ấn sâu đậm; Mở ra một chương mới; Mở ra nhiều cơ hội mới; Đặt nền móng vững chắc; Tạo tiền đề vững chắc; Khẳng định vị thế tiên phong; Nâng cao vị thế trên trường quốc tế; Kiến tạo giá trị bền vững; Thúc đẩy sự phát triển vượt bậc; Mang lại những giá trị thiết thực; Tạo động lực mạnh mẽ; Đáp ứng một cách tối ưu; Đạt được những thành tựu đáng kể
+
+== hành chính chung chung ==
+Gợi ý: Nêu việc cụ thể: ai làm, làm gì, trước hạn nào, đo bằng gì.
+  Mức 2: Nâng cao chất lượng toàn diện; Nâng cao hiệu quả hoạt động; Tăng cường công tác quản lý; Đẩy mạnh công tác triển khai; Tăng cường sự phối hợp; Phát huy tối đa tiềm năng; Phát huy những kết quả đạt được; Khắc phục những tồn tại, hạn chế; Hoàn thiện cơ chế, chính sách; Đổi mới một cách toàn diện; Triển khai đồng bộ các giải pháp; Thực hiện một cách hiệu quả; Đảm bảo tính đồng bộ và nhất quán; Đảm bảo tính khả thi và bền vững; Đáp ứng yêu cầu thực tiễn; Đáp ứng nhu cầu ngày càng cao; Phù hợp với xu thế phát triển; Hướng tới sự phát triển bền vững; Từng bước hoàn thiện; Không ngừng cải thiện; Góp phần nâng cao chất lượng; Tạo điều kiện thuận lợi; Huy động tối đa các nguồn lực; Tối ưu hóa nguồn lực hiện có
+
+== báo cáo khoa học ==
+Gợi ý: Nêu thẳng phát hiện kèm số liệu và nguồn. Đừng mở bằng 'cho thấy rằng', 'có thể nhận định rằng'.
+  Mức 3: Tuy nhiên, vẫn còn một số hạn chế nhất định
+  Mức 2: Kết quả nghiên cứu cho thấy rằng; Qua quá trình nghiên cứu có thể thấy; Qua phân tích có thể nhận thấy rằng; Điều này cho thấy rằng; Điều này phản ánh rằng; Điều này minh chứng cho; Điều này khẳng định rằng; Có thể nhận định rằng; Có thể khẳng định rằng; Có thể đánh giá rằng; Nhìn chung đã đáp ứng tốt; Đã có những chuyển biến tích cực; Đã đạt được những kết quả nhất định; Đã đạt được những kết quả đáng ghi nhận; Đã thể hiện sự quan tâm đúng mức; Được triển khai một cách bài bản; Được thực hiện một cách có hệ thống; Mang lại những kết quả khả quan; Vẫn còn dư địa để cải thiện; Cần tiếp tục phát huy; Cần được quan tâm hơn nữa; Cần có những giải pháp phù hợp; Cần tiếp tục nghiên cứu và hoàn thiện; Cần có sự đầu tư đúng mức
+
+== khẩu hiệu ==
+Gợi ý: Bỏ khẩu hiệu. Nếu cần giữ thì nói điều bạn thật sự làm.
+  Mức 3: Kiến tạo tương lai; Kiến tạo hệ sinh thái; Lan tỏa giá trị tích cực; Chạm đến thành công; Chạm tới những tầm cao mới; Vươn mình mạnh mẽ; Bứt phá giới hạn; Dẫn đầu xu thế; Định hình tương lai; Khơi nguồn sáng tạo; Khơi dậy tiềm năng; Chắp cánh ước mơ; Hiện thực hóa khát vọng; Đồng hành trên hành trình phát triển; Hành trình chinh phục tri thức; Hành trình kiến tạo giá trị; Hành trình đầy cảm hứng; Kết nối tri thức, kiến tạo tương lai; Tạo nên sự khác biệt; Vươn tới những chân trời mới; Mở ra cánh cửa tương lai; Truyền cảm hứng và lan tỏa
+
+== kết luận lặp ==
+Gợi ý: Chỉ kết luận khi có ý mới hoặc việc cần làm. Không nhắc lại những gì vừa nói.
+  Mức 3: Từ đó có thể khẳng định; Qua những phân tích trên [tự xoá đầu câu]; Từ những phân tích trên có thể thấy [tự xoá đầu câu]; Từ những nội dung đã trình bày [tự xoá đầu câu]; Tất cả những yếu tố trên cho thấy [tự xoá đầu câu]; Những điều trên đã khẳng định; Một lần nữa khẳng định rằng; Đây chính là chìa khóa để; Đây là nền tảng quan trọng để; Đây là một bước đi quan trọng; Đây không chỉ là mục tiêu mà còn là; Qua đó góp phần xây dựng; Hướng đến một tương lai tốt đẹp hơn
+  Mức 2: Tựu trung lại; Tổng kết lại; Có thể thấy rằng [tự xoá đầu câu]; Có thể nói rằng [tự xoá đầu câu]
+  Mức 1: Tóm lại; Nhìn chung
+
+== dịch máy từ tiếng Anh ==
+Gợi ý: Nói thẳng quan hệ bằng từ thường: giải quyết, khai thác, thu hẹp, giúp.
+  Mức 4: Điều hướng sự phức tạp; Điều hướng những thách thức; Khai mở tiềm năng; Khai phóng sức mạnh; Mở khóa tiềm năng; Một bức tranh đa chiều; Một bức tranh toàn cảnh
+  Mức 3: Tận dụng sức mạnh của; Khai thác sức mạnh của; Định hình bối cảnh; Định hình lại cách thức; Thu hẹp khoảng cách giữa; Bắc cầu giữa; Nuôi dưỡng văn hóa đổi mới; Nuôi dưỡng tư duy sáng tạo; Trao quyền cho cá nhân; Thúc đẩy sự chuyển đổi mang tính hệ thống; Một minh chứng sống động cho; Một cách tiếp cận mang tính chuyển đổi; Một hệ sinh thái năng động; Đi sâu vào những khía cạnh; Ở trung tâm của sự chuyển đổi
+
+== mẫu cấu trúc câu (nhận bằng regex) ==
+  Không chỉ ... mà còn ...
+  Không đơn thuần là ... mà còn là ...
+  Không những ... mà còn ...
+  Vừa ... vừa ... đồng thời ...
+  Từ ... đến ... (kiểm tra có phải dải thật)
+  Một mặt ... mặt khác ...
+  Sự kết hợp giữa ... và ...
+  Thông qua việc ... góp phần ...
+  Việc ... là một trong những ...
+  ... không phải là đích đến mà là hành trình
+  ... chính là chìa khóa ...
+  ... không còn là lựa chọn mà là yêu cầu tất yếu
+  Một ... toàn diện, đồng bộ và bền vững
+  Vừa mang tính ... vừa đảm bảo ...
+
+== tính từ, danh từ trừu tượng (chỉ báo khi mật độ >3 từ trên 100 từ) ==
+  cường điệu: vô cùng, hết sức, cực kỳ, to lớn, vượt bậc, mạnh mẽ, sâu sắc
+  đánh giá chung: thiết thực, đáng kể, tích cực, nổi bật, khả quan, vượt trội
+  bao quát: toàn diện, đồng bộ, tổng thể, đa chiều, xuyên suốt
+  chuyên nghiệp: bài bản, chuyên sâu, chuyên nghiệp, hệ thống
+  đổi mới: đột phá, tiên phong, sáng tạo, linh hoạt, tối ưu
+  dài hạn: bền vững, lâu dài, chiến lược, vững chắc
+  danh từ trừu tượng: hành trình, sứ mệnh, khát vọng, giá trị, hệ sinh thái, dấu ấn, động lực

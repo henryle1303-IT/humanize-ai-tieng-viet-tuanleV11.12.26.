@@ -27,3 +27,45 @@ def test_chatbot_and_academic():
 def test_no_change_when_clean():
     t = "Mai mình họp lúc 9 giờ, nhớ mang laptop."
     assert humanize(t) == t
+
+
+from humanize_viet.core import protect, restore
+
+
+def test_protect_roundtrip():
+    t = 'Theo Nghị định 30/2020/NĐ-CP và [12], "không thể phủ nhận rằng" là nguyên văn (Nguyen, 2024).'
+    p, st = protect(t)
+    assert restore(p, st) == t
+    assert "30/2020" not in p and "[12]" not in p
+
+
+def test_quote_and_legal_untouched():
+    t = 'Nghị định 30/2020/NĐ-CP ghi: "Không thể phủ nhận rằng điều này đúng". Hơn bao giờ hết, cần làm.'
+    out = humanize(t)
+    assert "30/2020/NĐ-CP" in out and '"Không thể phủ nhận rằng điều này đúng"' in out
+    assert "Hơn bao giờ hết" not in out
+
+
+def test_levels_and_no_double_count():
+    r = analyze("Mở khóa tiềm năng. Bên cạnh đó, nhà trường nâng cao hiệu quả hoạt động.")
+    muc = {h["noi_dung"]: h["muc"] for h in r["hits"]}
+    assert muc["Mở khóa tiềm năng"] == 4
+    assert "Bên cạnh đó" not in muc  # mức 1 chỉ tính khi lặp
+    assert muc["Nâng cao hiệu quả hoạt động"] == 2
+
+
+def test_longest_first():
+    r = analyze("Trong bối cảnh hiện nay, hệ thống hoạt động.")
+    assert [h["noi_dung"] for h in r["hits"] if h["loai"] == "cụm"] == ["Trong bối cảnh hiện nay"]
+
+
+def test_structure_patterns():
+    r = analyze("Chuyển đổi số không còn là lựa chọn mà là yêu cầu tất yếu. Đổi mới chính là chìa khóa.")
+    labels = [h["noi_dung"] for h in r["hits"] if h["loai"] == "cấu trúc"]
+    assert any("không còn là lựa chọn" in l for l in labels)
+    assert any("chìa khóa" in l for l in labels)
+
+
+def test_level1_counts_when_repeated():
+    r = analyze("Ngoài ra, A tăng. Ngoài ra, B giảm. Ngoài ra, C đổi.")
+    assert any(h["noi_dung"] == "Ngoài ra" and h["so_lan"] == 3 for h in r["hits"])

@@ -5,13 +5,13 @@ description: Viết lại đoạn văn tiếng Việt cho tự nhiên, bớt gi�
 
 # Humanize AI tiếng Việt
 
-Đầu vào: một đoạn văn. Đầu ra: bản viết lại tự nhiên. Đọc goi-y.md trước, rồi quy-tac.md khi sửa.
+Đầu vào: một đoạn văn. Đầu ra: bản viết lại tự nhiên. Đọc goi-y.md trước, rồi quy-tac.md khi sửa. Tra tu-khoa.md (cụm AI chia 4 mức trọng số) khi cần biết cụm nào nên xoá, viết lại hay chỉ theo dõi.
 
 ## Quy trình
 1. Đọc goi-y.md để đoán thể loại (chung, email/tin nhắn, báo cáo, học thuật) và chọn mức sửa. Chỉ hỏi lại khi đoạn văn quá mơ hồ hoặc thiếu dữ kiện mà bản sửa cần.
 2. Chấm điểm ban đầu: `python3 -I scripts/check.py --check <file>` (hoặc `python -m humanize_viet`).
-3. Đọc quy-tac.md, sửa theo thứ tự: đi thẳng vào ý, bỏ cụm sáo, đổi từ trịnh trọng, sửa văn dịch, chỉnh nhịp câu.
-4. Kiểm tra: số liệu, ngày, tên riêng, trích dẫn `[1]`, lời phủ định và mức chắc chắn không đổi. Không thêm ví dụ, số liệu hay trải nghiệm cá nhân mà nguồn không có.
+3. Đọc quy-tac.md và đối chiếu kết quả --check với tu-khoa.md. Mức 4 xoá hoặc viết lại ngay. Mức 3 viết lại bằng điều cụ thể. Mức 2 xét ngữ cảnh. Mức 1 chỉ sửa khi lặp liên tiếp. Sửa theo thứ tự: đi thẳng vào ý, bỏ cụm sáo, đổi từ trịnh trọng, sửa văn dịch, chỉnh nhịp câu.
+4. Bảo vệ nguyên văn: trích dẫn, tên văn bản pháp luật, thuật ngữ chuyên ngành, nội dung trong ngoặc kép. Kiểm tra: số liệu, ngày, tên riêng, trích dẫn `[1]`, lời phủ định và mức chắc chắn không đổi. Không thêm ví dụ, số liệu hay trải nghiệm cá nhân mà nguồn không có.
 5. Chấm lại điểm. Nếu còn lỗi nặng, sửa thêm tối đa 2 vòng.
 
 ## Chế độ đầu ra

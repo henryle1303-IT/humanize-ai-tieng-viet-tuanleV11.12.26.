@@ -40,3 +40,8 @@ Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
 - Không đổi lời phủ định, mức chắc chắn (có thể, chắc chắn), xưng hô.
 - Không đụng vào trích dẫn, công thức, mã, tên riêng, ngày tháng.
 - Thiếu nguồn hoặc dữ kiện thì ghi chú rồi hỏi, không tự điền.
+
+## H. Trọng số và kiểm thử
+- Danh sách cụm đầy đủ, chia 4 mức, nằm ở tu-khoa.md. Cụm dài được xét trước từ khoá đơn để không tính điểm trùng.
+- Các dấu hiệu cần soi thêm: cụm lặp nhiều lần, câu dài ít thông tin, đoạn quá cân xứng, kết luận nhắc lại ý trên, nhận xét không có căn cứ, lạm dụng tính từ và danh từ trừu tượng.
+- Luôn bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật và nội dung nguyên văn.

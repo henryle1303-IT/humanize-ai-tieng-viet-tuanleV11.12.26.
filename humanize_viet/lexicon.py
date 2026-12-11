@@ -1,0 +1,252 @@
+"""Từ điển cụm AI, chia nhóm và 4 mức trọng số.
+
+Mỗi dòng: mức|cụm[|d]
+  mức 4 = ưu tiên loại bỏ (10 điểm)   mức 3 = ưu tiên viết lại (7 điểm)
+  mức 2 = kiểm tra ngữ cảnh (4 điểm)  mức 1 = kiểm tra tần suất (1 điểm/lần, chỉ tính khi lặp từ 2 lần)
+  cờ d  = có thể tự xoá khi đứng đầu câu (cụm dẫn, xoá không mất ý)
+Dấu ... trong cụm khớp với một đoạn chữ bất kỳ (tối đa 40 ký tự).
+"""
+
+GOI_Y = {
+    "mở đầu sáo": "Bỏ câu dẫn, vào thẳng ý chính hoặc nêu mốc cụ thể (năm, số liệu, sự kiện).",
+    "từ nối máy móc": "Giữ khi thật sự chuyển ý. Nối ý bằng quan hệ nhân quả hoặc đổi từ nối, đừng mở nhiều câu liên tiếp bằng cùng một từ.",
+    "cường điệu": "Thay tính từ bằng việc cụ thể: số liệu, tên đơn vị, kết quả đo được.",
+    "hành chính chung chung": "Nêu việc cụ thể: ai làm, làm gì, trước hạn nào, đo bằng gì.",
+    "báo cáo khoa học": "Nêu thẳng phát hiện kèm số liệu và nguồn. Đừng mở bằng 'cho thấy rằng', 'có thể nhận định rằng'.",
+    "khẩu hiệu": "Bỏ khẩu hiệu. Nếu cần giữ thì nói điều bạn thật sự làm.",
+    "kết luận lặp": "Chỉ kết luận khi có ý mới hoặc việc cần làm. Không nhắc lại những gì vừa nói.",
+    "dịch máy từ tiếng Anh": "Nói thẳng quan hệ bằng từ thường: giải quyết, khai thác, thu hẹp, giúp.",
+}
+
+TEXT = """
+# mở đầu sáo
+4|Trong bối cảnh hiện nay|d
+3|Trong bối cảnh ngày càng phát triển|d
+4|Trong thời đại công nghệ số|d
+4|Trong thời đại ngày nay|d
+4|Trong kỷ nguyên số hóa|d
+3|Trước những biến động không ngừng
+3|Với sự phát triển mạnh mẽ của
+3|Với tốc độ phát triển chóng mặt
+3|Cùng với sự phát triển của
+4|Không thể phủ nhận rằng|d
+3|Không thể không nhắc đến
+3|Có một thực tế rằng|d
+3|Một điều dễ nhận thấy là|d
+4|Như chúng ta đã biết|d
+4|Hơn bao giờ hết|d
+3|Chưa bao giờ ... lại ... như hiện nay
+3|Từ lâu đã được xem là
+3|Trong xu thế hội nhập và phát triển|d
+# từ nối máy móc
+1|Bên cạnh đó
+1|Ngoài ra
+1|Hơn nữa
+1|Đồng thời
+1|Mặt khác
+1|Tuy nhiên
+2|Song song với đó
+2|Cùng với đó
+2|Không dừng lại ở đó
+2|Không chỉ vậy
+1|Đặc biệt là
+2|Đáng chú ý là
+2|Đáng nói hơn
+2|Một điểm đáng lưu ý là
+2|Cần phải nhấn mạnh rằng
+2|Điều đáng quan tâm là
+2|Xét trên phương diện
+2|Dưới góc độ
+2|Trên một phương diện khác
+3|Tiếp nối những nội dung trên
+3|Từ những phân tích nêu trên
+# cường điệu
+3|Đóng vai trò vô cùng quan trọng
+3|Đóng vai trò then chốt
+3|Giữ vai trò thiết yếu
+3|Có ý nghĩa hết sức quan trọng
+3|Mang ý nghĩa sâu sắc
+3|Có giá trị to lớn
+3|Mang tính đột phá
+3|Tạo bước đột phá mạnh mẽ
+3|Tạo bước ngoặt quan trọng
+3|Tạo dấu ấn sâu đậm
+3|Mở ra một chương mới
+3|Mở ra nhiều cơ hội mới
+3|Đặt nền móng vững chắc
+3|Tạo tiền đề vững chắc
+3|Khẳng định vị thế tiên phong
+3|Nâng cao vị thế trên trường quốc tế
+3|Kiến tạo giá trị bền vững
+3|Thúc đẩy sự phát triển vượt bậc
+3|Mang lại những giá trị thiết thực
+3|Tạo động lực mạnh mẽ
+3|Đáp ứng một cách tối ưu
+3|Đạt được những thành tựu đáng kể
+# hành chính chung chung
+2|Nâng cao chất lượng toàn diện
+2|Nâng cao hiệu quả hoạt động
+2|Tăng cường công tác quản lý
+2|Đẩy mạnh công tác triển khai
+2|Tăng cường sự phối hợp
+2|Phát huy tối đa tiềm năng
+2|Phát huy những kết quả đạt được
+2|Khắc phục những tồn tại, hạn chế
+2|Hoàn thiện cơ chế, chính sách
+2|Đổi mới một cách toàn diện
+2|Triển khai đồng bộ các giải pháp
+2|Thực hiện một cách hiệu quả
+2|Đảm bảo tính đồng bộ và nhất quán
+2|Đảm bảo tính khả thi và bền vững
+2|Đáp ứng yêu cầu thực tiễn
+2|Đáp ứng nhu cầu ngày càng cao
+2|Phù hợp với xu thế phát triển
+2|Hướng tới sự phát triển bền vững
+2|Từng bước hoàn thiện
+2|Không ngừng cải thiện
+2|Góp phần nâng cao chất lượng
+2|Tạo điều kiện thuận lợi
+2|Huy động tối đa các nguồn lực
+2|Tối ưu hóa nguồn lực hiện có
+# báo cáo khoa học
+2|Kết quả nghiên cứu cho thấy rằng
+2|Qua quá trình nghiên cứu có thể thấy
+2|Qua phân tích có thể nhận thấy rằng
+2|Điều này cho thấy rằng
+2|Điều này phản ánh rằng
+2|Điều này minh chứng cho
+2|Điều này khẳng định rằng
+2|Có thể nhận định rằng
+2|Có thể khẳng định rằng
+2|Có thể đánh giá rằng
+2|Nhìn chung đã đáp ứng tốt
+2|Đã có những chuyển biến tích cực
+2|Đã đạt được những kết quả nhất định
+2|Đã đạt được những kết quả đáng ghi nhận
+2|Đã thể hiện sự quan tâm đúng mức
+2|Được triển khai một cách bài bản
+2|Được thực hiện một cách có hệ thống
+2|Mang lại những kết quả khả quan
+3|Tuy nhiên, vẫn còn một số hạn chế nhất định
+2|Vẫn còn dư địa để cải thiện
+2|Cần tiếp tục phát huy
+2|Cần được quan tâm hơn nữa
+2|Cần có những giải pháp phù hợp
+2|Cần tiếp tục nghiên cứu và hoàn thiện
+2|Cần có sự đầu tư đúng mức
+# khẩu hiệu
+3|Kiến tạo tương lai
+3|Kiến tạo hệ sinh thái
+3|Lan tỏa giá trị tích cực
+3|Chạm đến thành công
+3|Chạm tới những tầm cao mới
+3|Vươn mình mạnh mẽ
+3|Bứt phá giới hạn
+3|Dẫn đầu xu thế
+3|Định hình tương lai
+3|Khơi nguồn sáng tạo
+3|Khơi dậy tiềm năng
+3|Chắp cánh ước mơ
+3|Hiện thực hóa khát vọng
+3|Đồng hành trên hành trình phát triển
+3|Hành trình chinh phục tri thức
+3|Hành trình kiến tạo giá trị
+3|Hành trình đầy cảm hứng
+3|Kết nối tri thức, kiến tạo tương lai
+3|Tạo nên sự khác biệt
+3|Vươn tới những chân trời mới
+3|Mở ra cánh cửa tương lai
+3|Truyền cảm hứng và lan tỏa
+# kết luận lặp
+1|Tóm lại
+1|Nhìn chung
+2|Tựu trung lại
+2|Tổng kết lại
+2|Có thể thấy rằng|d
+2|Có thể nói rằng|d
+3|Từ đó có thể khẳng định
+3|Qua những phân tích trên|d
+3|Từ những phân tích trên có thể thấy|d
+3|Từ những nội dung đã trình bày|d
+3|Tất cả những yếu tố trên cho thấy|d
+3|Những điều trên đã khẳng định
+3|Một lần nữa khẳng định rằng
+3|Đây chính là chìa khóa để
+3|Đây là nền tảng quan trọng để
+3|Đây là một bước đi quan trọng
+3|Đây không chỉ là mục tiêu mà còn là
+3|Qua đó góp phần xây dựng
+3|Hướng đến một tương lai tốt đẹp hơn
+# dịch máy từ tiếng Anh
+4|Điều hướng sự phức tạp
+4|Điều hướng những thách thức
+4|Khai mở tiềm năng
+4|Khai phóng sức mạnh
+4|Mở khóa tiềm năng
+3|Tận dụng sức mạnh của
+3|Khai thác sức mạnh của
+3|Định hình bối cảnh
+3|Định hình lại cách thức
+3|Thu hẹp khoảng cách giữa
+3|Bắc cầu giữa
+3|Nuôi dưỡng văn hóa đổi mới
+3|Nuôi dưỡng tư duy sáng tạo
+3|Trao quyền cho cá nhân
+3|Thúc đẩy sự chuyển đổi mang tính hệ thống
+3|Một minh chứng sống động cho
+4|Một bức tranh đa chiều
+4|Một bức tranh toàn cảnh
+3|Một cách tiếp cận mang tính chuyển đổi
+3|Một hệ sinh thái năng động
+3|Đi sâu vào những khía cạnh
+3|Ở trung tâm của sự chuyển đổi
+"""
+
+# Mẫu cấu trúc (nhóm 8): (regex, nhãn, điểm mỗi lần gặp)
+STRUCT = [
+    (r"không chỉ\b[^.!?\n]{1,100}?\bmà còn", "Không chỉ ... mà còn ...", 3),
+    (r"không đơn thuần là\b[^.!?\n]{1,100}?\bmà còn là", "Không đơn thuần là ... mà còn là ...", 3),
+    (r"không những\b[^.!?\n]{1,100}?\bmà còn", "Không những ... mà còn ...", 3),
+    (r"vừa\b[^.!?\n]{1,80}?,\s*vừa\b[^.!?\n]{1,80}?,?\s*đồng thời", "Vừa ... vừa ... đồng thời ...", 3),
+    (r"\btừ\s+(?:việc\s+)?[^.!?\n,]{3,40}?\s+đến\s+[^.!?\n,]{3,40}", "Từ ... đến ... (kiểm tra có phải dải thật)", 1),
+    (r"một mặt\b[^.!?\n]{1,100}?,\s*mặt khác", "Một mặt ... mặt khác ...", 3),
+    (r"sự kết hợp giữa\b[^.!?\n]{1,60}?\bvà\b", "Sự kết hợp giữa ... và ...", 2),
+    (r"thông qua việc\b[^.!?\n]{1,100}?,\s*góp phần", "Thông qua việc ... góp phần ...", 3),
+    (r"\bviệc\b[^.!?\n]{1,60}?\blà một trong những\b", "Việc ... là một trong những ...", 3),
+    (r"không phải là đích đến mà là", "... không phải là đích đến mà là hành trình", 3),
+    (r"chính là chìa khóa", "... chính là chìa khóa ...", 3),
+    (r"không còn là lựa chọn mà là", "... không còn là lựa chọn mà là yêu cầu tất yếu", 3),
+    (r"một\s+[^.!?\n]{2,40}?\s+toàn diện,\s*đồng bộ", "Một ... toàn diện, đồng bộ và bền vững", 3),
+    (r"vừa mang tính\b[^.!?\n]{1,60}?,?\s*vừa đảm bảo", "Vừa mang tính ... vừa đảm bảo ...", 3),
+]
+
+# Nhóm 9: tính từ, trạng từ, danh từ trừu tượng (chỉ báo khi mật độ cao)
+ADJ = {
+    "cường điệu": ["vô cùng", "hết sức", "cực kỳ", "to lớn", "vượt bậc", "mạnh mẽ", "sâu sắc"],
+    "đánh giá chung": ["thiết thực", "đáng kể", "tích cực", "nổi bật", "khả quan", "vượt trội"],
+    "bao quát": ["toàn diện", "đồng bộ", "tổng thể", "đa chiều", "xuyên suốt"],
+    "chuyên nghiệp": ["bài bản", "chuyên sâu", "chuyên nghiệp", "hệ thống"],
+    "đổi mới": ["đột phá", "tiên phong", "sáng tạo", "linh hoạt", "tối ưu"],
+    "dài hạn": ["bền vững", "lâu dài", "chiến lược", "vững chắc"],
+    "danh từ trừu tượng": ["hành trình", "sứ mệnh", "khát vọng", "giá trị", "hệ sinh thái", "dấu ấn", "động lực"],
+}
+
+POINTS = {4: 10, 3: 7, 2: 4, 1: 1}
+LEVEL_NAME = {4: "mức 4 (ưu tiên loại bỏ)", 3: "mức 3 (ưu tiên viết lại)",
+              2: "mức 2 (kiểm tra ngữ cảnh)", 1: "mức 1 (kiểm tra tần suất)"}
+
+
+def entries():
+    """Trả về danh sách dict: cat, level, phrase, delete."""
+    out, cat = [], ""
+    for line in TEXT.strip().splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith("#"):
+            cat = line[1:].strip()
+            continue
+        parts = line.split("|")
+        out.append({"cat": cat, "level": int(parts[0]), "phrase": parts[1].strip(),
+                    "delete": len(parts) > 2 and parts[2].strip() == "d"})
+    return out

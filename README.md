@@ -20,3 +20,6 @@ Skill (thư mục skill/):
   scripts/   bản sao công cụ chấm điểm (đồng bộ với humanize_viet khi sửa luật)
 
 Chế độ học thuật: python -m humanize_viet bai.txt --register hoc-thuat
+
+Từ điển cụm AI: humanize_viet/lexicon.py (173 cụm, 8 nhóm, 4 mức trọng số, 14 mẫu cấu trúc, nhóm tính từ).
+Thêm cụm: thêm dòng "mức|cụm" (thêm "|d" nếu xoá được khi đứng đầu câu), rồi tạo lại skill/tu-khoa.md.
