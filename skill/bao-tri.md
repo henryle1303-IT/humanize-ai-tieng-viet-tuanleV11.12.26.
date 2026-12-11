@@ -9,3 +9,4 @@ Bảo trì từ điển (chỉ đọc khi người dùng muốn cập nhật t�
 - Đo trên kho văn bản có nhãn: `python tools/eval_corpus.py thư_mục_AI thư_mục_người`.
 - Nhập từ Excel: `python tools/import_xlsx.py file1.xlsx file2.xlsx --human thư_mục_người`.
 - Nhập cụm từ repo cộng đồng đã clone: `python tools/import_repos.py thư_mục_chứa_repo --human thư_mục_người` (ghi humanize_viet/lexicon_repo.txt).
+- Kiểm thử bản viết lại: `python tools/eval_rewrite.py` (bản tự động) hoặc `--outputs thư_mục` (bản do mô hình hay người viết lại, cùng tên file với evals/cases). Chấm thêm bằng tay theo evals/phieu-cham.md. Thêm ca mới: tạo evals/cases/NN-ten.txt, dòng đầu `# the-loai: <chế độ>`.

@@ -54,3 +54,8 @@ Cụm nhập từ Excel nằm riêng ở lexicon_ext.txt (định dạng mức|c
 
 Chỉ dùng từ điển cụm (không tính nhịp câu) thì AUC trên bộ VietAIDetector là 0,95. Hai kho đều là tin tức và bài luận phổ thông; chưa đo trên văn hành chính, giáo án, học thuật. AUC cao không có nghĩa là máy dò AI: điểm chỉ đo dấu hiệu bề mặt.
 
+## Chế độ thể loại, kiểm thử bản viết lại, giọng riêng
+- `--register chung|email|mxh|hanh-chinh|giao-an|hoc-thuat|phat-bieu`: đổi trọng số nhóm cụm và nhịp câu theo thể loại (xem humanize_viet/modes.py). Hệ số đặt theo kinh nghiệm, chưa đo theo thể loại.
+- `python tools/eval_rewrite.py [--outputs DIR]`: chạy 12 ca mẫu trong evals/cases, báo điểm trước và sau, nhịp, tỷ lệ chữ bị đổi, lỗi toàn vẹn. Chấm tay theo evals/phieu-cham.md.
+- `--profile-learn bai1 bai2 bai3`: học hồ sơ giọng riêng (lưu ~/.humanize_viet/profile.json, đổi bằng --profile-path). `--profile` khi chấm hoặc viết lại: chỉ ra chỗ lệch giọng.
+

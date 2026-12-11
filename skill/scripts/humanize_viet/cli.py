@@ -2,6 +2,8 @@ import argparse, json, sys
 from .core import humanize, analyze
 from .lexicon import LEVEL_NAME, load_learned, learned_level, export_md, lookup, GOI_Y
 from . import learn as learnmod
+from .modes import MODES
+from . import profile as prof
 from .verify import verify, report_verify, diff
 
 
@@ -18,11 +20,25 @@ def report(r):
             print(f"      gợi ý: {h['goi_y']}")
 
 
+def _voice(a, text, stream=None):
+    if not a.profile:
+        return
+    p = prof.load(a.profile_path)
+    if not p:
+        print("[chưa có hồ sơ giọng: chạy --profile-learn]", file=stream or sys.stdout)
+        return
+    tips = prof.compare(text, p)
+    print("\n[so với giọng của bạn] " + ("khớp, không có gì lệch rõ." if not tips else ""), file=stream or sys.stdout)
+    for t in tips:
+        print("  - " + t, file=stream or sys.stdout)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="humanize-viet", description="Viết lại tiếng Việt cho tự nhiên, bớt giọng AI.")
     ap.add_argument("file", nargs="?", help="File văn bản (bỏ trống để đọc stdin)")
     ap.add_argument("-o", "--out", help="Ghi kết quả ra file")
-    ap.add_argument("--register", choices=["chung", "hoc-thuat"], default="chung", help="Thể loại")
+    ap.add_argument("--register", choices=list(MODES), default="chung",
+                    help="Thể loại: " + "; ".join(f"{k} = {v['mo_ta']}" for k, v in MODES.items()))
     ap.add_argument("--check", action="store_true", help="Chỉ chấm điểm và liệt kê lỗi, không sửa")
     ap.add_argument("--json", action="store_true", help="Với --check: in JSON")
     ap.add_argument("--learn", nargs="+", metavar="FILE", help="Học cụm AI mới từ các file văn bản AI (nên >= 2 file)")
@@ -36,7 +52,18 @@ def main(argv=None):
     ap.add_argument("--lookup", metavar="CỤM", help="Tra một cụm trong từ điển: mức, nhóm, gợi ý")
     ap.add_argument("--verify", nargs=2, metavar=("GỐC", "MỚI"), help="So bản gốc với bản viết lại: số, trích dẫn, tên riêng, phủ định, mức chắc chắn")
     ap.add_argument("--diff", action="store_true", help="Hiện chỗ đã đổi: [-xoá-] {+thêm+} (dùng với --verify hoặc khi viết lại)")
+    ap.add_argument("--profile-learn", nargs="+", metavar="FILE", help="Học hồ sơ giọng riêng từ các bài bạn tự viết (nên 3 bài trở lên)")
+    ap.add_argument("--profile", action="store_true", help="So văn bản với hồ sơ giọng riêng; không kèm file thì in tóm tắt hồ sơ")
+    ap.add_argument("--profile-path", metavar="FILE", help="Đường dẫn hồ sơ giọng (mặc định ~/.humanize_viet/profile.json)")
     a = ap.parse_args(argv)
+    if a.profile_learn:
+        p, path = prof.learn([open(f, encoding="utf-8").read() for f in a.profile_learn], a.profile_path)
+        print(prof.summary(p)); print(f"Đã lưu hồ sơ: {path}")
+        return 0
+    if a.profile and not a.file:
+        p = prof.load(a.profile_path)
+        print(prof.summary(p) if p else "Chưa có hồ sơ giọng. Chạy --profile-learn bai1.txt bai2.txt bai3.txt")
+        return 0
     if a.verify:
         o, n = (open(f, encoding="utf-8").read() for f in a.verify)
         print(report_verify(verify(o, n)))
@@ -71,15 +98,16 @@ def main(argv=None):
         return 0
     text = open(a.file, encoding="utf-8").read() if a.file else sys.stdin.read()
     if a.check:
-        r = analyze(text)
+        r = analyze(text, a.register)
         print(json.dumps(r, ensure_ascii=False, indent=2)) if a.json else report(r)
+        _voice(a, text)
         return 0
-    before = analyze(text)
+    before = analyze(text, a.register)
     if a.auto_learn and before["score"] >= 60:
         learnmod.learn([text], min_docs=1)
         print("[đã học thêm từ văn bản này; kiểm tra bằng --list-learned]", file=sys.stderr)
     out = humanize(text, a.register)
-    after = analyze(out)
+    after = analyze(out, a.register)
     if a.out:
         open(a.out, "w", encoding="utf-8").write(out + "\n")
     else:
@@ -88,6 +116,7 @@ def main(argv=None):
     print("[" + report_verify(verify(text, out)).replace("\n", "\n ") + "]", file=sys.stderr)
     if a.diff:
         print("\n" + diff(text, out), file=sys.stderr)
+    _voice(a, out, sys.stderr)
     print("[cụm mức 2 đến 4 còn lại cần viết lại thủ công: chạy --check để xem]", file=sys.stderr)
     return 0
 

@@ -220,3 +220,27 @@ def test_humanize_keeps_content_sentence_after_lead_in():
     t = "Hãy cùng khám phá quy trình gồm 3 bước: chọn ứng dụng, nhập dữ liệu và kiểm tra."
     assert not [i for i in verify(t, humanize(t)) if i["muc"] == "lỗi"]
     assert humanize("Hãy cùng khám phá.").strip() == ""
+
+
+def test_register_modes_change_weights():
+    from humanize_viet.core import analyze
+    t = "Khoa triển khai đồng bộ các giải pháp nâng cao chất lượng đào tạo. Công tác kiểm định chất lượng được chú trọng. Nhà trường quan tâm đến công tác đảm bảo chất lượng."
+    assert analyze(t, "hanh-chinh")["points"] <= analyze(t, "chung")["points"]
+    assert analyze(t, "khong-co")["score"] == analyze(t)["score"]  # chế độ lạ thì như chung
+
+
+def test_profile_learn_and_compare(tmp_path):
+    from humanize_viet import profile as P
+    mine = ["Mình chạy thử rồi. Lỗi vẫn còn. Mai mình sửa tiếp nhé.", "Xong rồi đó. Bạn xem giúp mình nha. Chỗ số liệu hơi lệch."]
+    p, path = P.learn(mine, str(tmp_path / "p.json"))
+    assert P.load(path)["xung_ho"].get("mình")
+    long = ("Chúng tôi xin trân trọng thông báo rằng hệ thống sẽ được nâng cấp toàn diện nhằm đáp ứng tốt hơn nhu cầu ngày càng cao của khách hàng trong thời gian tới. " * 5)
+    tips = P.compare(long, p)
+    assert any("Câu trung bình" in t for t in tips) and any("xưng" in t for t in tips)
+
+
+def test_eval_cases_pass():
+    import subprocess, sys, pathlib
+    r = pathlib.Path(__file__).resolve().parent.parent
+    out = subprocess.run([sys.executable, str(r / "tools" / "eval_rewrite.py")], capture_output=True, text=True, timeout=120)
+    assert out.returncode == 0, out.stdout

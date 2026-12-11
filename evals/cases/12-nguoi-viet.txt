@@ -1,0 +1,2 @@
+# the-loai: chung
+Hôm qua mình chạy thử bản mới trên máy cũ. Lỗi vẫn còn. Mở file tầm 3 MB là treo, phải tắt ngang. Mình đoán do đọc cả file vào bộ nhớ một lượt, nên đã đổi sang đọc từng đoạn 64 KB. Chạy lại thì file 3 MB mở trong khoảng 2 giây, chưa thấy treo nữa. Mai mình thử tiếp với file 50 MB xem sao nhé.

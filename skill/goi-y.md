@@ -7,6 +7,13 @@
 - Bài blog, mạng xã hội: giọng người kể, chi tiết cụ thể. Nếu người dùng chưa kể chuyện hay ý riêng thì hỏi 2 đến 4 câu rồi dừng, không tự bịa.
 - Học thuật (luận văn, bài báo): dùng chế độ hoc-thuat, xem phần 4.
 
+## 1b. Chọn chế độ chấm (--register) theo thể loại
+- chung: mặc định. email: email, tin nhắn công việc. mxh: bài đăng, quảng cáo, blog.
+- hanh-chinh: báo cáo, tờ trình, kế hoạch, hồ sơ kiểm định. Cụm hành chính chỉ tính nhẹ vì thường là khuôn bắt buộc.
+- giao-an: giáo án, đề cương học phần. Không tự tách câu, giữ khung mẫu.
+- hoc-thuat: luận văn, bài báo. phat-bieu: diễn văn, lời dẫn chương trình.
+Hệ số từng chế độ đặt theo kinh nghiệm, chưa đo trên kho văn bản của từng thể loại.
+
 ## 2. Chọn mức sửa
 - Nhẹ: chỉ xoá cụm sáo, câu chatbot, emoji, gạch dài.
 - Vừa (mặc định): thêm đổi từ trịnh trọng, văn dịch, nối hoặc tách câu.

@@ -3,6 +3,7 @@ import re, unicodedata
 from collections import Counter
 from .rules import DELETE, DELETE_SENTENCE, REPLACE, DETECT
 from . import lexicon as L
+from . import modes as M
 
 F = re.IGNORECASE
 
@@ -190,7 +191,9 @@ def humanize(text: str, register: str = "chung") -> str:
     if register == "hoc-thuat":
         text = re.sub(r"\s*;\s*", ", ", text)
         text = re.sub(r"\bbạn\b", "người đọc", text, flags=F)
-    text = _vary_rhythm(_merge_short(_tidy(text)))
+    text = _merge_short(_tidy(text))
+    if M.get(register)["tach_cau"]:
+        text = _vary_rhythm(text)
     return restore(_tidy(text), store)
 
 
@@ -202,7 +205,8 @@ def _sentences(text):
     return [s.strip() for s in re.split(r"[.!?\n]+", text) if s.strip()]
 
 
-def analyze(text: str) -> dict:
+def analyze(text: str, register: str = "chung") -> dict:
+    mode = M.get(register)
     text = unicodedata.normalize("NFC", text)
     prot, store = protect(text)
     prot = tone_norm(prot)
@@ -221,14 +225,17 @@ def analyze(text: str) -> dict:
             continue
         masked = e["re"].sub(lambda m: " " * len(m.group(0)), masked)
         found[e["phrase"]] = (e, len(ms))
+    # mức 1 chỉ tính khi lặp từ 2 lần, hoặc khi dồn từ 3 cụm mức 1 khác nhau trở lên trong bài (dồn cụm khuôn mẫu)
+    lv1_cluster = sum(1 for e, n in found.values() if e["level"] == 1) >= 3
     for phrase, (e, n) in found.items():
         lv = e["level"]
         if lv == 1:
-            if n < 2:
+            if n < 2 and not lv1_cluster:
                 continue
-            pts = n * L.POINTS[1]
+            pts = n * L.POINTS[1] * (2 if lv1_cluster else 1)
         else:
             pts = n * L.POINTS[lv]
+        pts *= mode["nhom"].get(e["cat"], 1.0)
         points += pts
         hits.append({"loai": "cụm", "muc": lv, "nhom": e["cat"], "noi_dung": phrase, "so_lan": n,
                      "goi_y": e.get("hint") or L.GOI_Y.get(e["cat"], "")})
@@ -287,7 +294,7 @@ def analyze(text: str) -> dict:
         mean = sum(lens) / len(lens)
         sd = (sum((x - mean) ** 2 for x in lens) / len(lens)) ** 0.5
         cv = sd / mean if mean else 0.0
-        rhythm = max(0.0, 0.5 - cv) * 40  # điểm trên 100 từ: câu càng đều nhịp càng cao
+        rhythm = max(0.0, 0.5 - cv) * 40 * mode["nhip"]  # điểm trên 100 từ: câu càng đều nhịp càng cao
         if rhythm >= 2:
             hits.append({"loai": "nhịp", "muc": 2, "nhom": "nhịp câu đều",
                          "noi_dung": f"độ dài câu ít biến thiên (hệ số {cv:.2f}; văn người thường từ 0,45 trở lên)",
@@ -345,5 +352,8 @@ def analyze(text: str) -> dict:
     density = max(0.0, points / words * 100 + rhythm - human)  # điểm trọng số trên 100 từ
     score = round(100 * (1 - math.exp(-density / 40)))  # bão hoà dần, không chạm trần 100 quá sớm
     hits.sort(key=lambda h: (-h["muc"], -h["so_lan"]))
-    return {"words": words, "score": score, "points": points, "nhip": round(rhythm, 1),
+    points = round(points, 1)
+    if points == int(points):
+        points = int(points)
+    return {"words": words, "score": score, "points": points, "register": register, "nhip": round(rhythm, 1),
             "cv": None if cv is None else round(cv, 2), "diem_nguoi": round(human, 1), "hits": hits}

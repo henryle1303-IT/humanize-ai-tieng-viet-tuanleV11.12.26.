@@ -30,7 +30,7 @@ def facts(text):
         words = sent.split()
         for w in words[1:]:
             w = w.strip(".,;:!?()\"“”")
-            if _CAP.fullmatch(w) and "⟦" not in w:
+            if w[:1].isupper() and _CAP.fullmatch(w) and "⟦" not in w:
                 names[w.lower()] += 1
     f["tên riêng"] = names
     f["phủ định"] = Counter(m.group(1).lower() for m in _NEG.finditer(prot))
