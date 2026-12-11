@@ -21,7 +21,7 @@ Skill (thư mục skill/):
 
 Chế độ học thuật: python -m humanize_viet bai.txt --register hoc-thuat
 
-Từ điển cụm AI: humanize_viet/lexicon.py (282 cụm, 13 nhóm, 4 mức trọng số, 22 mẫu cấu trúc, nhóm tính từ).
+Từ điển cụm AI: humanize_viet/lexicon.py (419 cụm, 13 nhóm, 4 mức trọng số, 28 mẫu cấu trúc, nhóm tính từ).
 Thêm cụm: thêm dòng "mức|cụm" (thêm "|d" nếu xoá được khi đứng đầu câu), rồi tạo lại skill/tu-khoa.md.
 
 Tự học:

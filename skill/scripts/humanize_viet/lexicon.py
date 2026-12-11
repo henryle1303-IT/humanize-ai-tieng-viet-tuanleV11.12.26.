@@ -224,7 +224,7 @@ TEXT = """
 3|Chiếc cầu nối
 3|Kim chỉ nam cho
 3|Là minh chứng rõ nét
-3|Đánh dấu một bước ngoặt
+3|Đánh dấu [một] bước ngoặt
 2|Một bước tiến lớn
 3|Mở ra những cơ hội vô tận
 3|Tiềm năng vô hạn
@@ -327,6 +327,152 @@ TEXT = """
 2|Được coi là
 3|Hiện diện như một
 2|Một cách nào đó
+# câu dẫn kiểu chatbot
+3|Bạn đã bao giờ tự hỏi
+3|Bạn đã đến đúng nơi
+3|Hãy bắt đầu ngay hôm nay
+3|Hãy luôn ghi nhớ rằng
+3|Hãy luôn nhớ rằng
+3|Hãy thử nghĩ xem
+2|Hãy suy ngẫm
+2|Hãy chắc chắn rằng bạn
+3|Cảm ơn bạn đã góp ý
+3|Bạn có muốn tôi
+3|Hãy đọc lại câu đó một lần nữa
+3|Hãy cùng khám phá
+4|Với tư cách là một mô hình AI
+3|Giới hạn kiến thức
+2|Trong bài viết này
+3|Trong bài này mình sẽ
+3|Bài viết này được chia thành ba phần
+2|Bảng dưới đây cho thấy
+2|Bảng dưới đây so sánh
+2|Phần này được tổ chức theo
+2|Phần này được tổng hợp từ
+# mở đầu sáo
+4|Trong thời đại số ngày nay|d
+4|Trong bối cảnh không ngừng phát triển|d
+3|Kỷ nguyên mới
+3|Giữa một thế giới vội vã
+3|Đây là lý do tại sao
+3|Đây mới chỉ là khởi đầu
+3|Thời gian sẽ trả lời
+3|Tương lai nằm trong tay chúng ta
+3|Tương lai thuộc về
+3|Tương lai tươi sáng
+3|Tương lai đầy hứa hẹn
+3|Không bao giờ là quá muộn
+3|Hành trình phía trước còn dài
+# cường điệu
+4|Chìa khóa của mọi thành công
+3|Đó chính là chìa khóa
+3|Tiềm năng to lớn
+3|Tác động có ý nghĩa
+3|Bài học quý báu
+2|Lòng biết ơn sâu sắc
+3|Vùng đất trù phú
+3|Vị trí đắc địa
+4|Lựa chọn hoàn hảo cho mọi nhu cầu
+3|Sự lựa chọn hoàn hảo
+3|Một kiệt tác thực sự
+2|Trải nghiệm tuyệt vời
+2|Kết quả ấn tượng
+3|Tự hào sở hữu
+3|Cam kết mang đến
+3|Nằm giữa lòng
+3|Chạm tới cốt lõi
+3|Làm nên sự khác biệt
+3|Mang lại nhiều giá trị tinh thần
+3|Đứng như một biểu tượng của
+3|Mang trong mình
+3|Siêu năng lực
+3|Làm mưa làm gió
+3|Xứng đáng từng đồng
+2|Để lại dấu ấn
+3|Bước ngoặt lịch sử
+2|Thay đổi mọi thứ
+3|Điều này thay đổi tất cả
+3|Điều đó nói lên tất cả
+3|Điều đó thật đáng suy ngẫm
+3|Sự thật tàn khốc
+3|Điều điên rồ nhất là
+3|Vừa là cơ hội vừa là thách thức
+3|Thách thức và triển vọng
+2|Giải thưởng và ghi nhận
+3|Được công nhận rộng rãi
+3|Được đông đảo người dùng tin dùng
+3|Được nhiều báo chí đưa tin
+# sáo kinh doanh và truyền thông
+4|Dữ liệu là dầu mỏ mới
+3|Con số biết nói
+3|Con số không biết nói dối
+2|Số liệu nói lên
+3|Kết quả tự nói lên tất cả
+3|Dữ liệu lên tiếng
+# sáo mượn uy tín
+2|Nhiều chuyên gia
+3|Nhiều nghiên cứu chỉ ra
+2|Nhiều ý kiến cho rằng
+3|Giới quan sát
+3|Giới phân tích
+2|Một nghiên cứu khác cho thấy
+# báo cáo khoa học
+2|Cần nghiên cứu thêm
+2|Cần có thêm nghiên cứu
+2|Cần thêm nghiên cứu
+2|Cần được nghiên cứu thêm
+2|Chưa có nhiều thông tin
+2|Chưa được công bố rộng rãi
+2|Dựa trên thông tin hiện có
+2|Thông tin cụ thể còn hạn chế
+2|Tính đến thời điểm
+2|Có mối liên hệ mật thiết
+2|Có mối liên hệ với
+3|Tùy thuộc vào nhiều yếu tố
+3|Có ưu và nhược điểm riêng
+3|Đều có ưu và nhược điểm
+3|Cả hai đều có giá trị riêng
+2|Phản ánh xu hướng
+2|Kết quả mang lại
+# kết luận lặp
+2|Suy cho cùng
+2|Xét cho cùng
+2|Về bản chất
+3|Như chúng ta có thể thấy
+3|Như vậy có thể thấy
+2|Như đã trình bày ở trên
+2|Phải thừa nhận rằng
+4|Không thể phủ nhận thực tế rằng
+2|Điều quan trọng là
+2|Điều đáng nói là
+2|Cần lưu ý rằng
+2|Cần nói rõ là
+3|Điều này cho thấy tầm quan trọng của
+2|Điều này quan trọng
+2|Điều mình muốn nói là
+2|Mình chỉ muốn nói
+2|Nói thẳng ra
+2|Nói cho thật
+2|Khi nói đến
+# từ nối máy móc
+1|Nói cách khác
+1|Trong khi đó
+1|Trên thực tế
+1|Trong thời gian vừa qua
+1|Điều này có nghĩa là
+# hành chính chung chung
+2|Nỗ lực không ngừng
+2|Không ngừng thay đổi
+2|Phát triển mạnh mẽ
+2|Tăng cường mạnh mẽ
+2|Nâng cao toàn diện
+3|Gia tăng tính hữu hiệu
+2|Cung cấp sự hỗ trợ
+2|Bất chấp những khó khăn
+2|Tạo tiền đề cho
+2|Góp phần thúc đẩy
+2|Đưa ra quyết định
+2|Chúng ta cần chủ động
 """
 
 # Mẫu cấu trúc (nhóm 8): (regex, nhãn, điểm mỗi lần gặp)
@@ -351,6 +497,12 @@ STRUCT = [
     (r"(?:qua đó|nhằm mục đích)[^\n.]{0,40}(?:khẳng định|nhấn mạnh|đề cao|góp phần)", "Qua đó ... khẳng định/nhấn mạnh/góp phần", 3),
     (r"(?:dù|mặc dù) (?:đối mặt|gặp) (?:một số |nhiều )?thách thức[^.!?]{0,100}?(?:vẫn|tiếp tục)", "Dù đối mặt thách thức ... vẫn ...", 3),
     (r"\bcủa [^\W\d_]+(?: [^\W\d_]+)? của\b", "chuỗi 'của ... của' (lặp sở hữu)", 1),
+    (r"không phải (?:là )?[^.!?\n,]{1,50}?,? mà (?:là|chính là)", "Không phải ... mà là ...", 2),
+    (r"không có [^.!?\n,]{1,40}, chỉ có", "Không có A, chỉ có B", 3),
+    (r"không [^.!?\n,]{1,30}, không [^.!?\n,]{1,30}, chỉ có", "Không ..., không ..., chỉ có ...", 3),
+    (r"đừng [^.!?\n,]{1,40}, hãy", "Đừng A, hãy B", 2),
+    (r"tưởng chừng[^.!?\n]{1,60}?nhưng thực chất", "Tưởng chừng ... nhưng thực chất ...", 3),
+    (r"điều khiến [^.!?\n]{1,30}? nhất là", "Điều khiến ... nhất là ...", 2),
     (r"cuối cùng nhưng không kém phần quan trọng", "Last but not least (dịch sát)", 3),
     (r"vừa mang tính\b[^.!?\n]{1,60}?,?\s*vừa đảm bảo", "Vừa mang tính ... vừa đảm bảo ...", 3),
 ]

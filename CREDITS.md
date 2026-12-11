@@ -7,3 +7,9 @@ Một số cụm và mẫu cấu trúc trong humanize_viet/lexicon.py được c
 - chehdung94/ai-writing-patterns, giấy phép Apache-2.0. references/ai-patterns-catalog.md.
 - kkhanh-kas/humanizer-VietAcademic, giấy phép MIT. Bộ 41 mẫu của văn học thuật.
 - anhnx000/viet-nhu-nguoi, giấy phép MIT, giữ liên kết ghi công.
+- longhang2004/vietnamese-humanizer, giấy phép MIT. patterns/humanizer.yml.
+- andyluu98/vn-humanize, giấy phép MIT. references/cac-mau-dau-vet-ai.md, scripts/quet-dau-vet.py.
+- elderblack/humanizer-vietnam, giấy phép MIT.
+- haunguyendev/humanizer-vi, giấy phép MIT.
+- trhlow/human-docs, giấy phép MIT. skills/humanize-writing.
+- finolabs/vietnamizer, giấy phép MIT.
