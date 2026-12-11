@@ -23,3 +23,11 @@ Chế độ học thuật: python -m humanize_viet bai.txt --register hoc-thuat
 
 Từ điển cụm AI: humanize_viet/lexicon.py (173 cụm, 8 nhóm, 4 mức trọng số, 14 mẫu cấu trúc, nhóm tính từ).
 Thêm cụm: thêm dòng "mức|cụm" (thêm "|d" nếu xoá được khi đứng đầu câu), rồi tạo lại skill/tu-khoa.md.
+
+Tự học:
+  python -m humanize_viet --learn ai1.txt ai2.txt ai3.txt --baseline nguoi1.txt   # thêm cụm AI mới
+  python -m humanize_viet --list-learned                                         # xem cụm đã học
+  python -m humanize_viet --forget "cụm học nhầm"                                # loại bỏ
+  python -m humanize_viet bai.txt --auto-learn                                   # điểm >= 60 thì học luôn
+  python -m humanize_viet --export-md skill/tu-khoa.md                           # tạo lại tu-khoa.md
+Cụm học được lưu ở humanize_viet/learned.json (đổi bằng biến môi trường HUMANIZE_VIET_LEARNED).

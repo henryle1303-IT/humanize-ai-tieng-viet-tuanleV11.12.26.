@@ -236,8 +236,48 @@ LEVEL_NAME = {4: "mức 4 (ưu tiên loại bỏ)", 3: "mức 3 (ưu tiên viế
               2: "mức 2 (kiểm tra ngữ cảnh)", 1: "mức 1 (kiểm tra tần suất)"}
 
 
+import json, os
+
+LEARNED_PATH = os.environ.get(
+    "HUMANIZE_VIET_LEARNED", os.path.join(os.path.dirname(os.path.abspath(__file__)), "learned.json"))
+LEARN_CAT = "học tự động"
+GOI_Y[LEARN_CAT] = "Cụm do công cụ học từ văn bản AI. Xem lại: nếu là thuật ngữ đúng thì dùng --forget để loại."
+
+
+def load_learned():
+    try:
+        with open(LEARNED_PATH, encoding="utf-8") as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        d = {}
+    d.setdefault("phrases", {})
+    d.setdefault("ignore", [])
+    return d
+
+
+def save_learned(d):
+    with open(LEARNED_PATH, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def learned_level(docs):
+    """Số văn bản AI chứa cụm -> mức: >=2 mức 1, >=5 mức 2, >=10 mức 3."""
+    return 3 if docs >= 10 else 2 if docs >= 5 else 1 if docs >= 2 else 0
+
+
 def entries():
-    """Trả về danh sách dict: cat, level, phrase, delete."""
+    """Trả về danh sách dict: cat, level, phrase, delete (gồm cả cụm đã học)."""
+    out = _static_entries()
+    d = load_learned()
+    have = {e["phrase"].lower() for e in out}
+    for ph, info in d["phrases"].items():
+        lv = learned_level(info.get("docs", 0))
+        if lv and ph.lower() not in have and ph not in d["ignore"]:
+            out.append({"cat": LEARN_CAT, "level": lv, "phrase": ph, "delete": False})
+    return out
+
+
+def _static_entries():
     out, cat = [], ""
     for line in TEXT.strip().splitlines():
         line = line.strip()
@@ -250,3 +290,28 @@ def entries():
         out.append({"cat": cat, "level": int(parts[0]), "phrase": parts[1].strip(),
                     "delete": len(parts) > 2 and parts[2].strip() == "d"})
     return out
+
+
+def export_md(path):
+    from collections import OrderedDict
+    cats = OrderedDict()
+    for e in entries():
+        cats.setdefault(e["cat"], {}).setdefault(e["level"], []).append(
+            e["phrase"] + (" [tự xoá đầu câu]" if e["delete"] else ""))
+    out = ["Từ khoá và cụm AI (sinh từ humanize_viet/lexicon.py và learned.json, đừng sửa tay file này)", "",
+           "Trọng số: mức 4 = ưu tiên loại bỏ (10 điểm). Mức 3 = ưu tiên viết lại (7). Mức 2 = kiểm tra ngữ cảnh (4). "
+           "Mức 1 = kiểm tra tần suất (chỉ tính khi lặp từ 2 lần).",
+           "Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đúng trong văn bản chuyên môn. "
+           "Bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật, nguyên văn.", ""]
+    for c, lv in cats.items():
+        out.append(f"== {c} ==\nGợi ý: {GOI_Y.get(c, '')}")
+        for k in (4, 3, 2, 1):
+            if k in lv:
+                out.append(f"  Mức {k}: " + "; ".join(lv[k]))
+        out.append("")
+    out.append("== mẫu cấu trúc câu (nhận bằng regex) ==")
+    out += ["  " + l for _, l, _ in STRUCT]
+    out += ["", "== tính từ, danh từ trừu tượng (chỉ báo khi mật độ >3 từ trên 100 từ) =="]
+    out += [f"  {g}: " + ", ".join(ws) for g, ws in ADJ.items()]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")

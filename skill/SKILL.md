@@ -25,3 +25,10 @@ Chỉ văn bản thường, không Markdown nếu người dùng không yêu c�
 
 ## Giới hạn
 Điểm chỉ đo dấu hiệu bề mặt. Không cam kết qua được máy dò AI và không kết luận ai viết bài. Người học nhờ viết hộ bài nộp thì hỏi họ kể ý của mình trước.
+
+## Tự cập nhật từ điển
+- Khi người dùng đưa nhiều văn bản AI (từ 2 trở lên) và muốn bổ sung từ điển: `python -m humanize_viet --learn a.txt b.txt c.txt --baseline nguoi1.txt nguoi2.txt`. Cụm lặp trong ít nhất 2 văn bản AI và không phổ biến ở văn người viết sẽ được thêm.
+- Cụm học được tự lên mức theo số văn bản chứa nó: từ 2 là mức 1, từ 5 là mức 2, từ 10 là mức 3. Cụm học tự động chỉ báo lỗi, không bao giờ tự xoá.
+- Xem lại: `--list-learned`. Cụm học nhầm (thuật ngữ đúng): `--forget "cụm"`, cụm đó không bị học lại.
+- Chạy thường với `--auto-learn`: văn bản điểm từ 60 trở lên được học luôn. Chỉ bật khi chắc đó là văn bản AI.
+- Sau khi học, tạo lại tu-khoa.md: `--export-md skill/tu-khoa.md`.

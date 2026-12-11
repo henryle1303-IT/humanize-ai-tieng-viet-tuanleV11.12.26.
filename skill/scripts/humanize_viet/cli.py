@@ -1,6 +1,7 @@
 import argparse, json, sys
 from .core import humanize, analyze
-from .lexicon import LEVEL_NAME
+from .lexicon import LEVEL_NAME, load_learned, learned_level, export_md
+from . import learn as learnmod
 
 
 def report(r):
@@ -23,13 +24,44 @@ def main(argv=None):
     ap.add_argument("--register", choices=["chung", "hoc-thuat"], default="chung", help="Thể loại")
     ap.add_argument("--check", action="store_true", help="Chỉ chấm điểm và liệt kê lỗi, không sửa")
     ap.add_argument("--json", action="store_true", help="Với --check: in JSON")
+    ap.add_argument("--learn", nargs="+", metavar="FILE", help="Học cụm AI mới từ các file văn bản AI (nên >= 2 file)")
+    ap.add_argument("--baseline", nargs="+", metavar="FILE", help="Với --learn: các file văn người viết để loại cụm phổ biến")
+    ap.add_argument("--min-docs", type=int, default=2, help="Với --learn: cụm phải có trong ít nhất N file (mặc định 2)")
+    ap.add_argument("--auto-learn", action="store_true", help="Khi chạy thường: nếu điểm >= 60 thì học luôn từ văn bản này")
+    ap.add_argument("--list-learned", action="store_true", help="Liệt kê cụm đã học")
+    ap.add_argument("--forget", metavar="CỤM", help="Xoá một cụm học nhầm và không học lại")
+    ap.add_argument("--export-md", metavar="FILE", help="Tạo lại file tu-khoa.md từ từ điển hiện tại")
     a = ap.parse_args(argv)
+    if a.learn:
+        read = lambda fs: [open(f, encoding="utf-8").read() for f in fs]
+        added, total = learnmod.learn(read(a.learn), read(a.baseline or []), a.min_docs)
+        print(f"Học thêm {len(added)} cụm mới (tổng đã học: {total}).")
+        for g in added[:50]:
+            print("  +", g)
+        return 0
+    if a.list_learned:
+        d = load_learned()
+        for ph, info in sorted(d["phrases"].items(), key=lambda kv: -kv[1].get("docs", 0)):
+            print(f"mức {learned_level(info.get('docs', 0))} | {info.get('docs', 0)} văn bản | {ph}")
+        return 0
+    if a.forget:
+        learnmod.forget(a.forget)
+        print(f"Đã loại: {a.forget}")
+        return 0
+    if a.export_md:
+        export_md(a.export_md)
+        print(f"Đã ghi {a.export_md}")
+        return 0
     text = open(a.file, encoding="utf-8").read() if a.file else sys.stdin.read()
     if a.check:
         r = analyze(text)
         print(json.dumps(r, ensure_ascii=False, indent=2)) if a.json else report(r)
         return 0
-    before, out = analyze(text), humanize(text, a.register)
+    before = analyze(text)
+    if a.auto_learn and before["score"] >= 60:
+        learnmod.learn([text], min_docs=1)
+        print("[đã học thêm từ văn bản này; kiểm tra bằng --list-learned]", file=sys.stderr)
+    out = humanize(text, a.register)
     after = analyze(out)
     if a.out:
         open(a.out, "w", encoding="utf-8").write(out + "\n")

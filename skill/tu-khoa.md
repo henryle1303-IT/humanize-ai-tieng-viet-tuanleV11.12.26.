@@ -1,4 +1,4 @@
-Từ khoá và cụm AI (sinh từ humanize_viet/lexicon.py, đừng sửa tay file này)
+Từ khoá và cụm AI (sinh từ humanize_viet/lexicon.py và learned.json, đừng sửa tay file này)
 
 Trọng số: mức 4 = ưu tiên loại bỏ (10 điểm). Mức 3 = ưu tiên viết lại (7). Mức 2 = kiểm tra ngữ cảnh (4). Mức 1 = kiểm tra tần suất (chỉ tính khi lặp từ 2 lần).
 Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đúng trong văn bản chuyên môn. Bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật, nguyên văn.

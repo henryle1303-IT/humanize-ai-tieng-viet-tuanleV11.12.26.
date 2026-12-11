@@ -69,3 +69,22 @@ def test_structure_patterns():
 def test_level1_counts_when_repeated():
     r = analyze("Ngoài ra, A tăng. Ngoài ra, B giảm. Ngoài ra, C đổi.")
     assert any(h["noi_dung"] == "Ngoài ra" and h["so_lan"] == 3 for h in r["hits"])
+
+
+def test_learn_and_forget(tmp_path, monkeypatch):
+    import humanize_viet.lexicon as lx
+    from humanize_viet import learn as lm
+    from humanize_viet import core
+    monkeypatch.setattr(lx, "LEARNED_PATH", str(tmp_path / "learned.json"))
+    ai = ["Chúng ta cùng kiến tạo hệ sinh thái giáo dục. Giải pháp mở ra không gian học tập sáng tạo.",
+          "Nhà trường xây dựng không gian học tập sáng tạo cho mọi người. Học viên tăng 20%.",
+          "Công ty cần không gian học tập sáng tạo. Doanh thu quý 3 là 5 tỷ."]
+    human = ["Hôm nay mình đi chợ mua rau. Trời mưa nên về sớm.", "Báo cáo quý 3 đã nộp cho phòng kế toán."]
+    added, total = lm.learn(ai, human, min_docs=3)
+    assert "không gian học tập sáng tạo" in added
+    r = core.analyze("Cần không gian học tập sáng tạo. Họ cũng muốn không gian học tập sáng tạo.")
+    assert any(h["nhom"] == "học tự động" for h in r["hits"])  # học từ 3 văn bản = mức 1, lặp 2 lần nên tính
+    lm.forget(added[0])
+    assert added[0] not in lx.load_learned()["phrases"]
+    assert added[0] in lx.load_learned()["ignore"]
+    core.reload()

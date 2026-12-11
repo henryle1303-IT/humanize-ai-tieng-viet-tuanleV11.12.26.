@@ -39,16 +39,25 @@ def _phrase_re(phrase):
     return re.compile(r"(?<!\w)" + body + r"(?!\w)", F)
 
 
-_ENTRIES = []
-for e in L.entries():
-    e["re"] = _phrase_re(e["phrase"])
-    _ENTRIES.append(e)
-_BY_LEN = sorted(_ENTRIES, key=lambda e: -len(e["phrase"]))
-_STRUCT = [(re.compile(p, F), label, w) for p, label, w in L.STRUCT]
-_LEAD = [
-    re.compile(r"(^|[.!?]\s+|\n)" + _phrase_re(e["phrase"]).pattern + r"\s*,?\s*", F)
-    for e in _ENTRIES if e["delete"] and "..." not in e["phrase"]
-]
+_ENTRIES, _BY_LEN, _STRUCT, _LEAD = [], [], [], []
+
+
+def reload():
+    """Dựng lại từ điển (sau khi học thêm cụm mới)."""
+    global _ENTRIES, _BY_LEN, _STRUCT, _LEAD
+    _ENTRIES = []
+    for e in L.entries():
+        e["re"] = _phrase_re(e["phrase"])
+        _ENTRIES.append(e)
+    _BY_LEN = sorted(_ENTRIES, key=lambda e: -len(e["phrase"]))
+    _STRUCT = [(re.compile(p, F), label, w) for p, label, w in L.STRUCT]
+    _LEAD = [
+        re.compile(r"(^|[.!?]\s+|\n)" + _phrase_re(e["phrase"]).pattern + r"\s*,?\s*", F)
+        for e in _ENTRIES if e["delete"] and "..." not in e["phrase"]
+    ]
+
+
+reload()
 
 
 def _tidy(text: str) -> str:
