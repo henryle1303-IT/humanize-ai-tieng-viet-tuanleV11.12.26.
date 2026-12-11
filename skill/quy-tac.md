@@ -53,3 +53,11 @@ Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
 - Đặt một câu ngắn sau câu dài chứa nhiều ý để chốt ý chính. Không tách ở chỗ làm câu sau mất chủ ngữ.
 - Công cụ tự tách câu dài (từ 20 từ) ở "nhưng, tuy nhiên, do đó, vì vậy" khi hệ số biến thiên dưới 0,45. Chỉ tách, không gộp. Việc gộp câu cụt và đặt câu ngắn chốt ý do người sửa quyết định.
 - Tín hiệu người được trừ điểm nhẹ: trợ từ cuối câu (nhé, đấy, cơ, nhỉ), từ nối khẩu ngữ (thật ra, cơ mà, thế là). Chỉ giữ nếu bản gốc có, không thêm vào văn trang trọng.
+
+## J. Nguyên tắc bổ sung (tóm ý từ các skill cộng đồng, xem CREDITS.md)
+- Sửa câu hỏng, không dựng lại bài. Giữ tiêu đề, cách chia đoạn, danh sách hay đoạn văn, câu ngắn hay dài như người viết đã chọn. Chỉ đổi nơi có lỗi.
+- Câu sau nắm tay câu trước: lặp từ khoá của câu trước thay vì thêm từ nối. Hai ý có quan hệ nhân quả thì viết thành một câu với "vì", "nên", "tức là".
+- Một thứ một tên. Khái niệm đã gọi là "hệ thống đặt hàng" thì đừng đổi thành "nền tảng", "giải pháp" cho đỡ lặp. Người đọc tưởng là thứ khác.
+- Bỏ nhãn mở câu kiểu "Lưu ý:", "Kết quả:", "Tóm lại:" khi câu đứng được một mình, và tiêu đề cụt không mang thông tin.
+- Dùng chữ người ta vẫn nói ngoài đời. Thuật ngữ dịch ra nghe lạ thì giữ nguyên tiếng gốc.
+- Khi người dùng chê một câu cụ thể: đưa cặp "câu cũ, câu sửa" để họ duyệt, duyệt rồi mới thêm vào vi-du.md. Không tự thêm luật mới.

@@ -634,10 +634,21 @@ def _ext():
         return [], []
 
 
+REPO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lexicon_repo.txt")
+
+
+def _repo():
+    try:
+        with open(REPO_PATH, encoding="utf-8") as f:
+            return _parse(f.read())[0]
+    except OSError:
+        return []
+
+
 def _static_entries():
     base, _ = _parse(TEXT)
     ext, _ = _ext()
-    return base + ext
+    return base + ext + _repo()
 
 
 _EXT_FREQ = _ext()[1]

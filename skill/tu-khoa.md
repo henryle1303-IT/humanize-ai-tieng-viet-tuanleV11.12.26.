@@ -125,6 +125,10 @@ Gợi ý: Vào thẳng đối tượng, thời điểm hoặc vấn đề.
 Gợi ý: Thay ẩn dụ dài bằng giai đoạn, việc đã làm hoặc mốc thời gian cụ thể.
   Mức 3: Đường dài mới biết sức bền; Mỗi chặng dừng đều có ý nghĩa; Đã đến lúc mở một lối đi riêng; Mỗi bước chân đều để lại dấu ấn; Tiếp nối hành trình chưa viết hết; Điều đáng quý là ta vẫn bước tiếp; Chặng đường phía trước vẫn còn dài; Con đường ấy được lát bằng niềm tin; Không ai đi hết con đường thay mình; Đi qua những khúc quanh của cuộc đời; Cùng nhau đi qua những mùa thử thách; Vượt qua những con dốc của cuộc sống; Hành trình ấy chưa bao giờ bằng phẳng; Những dấu chân trên con đường đã chọn; Một hành trình bắt đầu từ sự dấn thân; Hãy bước tiếp dù phía trước chưa rõ lối; Đường đến thành công luôn có những ngã rẽ; Chúng ta đã đi qua một đoạn đường đáng nhớ; Những bước chân nhỏ làm nên chặng đường lớn; Đừng để một khúc quanh quyết định cả hành trình
 
+== dấu hiệu AI bổ sung (repo cộng đồng) ==
+Gợi ý: Viết lại bằng điều cụ thể: nêu việc, số liệu, tên riêng. Bỏ cụm sáo hoặc đổi sang cách nói thường.
+  Mức 3: Sức sống bền bỉ; Tấm thảm dệt nên; Bức tranh đa sắc; Đột phá vượt bậc; Một cách mượt mà; Tích hợp mượt mà; Từ góc độ tổng thể; Khai phá tiềm năng; Mở ra chân trời mới; Hãy cùng đi sâu vào; Toàn cảnh bức tranh; Giải phóng sức mạnh; Nâng tầm trải nghiệm; Không ngừng biến đổi; Tối ưu hóa toàn diện; Điểm nhấn đáng chú ý; Minh chứng rõ nét cho; Giữ vai trò then chốt; Phát triển như vũ bão; Giải mã những phức tạp; Có thể thấy rõ ràng rằng; Điều không thể phủ nhận là; Tạo nên một cuộc cách mạng; Chuyến hành trình đáng nhớ; Giữa bối cảnh đầy biến động; Người bạn đồng hành đắc lực; Bước ngoặt mang tính lịch sử; Hành trình khám phá bản thân; Chỉ thời gian mới có thể trả lời
+
 == mẫu cấu trúc câu (nhận bằng regex) ==
   Không chỉ ... mà còn ...
   Không đơn thuần là ... mà còn là ...

@@ -1,0 +1,71 @@
+# Sinh bởi tools/import_repos.py từ repo cộng đồng (xem CREDITS.md). Định dạng: mức|cụm|cờ|gợi ý.
+
+@dấu hiệu AI bổ sung (repo cộng đồng)|Viết lại bằng điều cụ thể: nêu việc, số liệu, tên riêng. Bỏ cụm sáo hoặc đổi sang cách nói thường.
+# dấu hiệu AI bổ sung (repo cộng đồng)
+3|Sức sống bền bỉ||
+3|Tấm thảm dệt nên||
+3|Bức tranh đa sắc||
+3|Đột phá vượt bậc||
+3|Một cách mượt mà||
+3|Tích hợp mượt mà||
+3|Từ góc độ tổng thể||
+3|Khai phá tiềm năng||
+3|Mở ra chân trời mới||
+3|Hãy cùng đi sâu vào||
+3|Toàn cảnh bức tranh||
+3|Giải phóng sức mạnh||
+3|Nâng tầm trải nghiệm||
+3|Không ngừng biến đổi||
+3|Tối ưu hóa toàn diện||
+3|Điểm nhấn đáng chú ý||
+3|Minh chứng rõ nét cho||
+3|Giữ vai trò then chốt||
+3|Phát triển như vũ bão||
+3|Giải mã những phức tạp||
+3|Có thể thấy rõ ràng rằng||
+3|Điều không thể phủ nhận là||
+3|Tạo nên một cuộc cách mạng||
+3|Chuyến hành trình đáng nhớ||
+3|Giữa bối cảnh đầy biến động||
+3|Người bạn đồng hành đắc lực||
+3|Bước ngoặt mang tính lịch sử||
+3|Hành trình khám phá bản thân||
+3|Chỉ thời gian mới có thể trả lời||
+2|Từ đó tạo ra||
+2|Từ góc độ của||
+2|Về mặt bản chất||
+2|Nhằm mục đích để||
+2|Việc sử dụng của||
+2|Với mục đích nhằm||
+2|Tương lai hứa hẹn||
+2|Chúng ta hãy cùng||
+2|Tạo ra tiếng vang||
+2|Thay đổi cuộc chơi||
+2|Cộng hưởng sâu sắc||
+2|Tiến hành thực hiện||
+2|Trong trường hợp mà||
+2|Góp phần quan trọng||
+2|Trên cùng một trang||
+2|Đóng vai trò như một||
+2|Một số lượng lớn các||
+2|Ở thời điểm hiện tại||
+2|Không chỉ dừng lại ở||
+2|Cùng khám phá sâu hơn||
+2|Sự thực hiện của việc||
+2|Đem lại sự cải thiện cho||
+2|Thực hiện việc phân tích||
+2|Được thiết kế để mang lại||
+2|Có khả năng thực hiện việc||
+2|Được xem là một trong những||
+2|Mang lại sự cải thiện đáng kể||
+2|Cung cấp thông tin chi tiết về||
+1|Qua đó giúp||
+1|Đào sâu vào||
+1|Ở cuối ngày||
+1|Tái định hình||
+1|Đầy biến động||
+1|Trong thời đại||
+1|Trong thế giới||
+1|Đừng quên rằng||
+1|Thực hiện việc||
+1|Trong kỷ nguyên||

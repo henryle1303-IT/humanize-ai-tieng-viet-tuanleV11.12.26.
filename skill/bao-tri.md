@@ -8,3 +8,4 @@ Bảo trì từ điển (chỉ đọc khi người dùng muốn cập nhật t�
 - Đồng bộ bản sao trong skill và sinh lại tu-khoa.md: `python tools/sync_skill.py` (chạy ở thư mục gốc dự án).
 - Đo trên kho văn bản có nhãn: `python tools/eval_corpus.py thư_mục_AI thư_mục_người`.
 - Nhập từ Excel: `python tools/import_xlsx.py file1.xlsx file2.xlsx --human thư_mục_người`.
+- Nhập cụm từ repo cộng đồng đã clone: `python tools/import_repos.py thư_mục_chứa_repo --human thư_mục_người` (ghi humanize_viet/lexicon_repo.txt).

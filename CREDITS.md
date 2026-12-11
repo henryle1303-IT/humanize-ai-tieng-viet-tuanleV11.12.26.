@@ -17,3 +17,8 @@ Một số cụm và mẫu cấu trúc trong humanize_viet/lexicon.py được c
 Ý tưởng đo nhịp câu, trợ từ cuối câu và từ nối khẩu ngữ lấy từ scripts/vi_scan.py của cuongducle/viet-humanize (MIT); ngưỡng và trọng số do dự án này tự đặt sau khi đo.
 
 Từ điển bổ sung do người dùng cung cấp dưới dạng 3 file Excel (tu_dien_2000_cum_tu_AI_tieng_viet.xlsx: 2.000 mục về phát biểu và văn nói, nhóm 46-70; tu_dien_van_phong_AI_bo_sung.xlsx: 1.000 mục, 20 nhóm; tu_dien_1000_cum_tu_AI_tieng_viet.xlsx: 1.000 mục kèm cách thay thế). Đã nhập qua tools/import_xlsx.py với các bước bỏ trùng, hạ mức nhóm chưa hiệu chỉnh và nhóm chuyên ngành, loại cụm xuất hiện trong văn người viết.
+
+Repo cộng đồng nhập thêm (chỉ đọc như dữ liệu, không chạy mã), qua tools/import_repos.py:
+- huuan26/vn-avoid-ai-writing (MIT): các mảng cụm dấu hiệu AI trong detector/patterns-vi.js.
+- torintran/thoi-hon-van (MIT): cụm trong các quy tắc ai_vocab, ai_cadence, chatbot_leftover, translationese.
+Chỉ tóm ý nguyên tắc, không chép nội dung, từ: AnhTuan2111/vina-me (MIT), HoangDuong-FinX/viet-voice (MIT), sandevastated/viet-tu-nhien (MIT). Các nguyên tắc này nằm ở mục J trong skill/quy-tac.md.
