@@ -611,15 +611,24 @@ if _EXT_FREQ:
     ADJ["từ đơn theo dõi tần suất"] = _EXT_FREQ
 
 
-def export_md(path):
+def lookup(q):
+    """Tìm cụm trong từ điển (không phân biệt hoa thường, khớp một phần)."""
+    q = " ".join(q.lower().split())
+    return [e for e in entries() if q in e["phrase"].lower() or e["phrase"].lower() in q]
+
+
+def export_md(path, min_level=1):
     from collections import OrderedDict
     cats = OrderedDict()
     for e in entries():
+        if e["level"] < min_level:
+            continue
         cats.setdefault(e["cat"], {}).setdefault(e["level"], []).append(
             e["phrase"] + (" [tự xoá đầu câu]" if e["delete"] else ""))
     out = ["Từ khoá và cụm AI (sinh từ humanize_viet/lexicon.py và learned.json, đừng sửa tay file này)", "",
            "Trọng số: mức 4 = ưu tiên loại bỏ (10 điểm). Mức 3 = ưu tiên viết lại (7). Mức 2 = kiểm tra ngữ cảnh (4). "
            "Mức 1 = kiểm tra tần suất (chỉ tính khi lặp từ 2 lần).",
+           (f"Chỉ liệt kê cụm từ mức {min_level} trở lên. Cụm mức thấp hơn: tra bằng `--lookup`. " if min_level > 1 else "") +
            "Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đúng trong văn bản chuyên môn. "
            "Bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật, nguyên văn.", ""]
     for c, lv in cats.items():

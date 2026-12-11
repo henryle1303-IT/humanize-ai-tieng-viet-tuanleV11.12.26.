@@ -1,6 +1,6 @@
 import argparse, json, sys
 from .core import humanize, analyze
-from .lexicon import LEVEL_NAME, load_learned, learned_level, export_md
+from .lexicon import LEVEL_NAME, load_learned, learned_level, export_md, lookup, GOI_Y
 from . import learn as learnmod
 
 
@@ -31,6 +31,8 @@ def main(argv=None):
     ap.add_argument("--list-learned", action="store_true", help="Liệt kê cụm đã học")
     ap.add_argument("--forget", metavar="CỤM", help="Xoá một cụm học nhầm và không học lại")
     ap.add_argument("--export-md", metavar="FILE", help="Tạo lại file tu-khoa.md từ từ điển hiện tại")
+    ap.add_argument("--min-level", type=int, default=1, help="Với --export-md: chỉ ghi cụm từ mức này trở lên")
+    ap.add_argument("--lookup", metavar="CỤM", help="Tra một cụm trong từ điển: mức, nhóm, gợi ý")
     a = ap.parse_args(argv)
     if a.learn:
         read = lambda fs: [open(f, encoding="utf-8").read() for f in fs]
@@ -48,8 +50,14 @@ def main(argv=None):
         learnmod.forget(a.forget)
         print(f"Đã loại: {a.forget}")
         return 0
+    if a.lookup:
+        rs = lookup(a.lookup)
+        for e in rs[:30]:
+            print(f"mức {e['level']} | {e['cat']} | {e['phrase']} | {e.get('hint') or GOI_Y.get(e['cat'], '')}")
+        print("(không có trong từ điển)" if not rs else f"[{len(rs)} kết quả]")
+        return 0
     if a.export_md:
-        export_md(a.export_md)
+        export_md(a.export_md, a.min_level)
         print(f"Đã ghi {a.export_md}")
         return 0
     text = open(a.file, encoding="utf-8").read() if a.file else sys.stdin.read()

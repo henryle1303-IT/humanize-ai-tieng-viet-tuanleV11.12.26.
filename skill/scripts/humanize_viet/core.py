@@ -49,6 +49,12 @@ def _phrase_re(phrase):
     return re.compile(r"(?<!\w)" + body + r"(?!\w)", F)
 
 
+def _anchor(phrase):
+    """Đoạn chữ bắt buộc dài nhất của cụm (chữ thường, khoảng trắng gộp). Cụm không có neo trong văn bản thì khỏi chạy regex."""
+    parts = re.split(r"\.\.\.|\[[^\]]*\]", phrase.lower())
+    return max((" ".join(p.split()) for p in parts), key=len, default="")
+
+
 _ENTRIES, _BY_LEN, _STRUCT, _LEAD = [], [], [], []
 
 
@@ -58,6 +64,7 @@ def reload():
     _ENTRIES = []
     for e in L.entries():
         e["re"] = _phrase_re(e["phrase"])
+        e["anchor"] = _anchor(e["phrase"])
         _ENTRIES.append(e)
     _BY_LEN = sorted(_ENTRIES, key=lambda e: -len(e["phrase"]))
     _STRUCT = [(re.compile(p, F), label, w) for p, label, w in L.STRUCT]
@@ -119,7 +126,10 @@ def analyze(text: str) -> dict:
     # 1) cụm từ điển: dài trước, che đoạn đã khớp để không tính trùng
     masked = prot
     found = {}
+    low_all = " ".join(prot.lower().split())
     for e in _BY_LEN:
+        if e["anchor"] not in low_all:
+            continue
         ms = list(e["re"].finditer(masked))
         if not ms:
             continue

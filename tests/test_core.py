@@ -160,3 +160,17 @@ def test_human_signals_reduce_score():
 def test_short_text_has_no_rhythm_penalty():
     r = analyze("Mai họp lúc 9 giờ. Nhớ mang laptop.")
     assert r["cv"] is None and r["nhip"] == 0
+
+
+def test_skill_copy_in_sync():
+    import pathlib, filecmp
+    r = pathlib.Path(__file__).resolve().parent.parent
+    for f in (r / "humanize_viet").glob("*"):
+        if f.suffix in (".py", ".txt"):
+            assert filecmp.cmp(f, r / "skill/scripts/humanize_viet" / f.name, shallow=False), f"{f.name} lệch: chạy python tools/sync_skill.py"
+
+
+def test_lookup():
+    from humanize_viet.lexicon import lookup
+    assert lookup("Trong bối cảnh hiện nay")
+    assert not lookup("xin chào các bạn nhỏ")
