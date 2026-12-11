@@ -100,6 +100,27 @@ def _cv(lens):
     return (sum((x - m) ** 2 for x in lens) / len(lens)) ** 0.5 / m if m else 0.0
 
 
+_MERGE = re.compile(r"^(đồng thời|ngoài ra|bên cạnh đó)\s*,?\s+", F)
+
+
+def _merge_short(text: str, max_len: int = 10) -> str:
+    """Gộp hai câu cụt liền nhau khi câu sau mở bằng từ cộng thêm (đồng thời, ngoài ra, bên cạnh đó).
+    Chỉ gộp khi cả hai dưới 11 từ và câu trước kết thúc bằng dấu chấm."""
+    out = []
+    for ln in text.split("\n"):
+        ss = [s for s in re.split(r"(?<=[.!?])\s+", ln) if s]
+        res = []
+        for s in ss:
+            m = _MERGE.match(s)
+            if (m and res and res[-1].endswith(".") and len(res[-1].split()) <= max_len
+                    and len(s.split()) <= max_len + 1 and "⟦" not in res[-1][-3:]):
+                res[-1] = res[-1][:-1] + ", " + m.group(1).lower() + " " + s[m.end():]
+            else:
+                res.append(s)
+        out.append(" ".join(res))
+    return "\n".join(out)
+
+
 def _vary_rhythm(text: str, min_len: int = 20, target: float = 0.45) -> str:
     """Khi các câu dài đều nhau: tách câu dài ở chỗ chuyển ý (nhưng, tuy nhiên, do đó, vì vậy) để có câu ngắn xen câu dài.
     Chỉ tách, không gộp và không đổi chữ nào ngoài việc viết hoa từ nối, nên nghĩa giữ nguyên."""
@@ -156,7 +177,7 @@ def humanize(text: str, register: str = "chung") -> str:
     if register == "hoc-thuat":
         text = re.sub(r"\s*;\s*", ", ", text)
         text = re.sub(r"\bbạn\b", "người đọc", text, flags=F)
-    text = _vary_rhythm(_tidy(text))
+    text = _vary_rhythm(_merge_short(_tidy(text)))
     return restore(_tidy(text), store)
 
 

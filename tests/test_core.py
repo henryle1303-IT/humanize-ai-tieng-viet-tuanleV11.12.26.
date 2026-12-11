@@ -189,3 +189,10 @@ def test_vary_rhythm_keeps_varied_text():
     from humanize_viet.core import _vary_rhythm
     t = "Ngắn thôi. Câu này dài hơn một chút và có thêm vài từ nữa để làm nền, nhưng vẫn ổn. Ừ. Thế là xong việc hôm nay. Mai tính tiếp."
     assert _vary_rhythm(t) == t
+
+
+def test_merge_short_sentences():
+    from humanize_viet.core import _merge_short
+    assert _merge_short("Hệ thống lưu điểm. Đồng thời gửi báo cáo cho khoa.") == "Hệ thống lưu điểm, đồng thời gửi báo cáo cho khoa."
+    long = "Hệ thống lưu điểm của toàn bộ sinh viên trong nhiều năm liền nhau qua các học kỳ. Đồng thời gửi báo cáo."
+    assert _merge_short(long) == long
