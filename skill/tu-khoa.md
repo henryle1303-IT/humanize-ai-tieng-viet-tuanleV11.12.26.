@@ -127,7 +127,7 @@ Gợi ý: Thay ẩn dụ dài bằng giai đoạn, việc đã làm hoặc mốc
 
 == dấu hiệu AI bổ sung (repo cộng đồng) ==
 Gợi ý: Viết lại bằng điều cụ thể: nêu việc, số liệu, tên riêng. Bỏ cụm sáo hoặc đổi sang cách nói thường.
-  Mức 3: Sức sống bền bỉ; Tấm thảm dệt nên; Bức tranh đa sắc; Đột phá vượt bậc; Một cách mượt mà; Tích hợp mượt mà; Từ góc độ tổng thể; Khai phá tiềm năng; Mở ra chân trời mới; Hãy cùng đi sâu vào; Toàn cảnh bức tranh; Giải phóng sức mạnh; Nâng tầm trải nghiệm; Không ngừng biến đổi; Tối ưu hóa toàn diện; Điểm nhấn đáng chú ý; Minh chứng rõ nét cho; Giữ vai trò then chốt; Phát triển như vũ bão; Giải mã những phức tạp; Có thể thấy rõ ràng rằng; Điều không thể phủ nhận là; Tạo nên một cuộc cách mạng; Chuyến hành trình đáng nhớ; Giữa bối cảnh đầy biến động; Người bạn đồng hành đắc lực; Bước ngoặt mang tính lịch sử; Hành trình khám phá bản thân; Chỉ thời gian mới có thể trả lời
+  Mức 3: Sức sống bền bỉ; Tấm thảm dệt nên; Bức tranh đa sắc; Đột phá vượt bậc; Một cách mượt mà; Tích hợp mượt mà; Từ góc độ tổng thể; Khai phá tiềm năng; Mở ra chân trời mới; Hãy cùng đi sâu vào; Toàn cảnh bức tranh; Giải phóng sức mạnh; Chúc bạn thành công; Nâng tầm trải nghiệm; Không ngừng biến đổi; Tối ưu hóa toàn diện; Minh chứng rõ nét cho; Giữ vai trò then chốt; Phát triển như vũ bão; Giải mã những phức tạp; Có thể thấy rõ ràng rằng; Điều không thể phủ nhận là; Tạo nên một cuộc cách mạng; Chuyến hành trình đáng nhớ; Giữa bối cảnh đầy biến động; Người bạn đồng hành đắc lực; Bước ngoặt mang tính lịch sử; Hành trình khám phá bản thân; Chỉ thời gian mới có thể trả lời
 
 == mẫu cấu trúc câu (nhận bằng regex) ==
   Không chỉ ... mà còn ...

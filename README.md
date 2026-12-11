@@ -44,3 +44,13 @@ Cụm nhập từ Excel nằm riêng ở lexicon_ext.txt (định dạng mức|c
 - Khi viết lại, công cụ tự đối chiếu bản gốc và bản mới (số, trích dẫn, tên riêng, phủ định, mức chắc chắn) và in kết quả ra stderr.
 - `--diff`: in chỗ đã đổi dạng [-xoá-] {+thêm+}.
 - `--verify goc.txt moi.txt [--diff]`: đối chiếu hai file bất kỳ, kể cả bản do người hay mô hình khác viết lại. Thoát với mã 1 nếu có lỗi nặng.
+
+## Kết quả đo điểm AI
+| Kho dữ liệu | Bài | AUC |
+|---|---|---|
+| cuongducle/viet-humanize (tin tức, wiki, văn thường) | 21 AI, 21 người | 0,98 |
+| trieuntu/VietAIDetector human_news_60 (Claude, Gemini, GPT so với tin báo) | 60 AI, 60 người | 1,00 |
+| 600 bài AI ngẫu nhiên (Gemini, GPT) so với 60 bài báo người viết | 600 AI, 60 người | 1,00 |
+
+Chỉ dùng từ điển cụm (không tính nhịp câu) thì AUC trên bộ VietAIDetector là 0,95. Hai kho đều là tin tức và bài luận phổ thông; chưa đo trên văn hành chính, giáo án, học thuật. AUC cao không có nghĩa là máy dò AI: điểm chỉ đo dấu hiệu bề mặt.
+

@@ -1,5 +1,5 @@
 import math
-import re
+import re, unicodedata
 from collections import Counter
 from .rules import DELETE, DELETE_SENTENCE, REPLACE, DETECT
 from . import lexicon as L
@@ -44,14 +44,27 @@ def _part_re(part):
     return re.sub(r"\\s\+$", "", "".join(out))
 
 
+_TONE = {"oá": "óa", "oà": "òa", "oả": "ỏa", "oã": "õa", "oạ": "ọa", "oé": "óe", "oè": "òe", "oẻ": "ỏe",
+         "oẽ": "õe", "oẹ": "ọe", "uý": "úy", "uỳ": "ùy", "uỷ": "ủy", "uỹ": "ũy", "uỵ": "ụy"}
+_TONE.update({k.upper(): v.upper() for k, v in list(_TONE.items())})
+_TONE.update({k[0].upper() + k[1]: v[0].upper() + v[1] for k, v in list(_TONE.items()) if k.islower()})
+_TONE_RE = re.compile("(" + "|".join(_TONE) + r")(?!\w)")
+
+
+def tone_norm(s):
+    """Thống nhất cách bỏ dấu kiểu cũ và mới ở cuối âm tiết (hoá/hóa, thuỷ/thủy). Giữ nguyên độ dài chuỗi."""
+    return _TONE_RE.sub(lambda m: _TONE[m.group(1)], unicodedata.normalize("NFC", s))
+
+
 def _phrase_re(phrase):
+    phrase = tone_norm(phrase)
     body = r".{1,40}?".join(_part_re(p) for p in phrase.split("..."))
     return re.compile(r"(?<!\w)" + body + r"(?!\w)", F)
 
 
 def _anchor(phrase):
     """Đoạn chữ bắt buộc dài nhất của cụm (chữ thường, khoảng trắng gộp). Cụm không có neo trong văn bản thì khỏi chạy regex."""
-    parts = re.split(r"\.\.\.|\[[^\]]*\]", phrase.lower())
+    parts = re.split(r"\.\.\.|\[[^\]]*\]", tone_norm(phrase).lower())
     return max((" ".join(p.split()) for p in parts), key=len, default="")
 
 
@@ -190,7 +203,9 @@ def _sentences(text):
 
 
 def analyze(text: str) -> dict:
+    text = unicodedata.normalize("NFC", text)
     prot, store = protect(text)
+    prot = tone_norm(prot)
     words = max(len(prot.split()), 1)
     hits, points = [], 0
 

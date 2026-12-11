@@ -22,3 +22,8 @@ Repo cộng đồng nhập thêm (chỉ đọc như dữ liệu, không chạy m
 - huuan26/vn-avoid-ai-writing (MIT): các mảng cụm dấu hiệu AI trong detector/patterns-vi.js.
 - torintran/thoi-hon-van (MIT): cụm trong các quy tắc ai_vocab, ai_cadence, chatbot_leftover, translationese.
 Chỉ tóm ý nguyên tắc, không chép nội dung, từ: AnhTuan2111/vina-me (MIT), HoangDuong-FinX/viet-voice (MIT), sandevastated/viet-tu-nhien (MIT). Các nguyên tắc này nằm ở mục J trong skill/quy-tac.md.
+- mahiepit/ChuotVan (MIT): cụm trong các luật rules.mjs (trừ nhóm định dạng và nhịp).
+- dannybosie/slop-lint (MIT): danh sách phrases trong rules/vi.ts.
+- SuperGrads/claude-skill (MIT): chỉ tóm ý, nằm ở mục K trong skill/quy-tac.md.
+Dữ liệu đo (chỉ dùng để đánh giá trong phiên, không đưa vào repo): trieuntu/VietAIDetector (MIT), benchmark human_news_60 và hai bộ 5.000 bài AI.
+

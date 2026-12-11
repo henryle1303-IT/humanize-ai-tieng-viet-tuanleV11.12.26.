@@ -11,11 +11,11 @@ import argparse, collections, glob, os, re, sys, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
 from humanize_viet import lexicon as L
-from humanize_viet.core import _phrase_re
+from humanize_viet.core import _phrase_re, tone_norm
 
 nf = lambda s: unicodedata.normalize("NFC", s).strip().strip(".,;:!?…\"“”'").strip()
 syl = lambda s: len(re.findall(r"\w+", s))
-norm = lambda s: " ".join(re.findall(r"\w+|\.\.\.", s.lower()))
+norm = lambda s: " ".join(re.findall(r"\w+|\.\.\.", tone_norm(s).lower()))
 contains = lambda big, small: re.search(r"(?<!\w)" + re.escape(small) + r"(?!\w)", big)
 CAT = "dấu hiệu AI bổ sung (repo cộng đồng)"
 HINT = "Viết lại bằng điều cụ thể: nêu việc, số liệu, tên riêng. Bỏ cụm sáo hoặc đổi sang cách nói thường."
@@ -50,12 +50,35 @@ def collect(base):
             for alt in re.findall(r"\(\?:([^()]+)\)", pat):
                 for a in alt.split("|"):
                     if re.fullmatch(r"[\w\sÀ-ỹ]+", a.strip()): add(a, "thoi-hon-van", cat, LEVEL[cat])
+    # mahiepit/ChuotVan: luật re: S('a|b')/W('a|b') kèm level 1-3
+    p = os.path.join(base, "mahiepit_ChuotVan/skills/chuot-van/scripts/rules.mjs")
+    if os.path.exists(p):
+        js = open(p, encoding="utf-8").read()
+        for m in re.finditer(r"group:\s*'([\w-]+)',\s*level:\s*(\d)\s*,\s*re:\s*[SW]\('([^']+)'\)", js):
+            grp, lv, pat = m.group(1), int(m.group(2)), m.group(3)
+            if grp in ("dinh-dang", "nhip-van"): continue
+            depth, cur, alts = 0, "", []
+            for ch in pat:
+                if ch == "(": depth += 1
+                if ch == ")": depth -= 1
+                if ch == "|" and depth == 0: alts.append(cur); cur = ""
+                else: cur += ch
+            alts.append(cur)
+            for a in alts:
+                if re.fullmatch(r"[\w\s,À-ỹ]+", a.strip()): add(a, "ChuotVan", grp, lv)
+    # dannybosie/slop-lint: phrases: [...] trong rules/vi.ts
+    p = os.path.join(base, "dannybosie_slop-lint/rules/vi.ts")
+    if os.path.exists(p):
+        ts = open(p, encoding="utf-8").read()
+        for m in re.finditer(r'severity:\s*"(\w+)".*?phrases:\s*\[(.*?)\]', ts, re.S):
+            lv = {"error": 3, "warning": 2, "info": 1}.get(m.group(1), 1)
+            for s in re.findall(r'"([^"\n]{4,80})"', m.group(2)): add(s, "slop-lint", m.group(1), lv)
     return cands
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("base")
+    ap.add_argument("base", nargs="+", help="Một hoặc nhiều thư mục chứa repo đã clone")
     ap.add_argument("--human", nargs="*", default=[])
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -65,7 +88,10 @@ def main():
             if f.endswith((".txt", ".md")): human.append(open(f, encoding="utf-8", errors="ignore").read())
     pool = [{"phrase": e["phrase"], "level": e["level"]} for e in L._parse(L.TEXT)[0] + L._ext()[0]]
     seen = {norm(e["phrase"]) for e in pool}
-    cands = sorted(collect(a.base).values(), key=lambda r: (-r["level"], len(r["phrase"])))
+    allc = {}
+    for b in a.base:
+        for k, v in collect(b).items(): allc.setdefault(k, v)
+    cands = sorted(allc.values(), key=lambda r: (-r["level"], len(r["phrase"])))
     stat, kept = collections.Counter(), []
     for r in cands:
         ph = r["phrase"]; n = norm(ph)

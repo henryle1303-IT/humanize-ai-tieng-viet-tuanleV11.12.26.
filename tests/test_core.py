@@ -126,7 +126,8 @@ def test_lexicon_has_no_redundant_entries():
     import re
     from humanize_viet import lexicon as lx
     es = lx._static_entries()
-    norm = lambda p: " ".join(re.findall(r"\w+", p.lower()))
+    from humanize_viet.core import tone_norm
+    norm = lambda p: " ".join(re.findall(r"\w+", tone_norm(p).lower()))
     plain = [(f" {norm(e['phrase'])} ", e) for e in es if "..." not in e["phrase"] and "[" not in e["phrase"]]
     assert len({norm(e["phrase"]) for e in es}) == len(es)
     for s, a in plain:

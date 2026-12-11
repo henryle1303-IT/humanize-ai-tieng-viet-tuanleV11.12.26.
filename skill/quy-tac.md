@@ -61,3 +61,13 @@ Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
 - Bỏ nhãn mở câu kiểu "Lưu ý:", "Kết quả:", "Tóm lại:" khi câu đứng được một mình, và tiêu đề cụt không mang thông tin.
 - Dùng chữ người ta vẫn nói ngoài đời. Thuật ngữ dịch ra nghe lạ thì giữ nguyên tiếng gốc.
 - Khi người dùng chê một câu cụ thể: đưa cặp "câu cũ, câu sửa" để họ duyệt, duyệt rồi mới thêm vào vi-du.md. Không tự thêm luật mới.
+
+## K. Dấu hiệu bổ sung (tóm ý từ SuperGrads/claude-skill, ChuotVan, slop-lint)
+- Châm ngôn giả: câu nghe sâu sắc nhưng không nói gì cụ thể ("Thành công không đến từ may mắn mà từ sự kiên trì."). Bỏ, hoặc thay bằng việc đã xảy ra.
+- Cãi với người không có mặt: "Nhiều người nghĩ X, nhưng thực ra Y" khi không ai nói X. Nói thẳng Y.
+- Né "là" và "có": "đóng vai trò là", "được xem là", "sở hữu", "mang trong mình", "tự hào là". Đổi về "là", "có".
+- Cảm xúc khai báo: "Thật đáng kinh ngạc", "Điều thú vị là". Kể sự việc, để người đọc tự thấy.
+- Bài học cuối mọi đoạn: đoạn nào cũng chốt bằng một câu đạo lý. Giữ một chỗ, ở cuối bài, nếu thật cần.
+- Xưng hô lệch vai: văn bản gửi cấp trên mà xưng "chúng ta", hay bài của học sinh mà giọng giảng viên. Giữ đúng vai người viết.
+- Giáo án, văn sư phạm: giữ nguyên khung mẫu (mục tiêu, thiết bị, tiến trình, các hoạt động và bước tổ chức) và thuật ngữ chuyên môn. Mục tiêu mở bằng động từ quan sát được (nêu, chỉ ra, so sánh, viết) và gắn với bài cụ thể. Lời dẫn của giáo viên nói được trong 15 đến 30 giây. Câu hỏi gợi mở hỏi "chi tiết nào", "vì sao", tránh câu chỉ trả lời có hay không. Lời chốt là kiến thức cụ thể, 1 đến 3 câu.
+
