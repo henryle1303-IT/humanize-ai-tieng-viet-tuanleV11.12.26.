@@ -5,7 +5,7 @@ description: Viết lại đoạn văn tiếng Việt cho tự nhiên, bớt gi�
 
 # Humanize AI tiếng Việt
 
-Đầu vào: một đoạn văn. Đầu ra: bản viết lại tự nhiên. Đọc goi-y.md trước, rồi quy-tac.md khi sửa. Tra tu-khoa.md (cụm AI chia 4 mức trọng số) khi cần biết cụm nào nên xoá, viết lại hay chỉ theo dõi.
+Đầu vào: một đoạn văn. Đầu ra: bản viết lại tự nhiên. Đọc goi-y.md trước, rồi quy-tac.md khi sửa. Từ điển cụm AI (hơn 2.000 cụm, 4 mức trọng số) nằm ở tu-khoa.md, rất dài: không đọc cả file. Chạy --check để biết cụm nào trúng kèm gợi ý, hoặc tra từng cụm bằng grep -i trong tu-khoa.md.
 
 ## Quy trình
 1. Đọc goi-y.md để đoán thể loại (chung, email/tin nhắn, báo cáo, học thuật) và chọn mức sửa. Chỉ hỏi lại khi đoạn văn quá mơ hồ hoặc thiếu dữ kiện mà bản sửa cần.
