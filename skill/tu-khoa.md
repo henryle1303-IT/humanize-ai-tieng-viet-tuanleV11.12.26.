@@ -5,14 +5,13 @@ Không đưa cả danh sách vào nhóm cấm: cụm mức 1 và 2 có thể đ�
 
 == mở đầu sáo ==
 Gợi ý: Bỏ câu dẫn, vào thẳng ý chính hoặc nêu mốc cụ thể (năm, số liệu, sự kiện).
-  Mức 4: Trong bối cảnh hiện nay [tự xoá đầu câu]; Trong thời đại công nghệ số [tự xoá đầu câu]; Trong thời đại ngày nay [tự xoá đầu câu]; Trong kỷ nguyên số hóa [tự xoá đầu câu]; Không thể phủ nhận rằng [tự xoá đầu câu]; Như chúng ta đã biết [tự xoá đầu câu]; Hơn bao giờ hết [tự xoá đầu câu]; Trong thế giới hiện đại không ngừng biến đổi [tự xoá đầu câu]
+  Mức 4: Trong bối cảnh hiện nay; Trong thời đại công nghệ số [tự xoá đầu câu]; Trong thời đại ngày nay [tự xoá đầu câu]; Trong kỷ nguyên số hóa [tự xoá đầu câu]; Không thể phủ nhận rằng; Như chúng ta đã biết [tự xoá đầu câu]; Hơn bao giờ hết [tự xoá đầu câu]; Trong thế giới hiện đại không ngừng biến đổi [tự xoá đầu câu]
   Mức 3: Trong bối cảnh ngày càng phát triển [tự xoá đầu câu]; Trước những biến động không ngừng; Với sự phát triển mạnh mẽ của; Với tốc độ phát triển chóng mặt; Cùng với sự phát triển của; Không thể không nhắc đến; Có một thực tế rằng [tự xoá đầu câu]; Một điều dễ nhận thấy là [tự xoá đầu câu]; Chưa bao giờ ... lại ... như hiện nay; Từ lâu đã được xem là; Trong xu thế hội nhập và phát triển [tự xoá đầu câu]; Trong thế giới ngày càng [tự xoá đầu câu]; Có một thực tế là [tự xoá đầu câu]; Tuy nhiên, điều quan trọng cần lưu ý là
-  Mức 2: Không chỉ dừng lại ở đó
 
 == từ nối máy móc ==
 Gợi ý: Giữ khi thật sự chuyển ý. Nối ý bằng quan hệ nhân quả hoặc đổi từ nối, đừng mở nhiều câu liên tiếp bằng cùng một từ.
   Mức 3: Tiếp nối những nội dung trên; Từ những phân tích nêu trên
-  Mức 2: Song song với đó; Cùng với đó; Không dừng lại ở đó; Không chỉ vậy; Đáng chú ý là; Đáng nói hơn; Một điểm đáng lưu ý là; Cần phải nhấn mạnh rằng; Điều đáng quan tâm là; Xét trên phương diện; Dưới góc độ; Trên một phương diện khác
+  Mức 2: Song song với đó; Cùng với đó; Không [chỉ] dừng lại ở đó; Không chỉ vậy; Đáng chú ý là; Đáng nói hơn; Một điểm đáng lưu ý là; Cần phải nhấn mạnh rằng; Điều đáng quan tâm là; Xét trên phương diện; Dưới góc độ; Trên một phương diện khác
   Mức 1: Bên cạnh đó; Ngoài ra; Hơn nữa; Đồng thời; Mặt khác; Tuy nhiên; Đặc biệt là; Hơn thế nữa
 
 == cường điệu ==
@@ -30,13 +29,13 @@ Gợi ý: Nêu thẳng phát hiện kèm số liệu và nguồn. Đừng mở b
 
 == khẩu hiệu ==
 Gợi ý: Bỏ khẩu hiệu. Nếu cần giữ thì nói điều bạn thật sự làm.
-  Mức 3: Kiến tạo tương lai; Kiến tạo hệ sinh thái; Lan tỏa giá trị tích cực; Chạm đến thành công; Chạm tới những tầm cao mới; Vươn mình mạnh mẽ; Bứt phá giới hạn; Dẫn đầu xu thế; Định hình tương lai; Khơi nguồn sáng tạo; Khơi dậy tiềm năng; Chắp cánh ước mơ; Hiện thực hóa khát vọng; Đồng hành trên hành trình phát triển; Hành trình chinh phục tri thức; Hành trình kiến tạo giá trị; Hành trình đầy cảm hứng; Kết nối tri thức, kiến tạo tương lai; Tạo nên sự khác biệt; Vươn tới những chân trời mới; Mở ra cánh cửa tương lai; Truyền cảm hứng và lan tỏa
+  Mức 3: Kiến tạo tương lai; Kiến tạo hệ sinh thái; Lan tỏa giá trị tích cực; Chạm đến thành công; Chạm tới những tầm cao mới; Vươn mình mạnh mẽ; Bứt phá giới hạn; Dẫn đầu xu thế; Định hình tương lai; Khơi nguồn sáng tạo; Khơi dậy tiềm năng; Chắp cánh ước mơ; Hiện thực hóa khát vọng; Đồng hành trên hành trình phát triển; Hành trình chinh phục tri thức; Hành trình kiến tạo giá trị; Hành trình đầy cảm hứng; Tạo nên sự khác biệt; Vươn tới những chân trời mới; Mở ra cánh cửa tương lai; Truyền cảm hứng và lan tỏa
 
 == kết luận lặp ==
 Gợi ý: Chỉ kết luận khi có ý mới hoặc việc cần làm. Không nhắc lại những gì vừa nói.
   Mức 4: Cuối cùng nhưng không kém phần quan trọng [tự xoá đầu câu]
   Mức 3: Từ đó có thể khẳng định; Qua những phân tích trên [tự xoá đầu câu]; Từ những phân tích trên có thể thấy [tự xoá đầu câu]; Từ những nội dung đã trình bày [tự xoá đầu câu]; Tất cả những yếu tố trên cho thấy [tự xoá đầu câu]; Những điều trên đã khẳng định; Một lần nữa khẳng định rằng; Đây chính là chìa khóa để; Đây là nền tảng quan trọng để; Đây là một bước đi quan trọng; Đây không chỉ là mục tiêu mà còn là; Qua đó góp phần xây dựng; Hướng đến một tương lai tốt đẹp hơn
-  Mức 2: Tựu trung lại; Tổng kết lại; Có thể thấy rằng [tự xoá đầu câu]; Có thể nói rằng [tự xoá đầu câu]; Hãy nhớ rằng; Nói tóm lại; Tóm gọn lại
+  Mức 2: Tựu trung lại; Tổng kết lại; Có thể thấy rằng [tự xoá đầu câu]; Có thể nói rằng; Hãy nhớ rằng; Nói tóm lại; Tóm gọn lại
   Mức 1: Tóm lại; Nhìn chung
 
 == dịch máy từ tiếng Anh ==
@@ -46,7 +45,7 @@ Gợi ý: Nói thẳng quan hệ bằng từ thường: giải quyết, khai th�
 
 == ẩn dụ dịch thẳng ==
 Gợi ý: Ẩn dụ mượn nguyên từ tiếng Anh. Nói thẳng điều xảy ra, nếu cần ví von thì chọn hình ảnh quen với người Việt.
-  Mức 4: Một bức tranh đa sắc màu; Chìa khóa để mở khóa tiềm năng
+  Mức 4: Một bức tranh đa sắc màu
   Mức 3: Một con dao hai lưỡi; Đứng trước ngã ba đường; Đóng vai trò như một cầu nối; Chiếc cầu nối; Kim chỉ nam cho; Là minh chứng rõ nét; Đánh dấu một bước ngoặt; Mở ra những cơ hội vô tận; Tiềm năng vô hạn
   Mức 2: Một bước tiến lớn
 
@@ -57,7 +56,7 @@ Gợi ý: Để người viết hoặc người dùng làm chủ ngữ: 'Bài n�
 
 == sáo kinh doanh và truyền thông ==
 Gợi ý: Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩu hiệu.
-  Mức 4: Một yếu tố thay đổi cuộc chơi; Yếu tố thay đổi cuộc chơi; Điều hướng sự nghiệp
+  Mức 4: Yếu tố thay đổi cuộc chơi; Điều hướng sự nghiệp
   Mức 3: Đưa ... lên một tầm cao mới; Tạo ra giá trị thực sự; Biến thách thức thành cơ hội; Đi sâu vào chi tiết; Hành trình mua sắm; Hành trình đọc sách
   Mức 2: Giá trị cốt lõi; Tư duy chiến lược; Tầm nhìn dài hạn; Góp phần không nhỏ vào; Ngày càng trở nên quan trọng; Đóng góp tích cực
 

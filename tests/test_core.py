@@ -107,3 +107,30 @@ def test_triple_and_bullets():
          "Hệ thống ổn định, an toàn và tiện lợi.\n- **Hiệu năng**: tăng tốc.\n- **Chi phí**: giảm.")
     nh = [h["nhom"] for h in analyze(t)["hits"]]
     assert "quy tắc bộ ba" in nh and "cấu trúc câu" in nh
+
+
+def test_optional_word_syntax():
+    for t in ("Không dừng lại ở đó, hệ thống còn tốt.", "Không chỉ dừng lại ở đó, hệ thống còn tốt."):
+        assert any(h["noi_dung"] == "Không [chỉ] dừng lại ở đó" for h in analyze(t)["hits"])
+
+
+def test_no_double_count():
+    # cụm đã khớp từ điển thì không bị tính lại bởi mẫu cấu trúc, 'một cách' hay từ ADJ
+    r = analyze("Đây không chỉ là mục tiêu mà còn là sứ mệnh. Thực hiện một cách hiệu quả. Đóng vai trò then chốt.")
+    assert not any(h["loai"] == "cấu trúc" for h in r["hits"])
+    assert not any(h["loai"] == "hình thức" and "một cách" in h["noi_dung"] for h in r["hits"])
+    assert not any(h["nhom"] == "tính từ/danh từ trừu tượng" for h in r["hits"])
+
+
+def test_lexicon_has_no_redundant_entries():
+    import itertools, re
+    from humanize_viet import lexicon as lx
+    es = lx._static_entries()
+    norm = lambda p: " ".join(re.findall(r"\w+", p.lower()))
+    assert len({norm(e["phrase"]) for e in es}) == len(es)
+    for a, b in itertools.permutations(es, 2):
+        s, l = norm(a["phrase"]), norm(b["phrase"])
+        if "..." in a["phrase"] or "[" in a["phrase"] or s == l:
+            continue
+        if re.search(r"(?<!\w)" + re.escape(s) + r"(?!\w)", l):
+            assert b["level"] > a["level"], (a["phrase"], b["phrase"])

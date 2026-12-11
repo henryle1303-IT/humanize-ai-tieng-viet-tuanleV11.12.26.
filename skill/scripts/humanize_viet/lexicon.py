@@ -4,7 +4,7 @@ Mỗi dòng: mức|cụm[|d]
   mức 4 = ưu tiên loại bỏ (10 điểm)   mức 3 = ưu tiên viết lại (7 điểm)
   mức 2 = kiểm tra ngữ cảnh (4 điểm)  mức 1 = kiểm tra tần suất (1 điểm/lần, chỉ tính khi lặp từ 2 lần)
   cờ d  = có thể tự xoá khi đứng đầu câu (cụm dẫn, xoá không mất ý)
-Dấu ... trong cụm khớp với một đoạn chữ bất kỳ (tối đa 40 ký tự).
+Dấu ... trong cụm khớp với một đoạn chữ bất kỳ (tối đa 40 ký tự). [từ] trong ngoặc vuông là từ tuỳ chọn.
 """
 
 GOI_Y = {
@@ -24,7 +24,7 @@ GOI_Y = {
 
 TEXT = """
 # mở đầu sáo
-4|Trong bối cảnh hiện nay|d
+4|Trong bối cảnh hiện nay
 3|Trong bối cảnh ngày càng phát triển|d
 4|Trong thời đại công nghệ số|d
 4|Trong thời đại ngày nay|d
@@ -33,7 +33,7 @@ TEXT = """
 3|Với sự phát triển mạnh mẽ của
 3|Với tốc độ phát triển chóng mặt
 3|Cùng với sự phát triển của
-4|Không thể phủ nhận rằng|d
+4|Không thể phủ nhận rằng
 3|Không thể không nhắc đến
 3|Có một thực tế rằng|d
 3|Một điều dễ nhận thấy là|d
@@ -51,7 +51,7 @@ TEXT = """
 1|Tuy nhiên
 2|Song song với đó
 2|Cùng với đó
-2|Không dừng lại ở đó
+2|Không [chỉ] dừng lại ở đó
 2|Không chỉ vậy
 1|Đặc biệt là
 2|Đáng chú ý là
@@ -156,7 +156,6 @@ TEXT = """
 3|Hành trình chinh phục tri thức
 3|Hành trình kiến tạo giá trị
 3|Hành trình đầy cảm hứng
-3|Kết nối tri thức, kiến tạo tương lai
 3|Tạo nên sự khác biệt
 3|Vươn tới những chân trời mới
 3|Mở ra cánh cửa tương lai
@@ -167,7 +166,7 @@ TEXT = """
 2|Tựu trung lại
 2|Tổng kết lại
 2|Có thể thấy rằng|d
-2|Có thể nói rằng|d
+2|Có thể nói rằng
 3|Từ đó có thể khẳng định
 3|Qua những phân tích trên|d
 3|Từ những phân tích trên có thể thấy|d
@@ -208,7 +207,6 @@ TEXT = """
 4|Trong thế giới hiện đại không ngừng biến đổi|d
 3|Trong thế giới ngày càng|d
 3|Có một thực tế là|d
-2|Không chỉ dừng lại ở đó
 3|Tuy nhiên, điều quan trọng cần lưu ý là
 # từ nối máy móc
 1|Hơn thế nữa
@@ -220,7 +218,6 @@ TEXT = """
 # ẩn dụ dịch thẳng
 4|Một bức tranh đa sắc màu
 3|Một con dao hai lưỡi
-4|Chìa khóa để mở khóa tiềm năng
 3|Đứng trước ngã ba đường
 3|Đóng vai trò như một cầu nối
 3|Chiếc cầu nối
@@ -243,7 +240,6 @@ TEXT = """
 2|Tư duy chiến lược
 2|Tầm nhìn dài hạn
 3|Biến thách thức thành cơ hội
-4|Một yếu tố thay đổi cuộc chơi
 4|Yếu tố thay đổi cuộc chơi
 3|Đi sâu vào chi tiết
 4|Điều hướng sự nghiệp

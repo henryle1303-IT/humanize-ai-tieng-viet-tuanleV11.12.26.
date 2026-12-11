@@ -33,9 +33,18 @@ def restore(text, store):
 
 
 # ---------- từ điển đã biên dịch ----------
+def _part_re(part):
+    out = []
+    for tok in part.split():
+        if tok.startswith("[") and tok.endswith("]"):
+            out.append(r"(?:" + re.escape(tok[1:-1]) + r"\s+)?")
+        else:
+            out.append(re.escape(tok) + r"\s+")
+    return re.sub(r"\\s\+$", "", "".join(out))
+
+
 def _phrase_re(phrase):
-    parts = [re.escape(p.strip()) for p in phrase.split("...")]
-    body = r".{1,40}?".join(p.replace(r"\ ", r"\s+") for p in parts)
+    body = r".{1,40}?".join(_part_re(p) for p in phrase.split("..."))
     return re.compile(r"(?<!\w)" + body + r"(?!\w)", F)
 
 
@@ -133,7 +142,7 @@ def analyze(text: str) -> dict:
 
     # 2) mẫu cấu trúc (nhóm 8)
     for rx, label, w in _STRUCT:
-        n = len(rx.findall(prot))
+        n = len(rx.findall(masked))
         if n:
             points += n * w
             hits.append({"loai": "cấu trúc", "muc": 3, "nhom": "cấu trúc câu", "noi_dung": label,
@@ -141,14 +150,14 @@ def analyze(text: str) -> dict:
 
     # 3) lỗi định dạng và văn dịch
     for p, label in DETECT:
-        n = len(re.findall(p, prot, flags=F))
+        n = len(re.findall(p, masked, flags=F))
         if n:
             points += n
             hits.append({"loai": "hình thức", "muc": 1, "nhom": "văn dịch/định dạng",
                          "noi_dung": label, "so_lan": n, "goi_y": ""})
 
     # 4) nhóm 9: mật độ tính từ, danh từ trừu tượng
-    low = prot.lower()
+    low = masked.lower()
     adj_counts = Counter()
     for grp, ws in L.ADJ.items():
         for w in ws:
