@@ -2,6 +2,7 @@ import argparse, json, sys
 from .core import humanize, analyze
 from .lexicon import LEVEL_NAME, load_learned, learned_level, export_md, lookup, GOI_Y
 from . import learn as learnmod
+from .verify import verify, report_verify, diff
 
 
 def report(r):
@@ -33,7 +34,15 @@ def main(argv=None):
     ap.add_argument("--export-md", metavar="FILE", help="Tạo lại file tu-khoa.md từ từ điển hiện tại")
     ap.add_argument("--min-level", type=int, default=1, help="Với --export-md: chỉ ghi cụm từ mức này trở lên")
     ap.add_argument("--lookup", metavar="CỤM", help="Tra một cụm trong từ điển: mức, nhóm, gợi ý")
+    ap.add_argument("--verify", nargs=2, metavar=("GỐC", "MỚI"), help="So bản gốc với bản viết lại: số, trích dẫn, tên riêng, phủ định, mức chắc chắn")
+    ap.add_argument("--diff", action="store_true", help="Hiện chỗ đã đổi: [-xoá-] {+thêm+} (dùng với --verify hoặc khi viết lại)")
     a = ap.parse_args(argv)
+    if a.verify:
+        o, n = (open(f, encoding="utf-8").read() for f in a.verify)
+        print(report_verify(verify(o, n)))
+        if a.diff:
+            print("\n" + diff(o, n))
+        return 1 if any(i["muc"] == "lỗi" for i in verify(o, n)) else 0
     if a.learn:
         read = lambda fs: [open(f, encoding="utf-8").read() for f in fs]
         added, total = learnmod.learn(read(a.learn), read(a.baseline or []), a.min_docs)
@@ -76,6 +85,9 @@ def main(argv=None):
     else:
         print(out)
     print(f"\n[điểm AI: {before['score']} -> {after['score']}]", file=sys.stderr)
+    print("[" + report_verify(verify(text, out)).replace("\n", "\n ") + "]", file=sys.stderr)
+    if a.diff:
+        print("\n" + diff(text, out), file=sys.stderr)
     print("[cụm mức 2 đến 4 còn lại cần viết lại thủ công: chạy --check để xem]", file=sys.stderr)
     return 0
 

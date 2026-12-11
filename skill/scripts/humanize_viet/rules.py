@@ -10,7 +10,7 @@ DELETE = [
     r"điều (đáng chú ý|quan trọng) là( rằng)?\s*,?",
     r"đáng chú ý( là)?\s*,",
     r"cần lưu ý (rằng|là)\s*,?",
-    r"hãy cùng (khám phá|tìm hiểu|đi sâu vào)[^.!?\n]*[.!?]?",
+    r"hãy cùng (khám phá|tìm hiểu|đi sâu vào)(?:\s+[^\s.!?:\d\n]+){0,6}\s*[.!?]",
     r"như chúng ta (đều )?biết\s*,?",
     r"nhìn chung\s*,",
     r"chắc chắn rồi\s*[!,.]?",

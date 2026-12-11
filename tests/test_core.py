@@ -196,3 +196,26 @@ def test_merge_short_sentences():
     assert _merge_short("Hệ thống lưu điểm. Đồng thời gửi báo cáo cho khoa.") == "Hệ thống lưu điểm, đồng thời gửi báo cáo cho khoa."
     long = "Hệ thống lưu điểm của toàn bộ sinh viên trong nhiều năm liền nhau qua các học kỳ. Đồng thời gửi báo cáo."
     assert _merge_short(long) == long
+
+
+def test_verify_detects_lost_facts():
+    from humanize_viet.verify import verify
+    iss = {i["nhom"]: i for i in verify("Theo [3], doanh thu 12,5 tỷ năm 2023, không giảm.", "Doanh thu 12 tỷ, giảm.")}
+    assert iss["so"]["muc"] == "lỗi" and "12,5" in iss["so"]["mat"] and "12" in iss["so"]["them"]
+    assert iss["trích dẫn, nguyên văn"]["mat"] == ["[3]"]
+    assert "không" in iss["phủ định"]["mat"]
+
+
+def test_verify_clean_when_unchanged_and_diff():
+    from humanize_viet.verify import verify, diff
+    t = "Ông Nguyễn Văn An báo cáo 5 mục."
+    assert verify(t, t) == []
+    assert "{+Dùng+}" in diff("Sử dụng máy.", "Dùng máy.") and "[-Sử dụng-]" in diff("Sử dụng máy.", "Dùng máy.")
+
+
+def test_humanize_keeps_content_sentence_after_lead_in():
+    from humanize_viet.core import humanize
+    from humanize_viet.verify import verify
+    t = "Hãy cùng khám phá quy trình gồm 3 bước: chọn ứng dụng, nhập dữ liệu và kiểm tra."
+    assert not [i for i in verify(t, humanize(t)) if i["muc"] == "lỗi"]
+    assert humanize("Hãy cùng khám phá.").strip() == ""

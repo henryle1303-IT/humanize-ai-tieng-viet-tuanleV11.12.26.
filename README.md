@@ -38,3 +38,9 @@ Cụm học được lưu ở humanize_viet/learned.json (đổi bằng biến m
 Nhập từ điển từ file Excel (có kiểm soát, chạy lại được nhiều lần, cần openpyxl):
   python tools/import_xlsx.py FILE1.xlsx FILE2.xlsx --human thu_muc_van_nguoi ...   # ghi humanize_viet/lexicon_ext.txt
 Cụm nhập từ Excel nằm riêng ở lexicon_ext.txt (định dạng mức|cụm|cờ|gợi ý), cụm tay viết ở lexicon.py.
+
+
+## Kiểm tra toàn vẹn và xem chỗ đã đổi
+- Khi viết lại, công cụ tự đối chiếu bản gốc và bản mới (số, trích dẫn, tên riêng, phủ định, mức chắc chắn) và in kết quả ra stderr.
+- `--diff`: in chỗ đã đổi dạng [-xoá-] {+thêm+}.
+- `--verify goc.txt moi.txt [--diff]`: đối chiếu hai file bất kỳ, kể cả bản do người hay mô hình khác viết lại. Thoát với mã 1 nếu có lỗi nặng.

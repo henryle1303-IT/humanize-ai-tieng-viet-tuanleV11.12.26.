@@ -20,7 +20,8 @@ Tài liệu (đọc khi cần, không đọc hết một lượt):
 2. Chấm điểm: `python3 -I scripts/check.py --check <file>`. Kết quả nhóm theo mức, kèm gợi ý sửa.
 3. Sửa theo quy-tac.md. Mức 4 xoá hoặc viết lại ngay. Mức 3 viết lại bằng điều cụ thể. Mức 2 xét ngữ cảnh. Mức 1 chỉ sửa khi lặp. Thứ tự: vào thẳng ý, bỏ cụm sáo, đổi từ trịnh trọng, sửa văn dịch, chỉnh nhịp câu (xen câu rất ngắn với câu dài).
 4. Bảo vệ nguyên văn: trích dẫn, tên văn bản pháp luật, thuật ngữ, nội dung trong ngoặc kép. Giữ nguyên số liệu, ngày, tên riêng, `[1]`, lời phủ định, mức chắc chắn. Không thêm ví dụ, số liệu hay trải nghiệm mà nguồn không có.
-5. Chấm lại. Còn lỗi nặng thì sửa thêm tối đa 2 vòng.
+5. Kiểm tra toàn vẹn: lưu bản gốc và bản sửa ra hai file rồi chạy `python3 -I scripts/check.py --verify goc.txt moi.txt --diff`. Lệnh báo số liệu, trích dẫn, tên riêng, phủ định, mức chắc chắn nào bị mất hoặc thêm, và in chỗ đã đổi dạng [-xoá-] {+thêm+}. Có mục "lỗi" (số hoặc trích dẫn) thì phải sửa lại cho khớp bản gốc. Mục "kiểm tra" thì xem có đúng ý không.
+6. Chấm lại. Còn lỗi nặng thì sửa thêm tối đa 2 vòng.
 
 ## Chế độ đầu ra
 - clean_rewrite (mặc định): trả bản đã sửa khi nghĩa rõ.
