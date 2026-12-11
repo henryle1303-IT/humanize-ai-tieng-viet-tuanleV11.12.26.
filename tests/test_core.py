@@ -88,3 +88,22 @@ def test_learn_and_forget(tmp_path, monkeypatch):
     assert added[0] not in lx.load_learned()["phrases"]
     assert added[0] in lx.load_learned()["ignore"]
     core.reload()
+
+
+def test_new_batch():
+    t = ("Trong thế giới hiện đại không ngừng biến đổi, đây là một con dao hai lưỡi. "
+         "Cuối cùng nhưng không kém phần quan trọng, hãy biến thách thức thành cơ hội.")
+    muc = {h["noi_dung"]: h["muc"] for h in analyze(t)["hits"] if h["loai"] == "cụm"}
+    assert muc["Trong thế giới hiện đại không ngừng biến đổi"] == 4
+    assert muc["Một con dao hai lưỡi"] == 3
+    assert muc["Cuối cùng nhưng không kém phần quan trọng"] == 4
+    assert "Biến thách thức thành cơ hội" in muc
+    out = humanize(t)
+    assert "không ngừng biến đổi" not in out and "Cuối cùng nhưng" not in out
+
+
+def test_triple_and_bullets():
+    t = ("Giải pháp nhanh chóng, hiệu quả và bền vững. Quy trình đơn giản, rõ ràng và minh bạch. "
+         "Hệ thống ổn định, an toàn và tiện lợi.\n- **Hiệu năng**: tăng tốc.\n- **Chi phí**: giảm.")
+    nh = [h["nhom"] for h in analyze(t)["hits"]]
+    assert "quy tắc bộ ba" in nh and "cấu trúc câu" in nh

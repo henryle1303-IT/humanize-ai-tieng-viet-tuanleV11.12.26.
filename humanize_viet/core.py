@@ -192,6 +192,19 @@ def analyze(text: str) -> dict:
                 hits.append({"loai": "heuristic", "muc": 2, "nhom": "kết luận lặp lại",
                              "noi_dung": "câu cuối trùng ý với câu phía trên", "so_lan": 1,
                              "goi_y": "Bỏ câu kết hoặc thay bằng ý mới/việc cần làm."})
+    triples = len(re.findall(
+        r"(?<!\w)[^\W\d_]+(?:\s[^\W\d_]+){0,2},\s+[^\W\d_]+(?:\s[^\W\d_]+){0,2}\s+và\s+[^\W\d_]+", prot))
+    if triples >= 3 and triples / max(len(sents), 1) >= 0.3:
+        points += 3
+        hits.append({"loai": "heuristic", "muc": 2, "nhom": "quy tắc bộ ba",
+                     "noi_dung": f"{triples} chuỗi liệt kê đúng 3 vế (A, B và C)", "so_lan": triples,
+                     "goi_y": "Liệt kê đúng số ý có thật: hai hoặc bốn cũng được, đừng cố cho đủ ba."})
+    colons = prot.count(":")
+    if colons >= 3 and colons / max(len(sents), 1) >= 0.3:
+        points += 2
+        hits.append({"loai": "heuristic", "muc": 1, "nhom": "lạm dụng dấu hai chấm",
+                     "noi_dung": f"{colons} dấu ':' trong {len(sents)} câu", "so_lan": colons,
+                     "goi_y": "Chuyển thành câu liền mạch thay vì kiểu tiêu đề: giải thích."})
     ung = [s for s in sents if re.search(
         r"(?<!\w)(đáng kể|khả quan|tích cực|nổi bật|vượt trội|thiết thực|thành công|hiệu quả)(?!\w)", s, F)
         and not re.search(r"\d|⟦", s)]

@@ -16,6 +16,10 @@ GOI_Y = {
     "khẩu hiệu": "Bỏ khẩu hiệu. Nếu cần giữ thì nói điều bạn thật sự làm.",
     "kết luận lặp": "Chỉ kết luận khi có ý mới hoặc việc cần làm. Không nhắc lại những gì vừa nói.",
     "dịch máy từ tiếng Anh": "Nói thẳng quan hệ bằng từ thường: giải quyết, khai thác, thu hẹp, giúp.",
+    "ẩn dụ dịch thẳng": "Ẩn dụ mượn nguyên từ tiếng Anh. Nói thẳng điều xảy ra, nếu cần ví von thì chọn hình ảnh quen với người Việt.",
+    "chủ ngữ vô tri làm hành động của người": "Để người viết hoặc người dùng làm chủ ngữ: 'Bài này trình bày...', 'Bạn có thể...'. Bỏ câu nói về chính bài viết.",
+    "sáo kinh doanh và truyền thông": "Nêu việc cụ thể đã làm, số liệu, ví dụ thay cho khẩu hiệu.",
+    "câu dẫn kiểu chatbot": "Bỏ câu dẫn, đưa nội dung vào thẳng.",
 }
 
 TEXT = """
@@ -200,6 +204,58 @@ TEXT = """
 3|Một hệ sinh thái năng động
 3|Đi sâu vào những khía cạnh
 3|Ở trung tâm của sự chuyển đổi
+# mở đầu sáo
+4|Trong thế giới hiện đại không ngừng biến đổi|d
+3|Trong thế giới ngày càng|d
+3|Có một thực tế là|d
+2|Không chỉ dừng lại ở đó
+3|Tuy nhiên, điều quan trọng cần lưu ý là
+# từ nối máy móc
+1|Hơn thế nữa
+# kết luận lặp
+4|Cuối cùng nhưng không kém phần quan trọng|d
+2|Hãy nhớ rằng
+2|Nói tóm lại
+2|Tóm gọn lại
+# ẩn dụ dịch thẳng
+4|Một bức tranh đa sắc màu
+3|Một con dao hai lưỡi
+4|Chìa khóa để mở khóa tiềm năng
+3|Đứng trước ngã ba đường
+3|Đóng vai trò như một cầu nối
+3|Chiếc cầu nối
+3|Kim chỉ nam cho
+3|Là minh chứng rõ nét
+3|Đánh dấu một bước ngoặt
+2|Một bước tiến lớn
+3|Mở ra những cơ hội vô tận
+3|Tiềm năng vô hạn
+# chủ ngữ vô tri làm hành động của người
+3|Điều này nhấn mạnh tầm quan trọng của
+3|Bài viết này sẽ đi sâu vào
+3|Công cụ này cho phép bạn
+3|Điều này làm nổi bật
+2|Bài viết này sẽ
+# sáo kinh doanh và truyền thông
+3|Đưa ... lên một tầm cao mới
+3|Tạo ra giá trị thực sự
+2|Giá trị cốt lõi
+2|Tư duy chiến lược
+2|Tầm nhìn dài hạn
+3|Biến thách thức thành cơ hội
+4|Một yếu tố thay đổi cuộc chơi
+4|Yếu tố thay đổi cuộc chơi
+3|Đi sâu vào chi tiết
+4|Điều hướng sự nghiệp
+3|Hành trình mua sắm
+3|Hành trình đọc sách
+2|Góp phần không nhỏ vào
+2|Ngày càng trở nên quan trọng
+2|Đóng góp tích cực
+# câu dẫn kiểu chatbot
+3|Dưới đây là
+3|Sau đây là
+3|Hãy cùng nhau
 """
 
 # Mẫu cấu trúc (nhóm 8): (regex, nhãn, điểm mỗi lần gặp)
@@ -217,6 +273,8 @@ STRUCT = [
     (r"chính là chìa khóa", "... chính là chìa khóa ...", 3),
     (r"không còn là lựa chọn mà là", "... không còn là lựa chọn mà là yêu cầu tất yếu", 3),
     (r"một\s+[^.!?\n]{2,40}?\s+toàn diện,\s*đồng bộ", "Một ... toàn diện, đồng bộ và bền vững", 3),
+    (r"(?m)^\s*[-*•]\s*\*\*[^*\n]+\*\*\s*:", "Gạch đầu dòng [in đậm]: [giải thích]", 3),
+    (r"cuối cùng nhưng không kém phần quan trọng", "Last but not least (dịch sát)", 3),
     (r"vừa mang tính\b[^.!?\n]{1,60}?,?\s*vừa đảm bảo", "Vừa mang tính ... vừa đảm bảo ...", 3),
 ]
 
@@ -228,6 +286,8 @@ ADJ = {
     "chuyên nghiệp": ["bài bản", "chuyên sâu", "chuyên nghiệp", "hệ thống"],
     "đổi mới": ["đột phá", "tiên phong", "sáng tạo", "linh hoạt", "tối ưu"],
     "dài hạn": ["bền vững", "lâu dài", "chiến lược", "vững chắc"],
+    "động từ sáo": ["khám phá", "định hình", "thúc đẩy", "tối ưu hóa", "nâng tầm", "khai phóng", "kiến tạo", "điều hướng"],
+    "sắc thái trang trọng": ["then chốt", "cốt lõi", "tinh tế"],
     "danh từ trừu tượng": ["hành trình", "sứ mệnh", "khát vọng", "giá trị", "hệ sinh thái", "dấu ấn", "động lực"],
 }
 
