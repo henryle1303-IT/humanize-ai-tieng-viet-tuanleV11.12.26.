@@ -59,3 +59,10 @@ Chỉ dùng từ điển cụm (không tính nhịp câu) thì AUC trên bộ Vi
 - `python tools/eval_rewrite.py [--outputs DIR]`: chạy 12 ca mẫu trong evals/cases, báo điểm trước và sau, nhịp, tỷ lệ chữ bị đổi, lỗi toàn vẹn. Chấm tay theo evals/phieu-cham.md.
 - `--profile-learn bai1 bai2 bai3`: học hồ sơ giọng riêng (lưu ~/.humanize_viet/profile.json, đổi bằng --profile-path). `--profile` khi chấm hoặc viết lại: chỉ ra chỗ lệch giọng.
 
+## Hiệu chỉnh và giảm báo nhầm (tools/calibrate.py)
+Lần hiệu chỉnh đầu, trên 475 bài AI và 191 bài người (kho cuongducle và VietAIDetector):
+- Các dấu hiệu sau gặp ở văn người nhiều hơn văn AI nên chuyển sang chỉ nhắc, không tính điểm (trừ chế độ hoc-thuat, hanh-chinh): gọi người đọc là "bạn" (AI 7%, người 31%), dấu chấm phẩy (7% và 26%), emoji (0% và 16%), "được ... bởi" (7% và 13%), nhiều câu cùng cách mở (10% và 24%), lạm dụng dấu hai chấm.
+- Tắt 6 từ nối đơn lẻ (Tuy nhiên, Ngoài ra, Bên cạnh đó, Hơn nữa, Đặc biệt là, Trong khi đó) vì trúng văn người gần bằng văn AI. Thay bằng luật "từ nối đầu câu dày": từ 3 câu và 25% số câu trở lên mở bằng từ nối (AI 3%, người 0%).
+- Kết quả: AUC 0,978 lên 0,986; điểm trung bình bài người 6,4 xuống 4,5; 95% bài AI vượt ngưỡng 18. Phần lớn quyết định rút từ chính kho này nên con số lạc quan; kiểm tra chéo nửa kho cho AUC 0,975.
+- Còn bị điểm cao oan: bài mạng xã hội người viết có câu đều nhịp, bài wiki câu dài. Chưa đo trên văn hành chính, giáo án.
+

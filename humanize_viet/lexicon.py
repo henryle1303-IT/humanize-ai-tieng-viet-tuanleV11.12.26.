@@ -645,10 +645,36 @@ def _repo():
         return []
 
 
+OVERRIDE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lexicon_override.txt")
+
+
+def load_overrides():
+    """Điều chỉnh mức sau hiệu chỉnh (tools/calibrate.py): dòng 'mức|cụm|lý do', mức 0 = tắt cụm."""
+    out = {}
+    try:
+        for line in open(OVERRIDE_PATH, encoding="utf-8"):
+            line = line.strip()
+            if line and not line.startswith("#"):
+                parts = line.split("|")
+                out[parts[1].strip().lower()] = int(parts[0])
+    except OSError:
+        pass
+    return out
+
+
 def _static_entries():
     base, _ = _parse(TEXT)
     ext, _ = _ext()
-    return base + ext + _repo()
+    ov = load_overrides()
+    out = []
+    for e in base + ext + _repo():
+        lv = ov.get(e["phrase"].lower())
+        if lv is not None:
+            if lv == 0:
+                continue
+            e = dict(e, level=lv)
+        out.append(e)
+    return out
 
 
 _EXT_FREQ = _ext()[1]

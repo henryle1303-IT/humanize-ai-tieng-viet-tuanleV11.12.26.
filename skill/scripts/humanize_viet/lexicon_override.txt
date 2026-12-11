@@ -1,0 +1,7 @@
+# Sinh bởi tools/calibrate.py. Dòng 'mức|cụm|lý do'; mức 0 = tắt. Sửa tay được.
+0|Trong khi đó|chung: người 11/191, AI 8/475, tỷ lệ 0.29
+0|Ngoài ra|chung: người 28/191, AI 30/475, tỷ lệ 0.43
+0|Đặc biệt là|chung: người 26/191, AI 47/475, tỷ lệ 0.73
+0|Tuy nhiên|chung: người 45/191, AI 98/475, tỷ lệ 0.88
+0|Bên cạnh đó|chung: người 20/191, AI 58/475, tỷ lệ 1.17
+0|Hơn nữa|chung: người 17/191, AI 52/475, tỷ lệ 1.23

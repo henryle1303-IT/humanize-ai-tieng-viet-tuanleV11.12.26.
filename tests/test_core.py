@@ -68,7 +68,7 @@ def test_structure_patterns():
 
 def test_level1_counts_when_repeated():
     r = analyze("Ngoài ra, A tăng. Ngoài ra, B giảm. Ngoài ra, C đổi.")
-    assert any(h["noi_dung"] == "Ngoài ra" and h["so_lan"] == 3 for h in r["hits"])
+    assert any(h["nhom"] == "từ nối đầu câu dày" and h["so_lan"] == 3 for h in r["hits"])
 
 
 def test_learn_and_forget(tmp_path, monkeypatch):

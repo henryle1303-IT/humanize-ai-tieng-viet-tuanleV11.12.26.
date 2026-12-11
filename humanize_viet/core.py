@@ -205,6 +205,14 @@ def _sentences(text):
     return [s.strip() for s in re.split(r"[.!?\n]+", text) if s.strip()]
 
 
+# Đo trên 191 bài người và 475 bài AI (tools/calibrate.py): các dấu hiệu này gặp ở văn người nhiều hơn văn AI,
+# nên ở chế độ chung, email, mxh... chỉ nhắc chứ không cộng điểm. Văn học thuật, hành chính vẫn tính vì là lỗi văn phong.
+_CONN_OPEN = re.compile(r"\s*(tuy nhiên|ngoài ra|bên cạnh đó|hơn nữa|đặc biệt|trong khi đó|đồng thời|do đó|vì vậy|"
+                        r"nhìn chung|tóm lại|thêm vào đó|không những thế|qua đó|từ đó|nhờ đó|cuối cùng)(?!\w)", F)
+REPORT_ONLY = {"gọi người đọc là 'bạn' (văn học thuật/báo cáo nên bỏ)", "dấu chấm phẩy trong văn xuôi", "emoji",
+               "câu bị động kiểu dịch ('được ... bởi')"}
+
+
 def analyze(text: str, register: str = "chung") -> dict:
     mode = M.get(register)
     text = unicodedata.normalize("NFC", text)
@@ -259,9 +267,11 @@ def analyze(text: str, register: str = "chung") -> dict:
     for p, label in DETECT:
         n = len(re.findall(p, masked, flags=F))
         if n:
-            points += n
+            only_note = label in REPORT_ONLY and register not in ("hoc-thuat", "hanh-chinh")
+            if not only_note:
+                points += n
             hits.append({"loai": "hình thức", "muc": 1, "nhom": "văn dịch/định dạng",
-                         "noi_dung": label, "so_lan": n, "goi_y": ""})
+                         "noi_dung": label + (" (chỉ nhắc, không tính điểm)" if only_note else ""), "so_lan": n, "goi_y": ""})
 
     # 4) nhóm 9: mật độ tính từ, danh từ trừu tượng
     low = masked.lower()
@@ -303,7 +313,7 @@ def analyze(text: str, register: str = "chung") -> dict:
         starts = Counter(" ".join(s.lower().split()[:2]) for s in sents)
         top_start, top_n = starts.most_common(1)[0]
         if top_n >= 3:
-            points += 3
+            # chỉ nhắc: đo thấy gặp ở văn người (24%) nhiều hơn văn AI (10%)
             hits.append({"loai": "heuristic", "muc": 2, "nhom": "cấu trúc quá cân xứng",
                          "noi_dung": f"{top_n} câu cùng mở bằng '{top_start}'", "so_lan": 1,
                          "goi_y": "Đổi cách mở câu."})
@@ -325,9 +335,15 @@ def analyze(text: str, register: str = "chung") -> dict:
         hits.append({"loai": "heuristic", "muc": 2, "nhom": "quy tắc bộ ba",
                      "noi_dung": f"{triples} chuỗi liệt kê đúng 3 vế (A, B và C)", "so_lan": triples,
                      "goi_y": "Liệt kê đúng số ý có thật: hai hoặc bốn cũng được, đừng cố cho đủ ba."})
+    opens = [s for s in sents if _CONN_OPEN.match(s)]
+    if len(opens) >= 3 and len(opens) / max(len(sents), 1) >= 0.25:
+        points += 2 * len(opens)
+        hits.append({"loai": "heuristic", "muc": 2, "nhom": "từ nối đầu câu dày",
+                     "noi_dung": f"{len(opens)}/{len(sents)} câu mở bằng từ nối (" + ", ".join(sorted({_CONN_OPEN.match(s).group(1).lower() for s in opens})) + ")",
+                     "so_lan": len(opens), "goi_y": "Bỏ bớt từ nối đầu câu; để câu sau nối ý bằng nội dung hoặc lặp từ khoá của câu trước."})
     colons = prot.count(":")
     if colons >= 3 and colons / max(len(sents), 1) >= 0.3:
-        points += 2
+        # chỉ nhắc: đo thấy không phân biệt được văn AI
         hits.append({"loai": "heuristic", "muc": 1, "nhom": "lạm dụng dấu hai chấm",
                      "noi_dung": f"{colons} dấu ':' trong {len(sents)} câu", "so_lan": colons,
                      "goi_y": "Chuyển thành câu liền mạch thay vì kiểu tiêu đề: giải thích."})
