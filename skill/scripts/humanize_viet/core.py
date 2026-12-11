@@ -135,7 +135,7 @@ def analyze(text: str) -> dict:
             pts = n * L.POINTS[lv]
         points += pts
         hits.append({"loai": "cụm", "muc": lv, "nhom": e["cat"], "noi_dung": phrase, "so_lan": n,
-                     "goi_y": L.GOI_Y.get(e["cat"], "")})
+                     "goi_y": e.get("hint") or L.GOI_Y.get(e["cat"], "")})
     # cụm mức >=2 lặp lại nhiều lần
     for phrase, (e, n) in found.items():
         if e["level"] >= 2 and n >= 2:

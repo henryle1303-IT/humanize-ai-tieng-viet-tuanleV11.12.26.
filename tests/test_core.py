@@ -123,17 +123,17 @@ def test_no_double_count():
 
 
 def test_lexicon_has_no_redundant_entries():
-    import itertools, re
+    import re
     from humanize_viet import lexicon as lx
     es = lx._static_entries()
     norm = lambda p: " ".join(re.findall(r"\w+", p.lower()))
+    plain = [(f" {norm(e['phrase'])} ", e) for e in es if "..." not in e["phrase"] and "[" not in e["phrase"]]
     assert len({norm(e["phrase"]) for e in es}) == len(es)
-    for a, b in itertools.permutations(es, 2):
-        s, l = norm(a["phrase"]), norm(b["phrase"])
-        if "..." in a["phrase"] or "[" in a["phrase"] or s == l:
-            continue
-        if re.search(r"(?<!\w)" + re.escape(s) + r"(?!\w)", l):
-            assert b["level"] > a["level"], (a["phrase"], b["phrase"])
+    for s, a in plain:
+        for l, b in plain:
+            if s != l and s in l:
+                assert b["level"] > a["level"], (a["phrase"], b["phrase"])
+
 
 
 def _para(lens):

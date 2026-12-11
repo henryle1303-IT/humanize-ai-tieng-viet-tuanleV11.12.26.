@@ -21,7 +21,7 @@ Skill (thư mục skill/):
 
 Chế độ học thuật: python -m humanize_viet bai.txt --register hoc-thuat
 
-Từ điển cụm AI: humanize_viet/lexicon.py (419 cụm, 13 nhóm, 4 mức trọng số, 28 mẫu cấu trúc, nhóm tính từ).
+Từ điển cụm AI: humanize_viet/lexicon.py (2212 cụm, 42 nhóm, 4 mức trọng số, 28 mẫu cấu trúc, nhóm tính từ).
 Thêm cụm: thêm dòng "mức|cụm" (thêm "|d" nếu xoá được khi đứng đầu câu), rồi tạo lại skill/tu-khoa.md.
 
 Tự học:
@@ -34,3 +34,7 @@ Cụm học được lưu ở humanize_viet/learned.json (đổi bằng biến m
 
 Điểm giọng AI = cụm trọng số + nhịp câu đều - tín hiệu người. Đo trên kho mẫu có nhãn của bạn:
   python tools/eval_corpus.py thu_muc_ai thu_muc_nguoi    # in AUC, 0,5 là không phân biệt, 1,0 là tách hoàn toàn
+
+Nhập từ điển từ file Excel (có kiểm soát, chạy lại được nhiều lần, cần openpyxl):
+  python tools/import_xlsx.py FILE1.xlsx FILE2.xlsx --human thu_muc_van_nguoi ...   # ghi humanize_viet/lexicon_ext.txt
+Cụm nhập từ Excel nằm riêng ở lexicon_ext.txt (định dạng mức|cụm|cờ|gợi ý), cụm tay viết ở lexicon.py.

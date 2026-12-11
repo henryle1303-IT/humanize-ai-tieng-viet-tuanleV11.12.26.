@@ -15,3 +15,5 @@ Một số cụm và mẫu cấu trúc trong humanize_viet/lexicon.py được c
 - finolabs/vietnamizer, giấy phép MIT.
 
 Ý tưởng đo nhịp câu, trợ từ cuối câu và từ nối khẩu ngữ lấy từ scripts/vi_scan.py của cuongducle/viet-humanize (MIT); ngưỡng và trọng số do dự án này tự đặt sau khi đo.
+
+Từ điển bổ sung do người dùng cung cấp dưới dạng 2 file Excel (tu_dien_van_phong_AI_bo_sung.xlsx: 1.000 mục, 20 nhóm; tu_dien_1000_cum_tu_AI_tieng_viet.xlsx: 1.000 mục kèm cách thay thế). Đã nhập qua tools/import_xlsx.py với các bước bỏ trùng, hạ mức nhóm chưa hiệu chỉnh và nhóm chuyên ngành, loại cụm xuất hiện trong văn người viết.

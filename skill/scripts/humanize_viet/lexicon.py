@@ -562,23 +562,53 @@ def entries():
     for ph, info in d["phrases"].items():
         lv = learned_level(info.get("docs", 0))
         if lv and ph.lower() not in have and ph not in d["ignore"]:
-            out.append({"cat": LEARN_CAT, "level": lv, "phrase": ph, "delete": False})
+            out.append({"cat": LEARN_CAT, "level": lv, "phrase": ph, "delete": False, "hint": ""})
     return out
 
 
-def _static_entries():
-    out, cat = [], ""
-    for line in TEXT.strip().splitlines():
+def _parse(text, cat0=""):
+    """Đọc dòng 'mức|cụm|cờ|gợi ý'. '@nhóm|gợi ý' đặt gợi ý cho nhóm, '~|từ' là từ theo dõi tần suất."""
+    out, freq, cat = [], [], cat0
+    for line in text.strip().splitlines():
         line = line.strip()
-        if not line:
+        if not line or line.startswith("# Sinh bởi"):
             continue
         if line.startswith("#"):
             cat = line[1:].strip()
             continue
         parts = line.split("|")
+        if line.startswith("@"):
+            GOI_Y[line[1:].split("|")[0]] = parts[1] if len(parts) > 1 else ""
+            continue
+        if parts[0] == "~":
+            freq.append(parts[1].strip())
+            continue
         out.append({"cat": cat, "level": int(parts[0]), "phrase": parts[1].strip(),
-                    "delete": len(parts) > 2 and parts[2].strip() == "d"})
-    return out
+                    "delete": len(parts) > 2 and parts[2].strip() == "d",
+                    "hint": parts[3].strip() if len(parts) > 3 else ""})
+    return out, freq
+
+
+EXT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lexicon_ext.txt")
+
+
+def _ext():
+    try:
+        with open(EXT_PATH, encoding="utf-8") as f:
+            return _parse(f.read())
+    except OSError:
+        return [], []
+
+
+def _static_entries():
+    base, _ = _parse(TEXT)
+    ext, _ = _ext()
+    return base + ext
+
+
+_EXT_FREQ = _ext()[1]
+if _EXT_FREQ:
+    ADJ["từ đơn theo dõi tần suất"] = _EXT_FREQ
 
 
 def export_md(path):
