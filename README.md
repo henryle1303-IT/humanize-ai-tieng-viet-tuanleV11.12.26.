@@ -31,3 +31,6 @@ Tự học:
   python -m humanize_viet bai.txt --auto-learn                                   # điểm >= 60 thì học luôn
   python -m humanize_viet --export-md skill/tu-khoa.md                           # tạo lại tu-khoa.md
 Cụm học được lưu ở humanize_viet/learned.json (đổi bằng biến môi trường HUMANIZE_VIET_LEARNED).
+
+Điểm giọng AI = cụm trọng số + nhịp câu đều - tín hiệu người. Đo trên kho mẫu có nhãn của bạn:
+  python tools/eval_corpus.py thu_muc_ai thu_muc_nguoi    # in AUC, 0,5 là không phân biệt, 1,0 là tách hoàn toàn

@@ -104,6 +104,9 @@ def humanize(text: str, register: str = "chung") -> str:
 
 
 # ---------- chấm điểm ----------
+_PART = re.compile(r"(?<!\w)(nhé|đấy|cơ|nhỉ|ạ|nghe|nha|nhá|hả)\s*(?:[.!?…,]|$)", F | re.M)
+_COL = re.compile(r"(?<!\w)(thế là|cơ mà|mà thôi|thôi thì|thật ra|tiện thể|kiểu như|rồi là|à mà|nói chung|chắc là|hình như|chả|chẳng|mình thấy)(?!\w)", F)
+
 def _sentences(text):
     return [s.strip() for s in re.split(r"[.!?\n]+", text) if s.strip()]
 
@@ -182,16 +185,25 @@ def analyze(text: str) -> dict:
         hits.append({"loai": "heuristic", "muc": 2, "nhom": "câu dài ít thông tin",
                      "noi_dung": f"{len(longs)} câu >35 từ không có số liệu/nguồn", "so_lan": len(longs),
                      "goi_y": "Tách câu hoặc bổ sung dữ kiện cụ thể."})
-    if len(lens) >= 4:
+    rhythm = 0.0
+    cv = None
+    if len(lens) >= 5:
         mean = sum(lens) / len(lens)
         sd = (sum((x - mean) ** 2 for x in lens) / len(lens)) ** 0.5
+        cv = sd / mean if mean else 0.0
+        rhythm = max(0.0, 0.5 - cv) * 40  # điểm trên 100 từ: câu càng đều nhịp càng cao
+        if rhythm >= 2:
+            hits.append({"loai": "nhịp", "muc": 2, "nhom": "nhịp câu đều",
+                         "noi_dung": f"độ dài câu ít biến thiên (hệ số {cv:.2f}; văn người thường từ 0,45 trở lên)",
+                         "so_lan": 1, "goi_y": "Xen câu rất ngắn với câu dài, gộp hoặc tách câu cho nhịp lệch đi."})
         starts = Counter(" ".join(s.lower().split()[:2]) for s in sents)
         top_start, top_n = starts.most_common(1)[0]
-        if sd < 3 or top_n >= 3:
+        if top_n >= 3:
             points += 3
-            why = "độ dài câu đều nhau" if sd < 3 else f"{top_n} câu cùng mở bằng '{top_start}'"
             hits.append({"loai": "heuristic", "muc": 2, "nhom": "cấu trúc quá cân xứng",
-                         "noi_dung": why, "so_lan": 1, "goi_y": "Xen câu ngắn, đổi cách mở câu."})
+                         "noi_dung": f"{top_n} câu cùng mở bằng '{top_start}'", "so_lan": 1,
+                         "goi_y": "Đổi cách mở câu."})
+    if len(lens) >= 4:
         last = set(w for w in re.findall(r"\w+", sents[-1].lower()) if len(w) > 3)
         if last:
             best = max((len(last & set(w for w in re.findall(r"\w+", s.lower()) if len(w) > 3))
@@ -224,7 +236,17 @@ def analyze(text: str) -> dict:
                      "noi_dung": f"{len(ung)} câu đánh giá không kèm số liệu/nguồn", "so_lan": len(ung),
                      "goi_y": "Thêm số liệu, nguồn hoặc bỏ lời đánh giá."})
 
-    density = points / words * 100  # điểm trọng số trên 100 từ
+    # tín hiệu người: trợ từ cuối câu, từ nối khẩu ngữ, câu rất ngắn (chỉ trừ điểm nhẹ, tối đa 8 điểm/100 từ)
+    n_part = len(_PART.findall(prot))
+    n_col = len(_COL.findall(prot))
+    short = sum(1 for x in lens if x <= 6) / max(len(lens), 1)
+    human = min(8.0, 2 * (n_part + n_col) / words * 100 + 20 * max(0.0, short - 0.05))
+    if human >= 1:
+        hits.append({"loai": "người", "muc": 0, "nhom": "tín hiệu người",
+                     "noi_dung": f"{n_part} trợ từ cuối câu, {n_col} từ nối khẩu ngữ, {short:.0%} câu rất ngắn (trừ {human:.1f} điểm/100 từ)",
+                     "so_lan": n_part + n_col, "goi_y": ""})
+    density = max(0.0, points / words * 100 + rhythm - human)  # điểm trọng số trên 100 từ
     score = round(100 * (1 - math.exp(-density / 40)))  # bão hoà dần, không chạm trần 100 quá sớm
     hits.sort(key=lambda h: (-h["muc"], -h["so_lan"]))
-    return {"words": words, "score": score, "points": points, "hits": hits}
+    return {"words": words, "score": score, "points": points, "nhip": round(rhythm, 1),
+            "cv": None if cv is None else round(cv, 2), "diem_nguoi": round(human, 1), "hits": hits}

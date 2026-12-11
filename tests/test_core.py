@@ -134,3 +134,29 @@ def test_lexicon_has_no_redundant_entries():
             continue
         if re.search(r"(?<!\w)" + re.escape(s) + r"(?!\w)", l):
             assert b["level"] > a["level"], (a["phrase"], b["phrase"])
+
+
+def _para(lens):
+    # tạo đoạn văn có các câu với số từ cho trước
+    return " ".join(" ".join(["từ"] * n) + "." for n in lens)
+
+
+def test_rhythm_uniform_vs_varied():
+    uniform = analyze(_para([15, 14, 16, 15, 15, 14, 16, 15]))
+    varied = analyze(_para([3, 22, 5, 31, 2, 14, 4, 27]))
+    assert uniform["cv"] < 0.2 < 0.45 < varied["cv"]
+    assert uniform["nhip"] > varied["nhip"] == 0
+    assert any(h["nhom"] == "nhịp câu đều" for h in uniform["hits"])
+    assert uniform["score"] > varied["score"]
+
+
+def test_human_signals_reduce_score():
+    base = "Hệ thống xử lý đơn hàng nhanh. " * 6
+    casual = base + "Thật ra mình thấy ổn đấy. Chắc là dùng được nhé."
+    a, b = analyze(base), analyze(casual)
+    assert b["diem_nguoi"] > 0 and any(h["nhom"] == "tín hiệu người" for h in b["hits"])
+
+
+def test_short_text_has_no_rhythm_penalty():
+    r = analyze("Mai họp lúc 9 giờ. Nhớ mang laptop.")
+    assert r["cv"] is None and r["nhip"] == 0

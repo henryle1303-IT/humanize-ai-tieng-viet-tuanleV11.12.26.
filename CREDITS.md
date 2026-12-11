@@ -13,3 +13,5 @@ Một số cụm và mẫu cấu trúc trong humanize_viet/lexicon.py được c
 - haunguyendev/humanizer-vi, giấy phép MIT.
 - trhlow/human-docs, giấy phép MIT. skills/humanize-writing.
 - finolabs/vietnamizer, giấy phép MIT.
+
+Ý tưởng đo nhịp câu, trợ từ cuối câu và từ nối khẩu ngữ lấy từ scripts/vi_scan.py của cuongducle/viet-humanize (MIT); ngưỡng và trọng số do dự án này tự đặt sau khi đo.

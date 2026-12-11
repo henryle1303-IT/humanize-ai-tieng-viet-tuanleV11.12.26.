@@ -23,6 +23,9 @@ description: Viết lại đoạn văn tiếng Việt cho tự nhiên, bớt gi�
 ## Cách trả lời
 Chỉ văn bản thường, không Markdown nếu người dùng không yêu cầu. Gồm: bản đã viết lại, một dòng điểm trước và sau, tối đa 3 dòng nêu thay đổi chính. Khi người dùng cần "chỉ bản cuối" thì chỉ trả bản cuối, không kèm lời mời làm thêm.
 
+## Cách đọc điểm
+Điểm gồm ba phần: cụm AI theo trọng số (tu-khoa.md), nhịp câu (hệ số biến thiên độ dài câu, văn người thường từ 0,45 trở lên, văn AI hay dưới 0,3) và tín hiệu người (trợ từ cuối câu, từ nối khẩu ngữ, câu rất ngắn) được trừ điểm nhẹ. Mô hình viết lại cần chú ý nhịp: xen câu rất ngắn với câu dài, không làm mọi câu cùng một cỡ. Không thêm số liệu hay chi tiết để lấy điểm; điểm không được dùng để cam kết qua máy dò.
+
 ## Giới hạn
 Điểm chỉ đo dấu hiệu bề mặt. Không cam kết qua được máy dò AI và không kết luận ai viết bài. Người học nhờ viết hộ bài nộp thì hỏi họ kể ý của mình trước.
 

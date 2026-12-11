@@ -521,7 +521,7 @@ ADJ = {
 }
 
 POINTS = {4: 10, 3: 7, 2: 4, 1: 1}
-LEVEL_NAME = {4: "mức 4 (ưu tiên loại bỏ)", 3: "mức 3 (ưu tiên viết lại)",
+LEVEL_NAME = {0: "tín hiệu người (trừ điểm)", 4: "mức 4 (ưu tiên loại bỏ)", 3: "mức 3 (ưu tiên viết lại)",
               2: "mức 2 (kiểm tra ngữ cảnh)", 1: "mức 1 (kiểm tra tần suất)"}
 
 

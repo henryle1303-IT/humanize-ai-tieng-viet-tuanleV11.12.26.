@@ -45,3 +45,8 @@ Cách sửa: nêu ngay việc xảy ra, con số, tên, ngày.
 - Danh sách cụm đầy đủ, chia 4 mức, nằm ở tu-khoa.md. Cụm dài được xét trước từ khoá đơn để không tính điểm trùng.
 - Các dấu hiệu cần soi thêm: cụm lặp nhiều lần, câu dài ít thông tin, đoạn quá cân xứng, kết luận nhắc lại ý trên, nhận xét không có căn cứ, lạm dụng tính từ và danh từ trừu tượng.
 - Luôn bảo vệ thuật ngữ chuyên ngành, trích dẫn, tên văn bản pháp luật và nội dung nguyên văn.
+
+## I. Nhịp câu và tín hiệu người
+- Đo độ biến thiên độ dài câu (độ lệch chuẩn chia trung bình). Trên kho mẫu đã thử, văn AI trung vị 0,13 đến 0,34, văn người 0,44 đến 0,59. Dưới 0,3 là nhịp quá đều.
+- Cách sửa: xen câu ngắn (dưới 7 từ) với câu dài, gộp hai câu cụt, tách câu chồng ý, đổi cách mở câu.
+- Tín hiệu người được trừ điểm nhẹ: trợ từ cuối câu (nhé, đấy, cơ, nhỉ), từ nối khẩu ngữ (thật ra, cơ mà, thế là). Chỉ giữ nếu bản gốc có, không thêm vào văn trang trọng.
