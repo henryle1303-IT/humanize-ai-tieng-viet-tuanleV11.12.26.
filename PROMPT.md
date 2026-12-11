@@ -15,3 +15,5 @@ Tránh:
 - Kết bằng "Tóm lại" hoặc lời mời hỏi thêm.
 
 Chỉ trả về văn bản đã viết lại.
+
+Prompt dán vào AI khác khi soạn văn bản mới và checklist biên tập 30 giây: xem skill/prompt-chong-ai.md.
